@@ -1,0 +1,1429 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.1d3 20150301//EN" "http://jats.nlm.nih.gov/publishing/1.1d3/JATS-journalpublishing1.dtd">
+<article article-type="research-article" dtd-version="1.1d3" xml:lang="en" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink">
+<front>
+<journal-meta>
+<journal-id journal-id-type="nlm-ta">PLoS ONE</journal-id>
+<journal-id journal-id-type="publisher-id">plos</journal-id>
+<journal-id journal-id-type="pmc">plosone</journal-id>
+<journal-title-group>
+<journal-title>PLOS ONE</journal-title>
+</journal-title-group>
+<issn pub-type="epub">1932-6203</issn>
+<publisher>
+<publisher-name>Public Library of Science</publisher-name>
+<publisher-loc>San Francisco, CA USA</publisher-loc>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.1371/journal.pone.0308996</article-id>
+<article-id pub-id-type="publisher-id">PONE-D-23-26830</article-id>
+<article-categories>
+<subj-group subj-group-type="heading">
+<subject>Research Article</subject>
+</subj-group>
+<subj-group subj-group-type="Discipline-v3">
+<subject>Biology and life sciences</subject><subj-group><subject>Organisms</subject><subj-group><subject>Eukaryota</subject><subj-group><subject>Animals</subject><subj-group><subject>Vertebrates</subject><subj-group><subject>Amniotes</subject><subj-group><subject>Mammals</subject><subj-group><subject>Equines</subject><subj-group><subject>Horses</subject></subj-group></subj-group></subj-group></subj-group></subj-group></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Biology and life sciences</subject><subj-group><subject>Zoology</subject><subj-group><subject>Animals</subject><subj-group><subject>Vertebrates</subject><subj-group><subject>Amniotes</subject><subj-group><subject>Mammals</subject><subj-group><subject>Equines</subject><subj-group><subject>Horses</subject></subj-group></subj-group></subj-group></subj-group></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Biology and life sciences</subject><subj-group><subject>Anatomy</subject><subj-group><subject>Musculoskeletal system</subject><subj-group><subject>Skeleton</subject><subj-group><subject>Pelvis</subject></subj-group></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Medicine and health sciences</subject><subj-group><subject>Anatomy</subject><subj-group><subject>Musculoskeletal system</subject><subj-group><subject>Skeleton</subject><subj-group><subject>Pelvis</subject></subj-group></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Biology and life sciences</subject><subj-group><subject>Biomechanics</subject><subj-group><subject>Musculoskeletal mechanics</subject></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Biology and life sciences</subject><subj-group><subject>Physiology</subject><subj-group><subject>Muscle physiology</subject><subj-group><subject>Musculoskeletal mechanics</subject></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Medicine and health sciences</subject><subj-group><subject>Pharmacology</subject><subj-group><subject>Drugs</subject><subj-group><subject>Analgesics</subject><subj-group><subject>NSAIDs</subject></subj-group></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Medicine and health sciences</subject><subj-group><subject>Pain management</subject><subj-group><subject>Analgesics</subject><subj-group><subject>NSAIDs</subject></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Medicine and health sciences</subject><subj-group><subject>Clinical medicine</subject><subj-group><subject>Signs and symptoms</subject><subj-group><subject>Pain</subject></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Medicine and health sciences</subject><subj-group><subject>Clinical medicine</subject><subj-group><subject>Signs and symptoms</subject><subj-group><subject>Lesions</subject></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Biology and life sciences</subject><subj-group><subject>Physiology</subject><subj-group><subject>Biological locomotion</subject></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>People and places</subject><subj-group><subject>Population groupings</subject><subj-group><subject>Professions</subject><subj-group><subject>Veterinarians</subject></subj-group></subj-group></subj-group></subj-group></article-categories>
+<title-group>
+<article-title>Effect of circle, surface type and stride duration on vertical head and pelvis movement in riding horses with pre-existing movement asymmetries in trot</article-title>
+<alt-title alt-title-type="running-head">Effect of circle, stride duration and surface type on vertical movement asymmetries in riding horses</alt-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author" corresp="yes" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0003-3410-4329</contrib-id>
+<name name-style="western">
+<surname>Marunova</surname>
+<given-names>Eva</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/data-curation/">Data curation</role>
+<role content-type="http://credit.niso.org/contributor-roles/formal-analysis/">Formal analysis</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/visualization/">Visualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-original-draft/">Writing – original draft</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff001"><sup>1</sup></xref>
+<xref ref-type="corresp" rid="cor001">*</xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<name name-style="western">
+<surname>Hernlund</surname>
+<given-names>Elin</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/supervision/">Supervision</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff002"><sup>2</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<name name-style="western">
+<surname>Persson-Sjödin</surname>
+<given-names>Emma</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/data-curation/">Data curation</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/resources/">Resources</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-original-draft/">Writing – original draft</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff002"><sup>2</sup></xref>
+</contrib>
+</contrib-group>
+<aff id="aff001"><label>1</label> <addr-line>Department of Clinical Science and Services, The Royal Veterinary College, Hatfield, United Kingdom</addr-line></aff>
+<aff id="aff002"><label>2</label> <addr-line>Department of Animal Biosciences, Swedish University of Agricultural Sciences, Uppsala, Sweden</addr-line></aff>
+<contrib-group>
+<contrib contrib-type="editor" xlink:type="simple">
+<name name-style="western">
+<surname>Rogers</surname>
+<given-names>Chris</given-names>
+</name>
+<role>Editor</role>
+<xref ref-type="aff" rid="edit1"/>
+</contrib>
+</contrib-group>
+<aff id="edit1"><addr-line>Massey University, NEW ZEALAND</addr-line></aff>
+<author-notes>
+<fn fn-type="conflict" id="coi001">
+<p>Data used in this study was originally collected for a previous study, Effect of meloxicam treatment on movement asymmetry in riding horses in training. doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1371/journal.pone.0221117" xlink:type="simple">10.1371/journal.pone.0221117</ext-link>. Co-authors Elin Hernlund and Emma Persson-Sjodin co-authored this previous study. However, they were not the recipients of the grant that supported data collection for the previous study. Grants from The Swedish-Norwegian Foundation for Equine Research (grant number H1347029) and the Swedish Research Council Formas (grant number 2014-1200328225-26) supported collection of data for the previous study. This does not alter our adherence to PLOS ONE policies on sharing data and materials.</p>
+</fn>
+<corresp id="cor001">* E-mail: <email xlink:type="simple">emarunova19@rvc.ac.uk</email></corresp>
+</author-notes>
+<pub-date pub-type="epub">
+<day>16</day>
+<month>8</month>
+<year>2024</year>
+</pub-date>
+<pub-date pub-type="collection">
+<year>2024</year>
+</pub-date>
+<volume>19</volume>
+<issue>8</issue>
+<elocation-id>e0308996</elocation-id>
+<history>
+<date date-type="received">
+<day>21</day>
+<month>8</month>
+<year>2023</year>
+</date>
+<date date-type="accepted">
+<day>4</day>
+<month>8</month>
+<year>2024</year>
+</date>
+</history>
+<permissions>
+<copyright-year>2024</copyright-year>
+<copyright-holder>Marunova et al</copyright-holder>
+<license xlink:href="http://creativecommons.org/licenses/by/4.0/" xlink:type="simple">
+<license-p>This is an open access article distributed under the terms of the <ext-link ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/" xlink:type="simple">Creative Commons Attribution License</ext-link>, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.</license-p>
+</license>
+</permissions>
+<self-uri content-type="pdf" xlink:href="info:doi/10.1371/journal.pone.0308996"/>
+<abstract>
+<p>Head and pelvis vertical movement asymmetries in horses are often evaluated under different conditions yet better understanding is required of how these asymmetries are altered by factors such as surface type or circle size. This study investigated how stride duration, surface and lungeing in circles of different sizes influenced objectively measured head and pelvis movement asymmetries in riding horses in full training. Movement asymmetries were recorded with body mounted accelerometers and were based on the differences between the two vertical displacement minima or maxima of head (HDmin, HDmax) and pelvis (PDmin, PDmax) within a stride cycle. Each horse was evaluated during straight-line trot and during lungeing (d = 10m/15m) on hard and soft surfaces at slow and fast speed (determined by stride duration). All horses (N = 76) had at least one movement asymmetry parameter above a predefined thresholds (|HDmin| or |HDmax| &gt;6mm, |PDmin| or |PDmax| &gt;3mm) during a straight line trot on hard surface (baseline). The horses were assigned to a ‘predominant asymmetry’ group (HDmin, HDmax, PDmin, PDmax) based on which movement asymmetry parameter was the greatest during the baseline condition; the head movement asymmetry values were divided by two to account for the difference in magnitude of the thresholds. Analysis was carried out for each predominant asymmetry group separately using linear mixed models—outcome variable: predominant asymmetry parameter; random factor: horse; fixed factors: surface, direction with stride duration as covariate (P&lt;0.05, Bonferroni post-hoc correction). The ‘direction’ conditions were either a straight-line locomotion (‘straight’) or lungeing with lungeing conditions further classified by circle diameter and by whether the limb which the predominant asymmetry was assigned to (‘assigned limb’) was on the inside or outside of the circle (‘inside10’, ‘inside15’, ‘outside10’, ‘outside15’). Only parameters related to asymmetrical weight-bearing between contralateral limbs (HDmin, PDmin) were affected by changes in stride duration–the most common pattern was an increase in asymmetries as stride duration decreased. Only pelvic movement asymmetries were affected by lungeing. When the assigned hindlimb was on the inside of the circle, the PDmin asymmetries increased and PDmax asymmetries decreased compared to the straight-line condition. With the assigned hindlimb on the outside, PDmin asymmetries decreased but PDmax asymmetries did not change. Trotting on 10 m circle compared to 15 m circle did not increase movement asymmetries. In conclusion, circular motion and changes in stride duration altered movement asymmetries identified in horses in full ridden work but no changes were seen between the soft and hard surfaces. These patterns should be further investigated in clinically lame horses.</p>
+</abstract>
+<funding-group>
+<funding-statement>The author(s) received no specific funding for this work.</funding-statement>
+</funding-group>
+<counts>
+<fig-count count="3"/>
+<table-count count="4"/>
+<page-count count="16"/>
+</counts>
+<custom-meta-group>
+<custom-meta id="data-availability">
+<meta-name>Data Availability</meta-name>
+<meta-value>All relevant data are within the manuscript and its <xref ref-type="sec" rid="sec023">Supporting Information</xref> files.</meta-value>
+</custom-meta>
+</custom-meta-group>
+</article-meta>
+</front>
+<body>
+<sec id="sec001" sec-type="intro">
+<title>Introduction</title>
+<p>Clinical experience suggests that certain orthopaedic conditions can be exacerbated either on hard or soft ground or with the affected limb positioned on the inside or outside of a circle during lungeing [<xref ref-type="bibr" rid="pone.0308996.ref001">1</xref>]. However, even horses with symmetrical head and pelvis movement during a straight-line locomotion often display asymmetrical movement patterns during lungeing [<xref ref-type="bibr" rid="pone.0308996.ref002">2</xref>–<xref ref-type="bibr" rid="pone.0308996.ref005">5</xref>]. These asymmetries may be related to altered torso orientation on circles [<xref ref-type="bibr" rid="pone.0308996.ref006">6</xref>] and the differences in angulation and forces between the inside and outside limbs [<xref ref-type="bibr" rid="pone.0308996.ref007">7</xref>, <xref ref-type="bibr" rid="pone.0308996.ref008">8</xref>]. Therefore, it is important to differentiate between lameness related asymmetries and normal head and pelvic adaptations as horses negotiate movement on a circle. Movement asymmetries are also affected by a circle size–as the circle diameter decreases, the body lean increases resulting in greater upper body movement asymmetries [<xref ref-type="bibr" rid="pone.0308996.ref009">9</xref>, <xref ref-type="bibr" rid="pone.0308996.ref010">10</xref>]. Yet, the size of the circle is often not standardized so it important to understand whether small variation in the circle size would significantly influence movement asymmetries.</p>
+<p>In horses with symmetrical movement during straight-line locomotion, the most consistent pattern observed during lungeing is an asymmetrical pelvis movement which resembles inside hindlimb weightbearing lameness [<xref ref-type="bibr" rid="pone.0308996.ref002">2</xref>, <xref ref-type="bibr" rid="pone.0308996.ref004">4</xref>, <xref ref-type="bibr" rid="pone.0308996.ref011">11</xref>]. This pattern was observed on both a soft surface [<xref ref-type="bibr" rid="pone.0308996.ref011">11</xref>] and a hard surface [<xref ref-type="bibr" rid="pone.0308996.ref002">2</xref>, <xref ref-type="bibr" rid="pone.0308996.ref004">4</xref>, <xref ref-type="bibr" rid="pone.0308996.ref011">11</xref>] suggesting that pelvic movement is more influenced by circle-related adaptations than a surface type. Head vertical displacement can also be influenced by circular motion [<xref ref-type="bibr" rid="pone.0308996.ref003">3</xref>, <xref ref-type="bibr" rid="pone.0308996.ref011">11</xref>–<xref ref-type="bibr" rid="pone.0308996.ref013">13</xref>] but there is no clear pattern of circle-related head movement asymmetries arising from previous studies. This lack of agreement might be partially attributed to different surface types used during the evaluation as some studies used the same surface type for the straight-line assessment and lungeing [<xref ref-type="bibr" rid="pone.0308996.ref002">2</xref>, <xref ref-type="bibr" rid="pone.0308996.ref011">11</xref>] while other studies used hard surface for straight-line evaluation and soft surface for lungeing [<xref ref-type="bibr" rid="pone.0308996.ref004">4</xref>, <xref ref-type="bibr" rid="pone.0308996.ref012">12</xref>].</p>
+<p>The surface type might be even more relevant in horses with movement asymmetries yet there is limited research on how head and pelvis movement asymmetries are affected by the type of surface. One previous study included horses with only head movement asymmetries but did not include any horses with only pelvic movement asymmetries [<xref ref-type="bibr" rid="pone.0308996.ref011">11</xref>]. Another study used horses with head and pelvic movement asymmetries [<xref ref-type="bibr" rid="pone.0308996.ref013">13</xref>] but the horses were not grouped for analysis by the most prominent type of asymmetry, i.e. forelimb or hindlimb asymmetries or whether the asymmetries were related to uneven weight-bearing or propulsion. Consequently, little is known about how weight-bearing and propulsion related movement asymmetries respond to the changes in the surface type.</p>
+<p>Maintaining consistent trotting speed is recommended during multiple evaluations. However, speed can vary not only between repeated evaluations but also between straight-line and lungeing assessments [<xref ref-type="bibr" rid="pone.0308996.ref011">11</xref>, <xref ref-type="bibr" rid="pone.0308996.ref013">13</xref>, <xref ref-type="bibr" rid="pone.0308996.ref014">14</xref>] or between different types of surfaces [<xref ref-type="bibr" rid="pone.0308996.ref008">8</xref>]. This variation in speed can, in turn, influence movement asymmetries [<xref ref-type="bibr" rid="pone.0308996.ref015">15</xref>–<xref ref-type="bibr" rid="pone.0308996.ref018">18</xref>]. While speed is not easy to record in the clinical setting, stride duration can be readily obtained from sensor-based gait analysis systems and could be used as a proxy for speed due to inverse relationship between stride duration and speed [<xref ref-type="bibr" rid="pone.0308996.ref018">18</xref>–<xref ref-type="bibr" rid="pone.0308996.ref020">20</xref>].</p>
+<p>Consequently, the aim of this study was to investigate how these surface and circle related factors influenced head and pelvis movement asymmetry parameters in a population of horses in full ridden work that presented with movement asymmetries but were considered sound by their owners. We hypothesised pelvic movement asymmetries will be affected by circular motion more than head movement asymmetries. In addition, we hypothesised that changes in movement asymmetries will be greater on a circle with decreasing circle diameter. It was also anticipated that movement asymmetries would increase with decreasing stride duration.</p>
+</sec>
+<sec id="sec002" sec-type="materials|methods">
+<title>Materials and methods</title>
+<sec id="sec003">
+<title>Ethics and informed consent</title>
+<p>The data used in the present study were collected as part of a study aiming to assess the effect of oral administration of non-steroidal anti-inflammatory drugs (NSAID) on upper body movement asymmetries [<xref ref-type="bibr" rid="pone.0308996.ref021">21</xref>] which was approved by the Ethical Committee for Animal Experiments, Uppsala, Sweden, application number C 48/13 and C 92/15. Informed written consent was obtained from all horse owners.</p>
+</sec>
+<sec id="sec004">
+<title>Horses</title>
+<p>A convenience sample of warmblood riding horses in Sweden was used; horses were either privately owned or they belonged to two equestrian centres and two riding schools. Horses were in full training, were considered free from lameness by their owners and had not been treated for lameness during the two months preceding data collection. Horses were included in the original study if they presented with at least one movement asymmetry parameter above thresholds recommended for the clinical use of commercially available sensor-based system (Lameness Locator, Equinosis, Columbia, MO, USA) during straight line trot in hand on the first day of the study (6mm for head movement asymmetries and 3mm for pelvis movement asymmetries).</p>
+<p>If the horses were considered too lame to continue in their normal training (visual lameness grade greater than 2 degrees on a 0–5 ordinal scale [<xref ref-type="bibr" rid="pone.0308996.ref022">22</xref>]), they were excluded from the study subject to the judgment of the veterinarians conducting the original study [<xref ref-type="bibr" rid="pone.0308996.ref021">21</xref>]. However, a full lameness investigation was not performed as a part of the study.</p>
+<sec id="sec005">
+<title>Instrumentation</title>
+<p>The horses were instrumented with three inertial measurement units (IMU). One uni-axial gyroscope with a range of 300°/s was attached with a specially designed pastern wrap to the dorsal side of the right forelimb pastern. Two uni-axial accelerometers with a range of 6 g were then attached, one to the poll with a felt head bumper and one taped to the midline between the two tubera sacrale. The sensors measured 3.2 x 3.0 x 2.0 cm and had a mass of 28 g. Data were digitally recorded (8 bits) at 200 Hz and wirelessly transmitted to a handheld computer.</p>
+</sec>
+</sec>
+<sec id="sec006">
+<title>Data collection</title>
+<p>In the original study, the horses were treated with NSAID or placebo for four days followed by a 14–16 day washout period before receiving the other treatment for four days. Objective movement asymmetry data were recorded at four points—on day one before each treatment and on day four of each treatment. For the present study, only data from days without active NSAID treatment were considered for inclusion (up to three data collection days per horse).</p>
+<p>On each data collection day, movement asymmetry measurements were obtained under predefined exercise conditions. The horses were evaluated in trot in hand on a straight line and lunged in circles with a diameter of 10 m and 15 m on the left and right rein. Markers were placed on the lunge line to indicate the size of the circle to ensure consistency between handlers and trials. The horses were also assessed on two different types of surface (hard and soft) except for 15 m circle which was only evaluated on a soft surface. The hard surface usually consisted of packed dirt or occasionally asphalt, and the soft surface was an arena surface (either sand, sand and woodchip or sand and fibre). Therefore, surface specifications could vary between horses but the surface was kept consistent for each individual horse throughout the study, i.e. they were trotting on the same soft and hard surface both in hand and during lungeing throughout the trial. Each horse was randomly allocated to start with either on a hard/soft surface, a left/right direction and circles/straight lines.</p>
+<p>In addition, during each condition (for example lungeing to the left on a soft surface), the horses were evaluated at horse’s preferred speed and then in faster trot (with the handler instructed to trot the horses faster). The stride duration obtained from the IMU system was then used to verify that two different speed categories were achieved (i.e. ‘slow’ was assigned to the measurement with higher stride duration).</p>
+</sec>
+<sec id="sec007">
+<title>Data processing</title>
+<sec id="sec008">
+<title>Movement asymmetry parameters</title>
+<p>The Lameness Locator software was used for analysis of the sensor data. Briefly, recorded vertical acceleration from the head and pelvis sensor was converted to vertical displacement as previously described by Keegan et al. [<xref ref-type="bibr" rid="pone.0308996.ref023">23</xref>] with stride splitting performed based on angular sagittal plane velocity data from the limb mounted sensor’s gyroscope [<xref ref-type="bibr" rid="pone.0308996.ref024">24</xref>]. The mean of the stride-by-stride difference in the local displacement minima or maxima was calculated and the following four movement asymmetry parameters were tabulated for each exercise condition: the difference between local displacement minima for the head (HDmin) or pelvis (PDmin) during right and left limb stances, difference between local displacement maxima for the head (HDmax) or pelvis (PDmax) during suspension phase following right and left limb stance. The IMU system followed the usual sign convention with positive values indicating asymmetries attributed to the right limb and negative values representing asymmetries attributed to the left limb.</p>
+</sec>
+<sec id="sec009">
+<title>Allocation to predominant movement asymmetry groups</title>
+<p>A predominant movement asymmetry was identified for each of the three data collection days–this was assigned based on the greatest movement asymmetry parameter during a straight line trot on a hard surface at slow speed which was chosen as a baseline exercise condition. To account for the difference in the magnitude of the threshold values for the head and pelvic movement asymmetry parameters, the head movement asymmetry values were divided by two to account for the difference in the magnitude of the threshold values for the head and pelvic movement asymmetry parameters: predominant asymmetry = Max <inline-formula id="pone.0308996.e001"><alternatives><graphic id="pone.0308996.e001g" mimetype="image" position="anchor" xlink:href="info:doi/10.1371/journal.pone.0308996.e001" xlink:type="simple"/><mml:math display="inline" id="M1"><mml:mrow><mml:mo>{</mml:mo><mml:mfrac><mml:mrow><mml:mo>|</mml:mo><mml:mrow><mml:mi>H</mml:mi><mml:mi>D</mml:mi><mml:mi>m</mml:mi><mml:mi>i</mml:mi><mml:mi>n</mml:mi></mml:mrow><mml:mo>|</mml:mo></mml:mrow><mml:mrow><mml:mn>2</mml:mn></mml:mrow></mml:mfrac><mml:mo>,</mml:mo><mml:mfrac><mml:mrow><mml:mo>|</mml:mo><mml:mrow><mml:mi>H</mml:mi><mml:mi>D</mml:mi><mml:mi>m</mml:mi><mml:mi>a</mml:mi><mml:mi>x</mml:mi></mml:mrow><mml:mo>|</mml:mo></mml:mrow><mml:mrow><mml:mn>2</mml:mn></mml:mrow></mml:mfrac><mml:mo>,</mml:mo><mml:mo>|</mml:mo><mml:mrow><mml:mi>P</mml:mi><mml:mi>D</mml:mi><mml:mi>m</mml:mi><mml:mi>i</mml:mi><mml:mi>n</mml:mi></mml:mrow><mml:mo>|</mml:mo><mml:mo>,</mml:mo><mml:mo>|</mml:mo><mml:mi>P</mml:mi><mml:mi>D</mml:mi><mml:mi>m</mml:mi><mml:mi>a</mml:mi><mml:mi>x</mml:mi><mml:mo>|</mml:mo><mml:mo>}</mml:mo></mml:mrow></mml:math></alternatives></inline-formula>. The baseline movement asymmetry had to be above the previously mentioned thresholds (6mm for head movement asymmetries, 3mm for pelvis movement asymmetries) and at least 1.25 time greater than the standard deviation to eliminate any horses with inconsistent movement asymmetries.</p>
+<p>If a horse was showing the same type of predominant movement asymmetry across two or three data collection days (for example HDmin was identified as predominant movement asymmetry during pre-placebo and placebo days), only the data from the day with the highest movement asymmetry were included (<xref ref-type="fig" rid="pone.0308996.g001">Fig 1</xref>). If the horse was displaying different type of predominant movement asymmetry on different data collection days, the data from multiple days were included but in different groups. For example, a predominant HDmin asymmetry on a pre-placebo day and a predominant PDmin asymmetry on a placebo day, would result in inclusion of this horse in HDmin group (data from pre-placebo day) and in PDmin group (data from placebo day). Therefore, no horse was included more than once in the same predominant asymmetry group, but the same horse could be included in multiple predominant movement asymmetry groups with data from different days.</p>
+<fig id="pone.0308996.g001" position="float">
+<object-id pub-id-type="doi">10.1371/journal.pone.0308996.g001</object-id>
+<label>Fig 1</label>
+<caption>
+<title>Schematic representation of inclusion criteria and allocation to predominant asymmetry groups.</title>
+<p>Grey shading–initial screening for consistent movement asymmetries above a predefined threshold on each data collection day. White shading–identification of a predominant asymmetry for each data collection day (one group of horses had placebo treatment first and the other group of horses underwent NSAID treatment first hence the order could vary between horses). Blue shading–decision process for allocation to movement asymmetry groups. HDmin or PDmin mean difference across run/trial between the two halves of a stride for vertical displacement minima of head (H) or pelvis (P), HDmax or PDmax mean difference across run/trial between the two halves of a stride for vertical displacement maxima of head (H) or pelvis (P).</p>
+</caption>
+<graphic mimetype="image" position="float" xlink:href="info:doi/10.1371/journal.pone.0308996.g001" xlink:type="simple"/>
+</fig>
+</sec>
+<sec id="sec010">
+<title>Data normalisation</title>
+<p>The lungeing direction was relabelled with respect to the position of the limb to which the predominant asymmetry was assigned (‘assigned limb’), i.e. inside or outside of a circle. This meant that for horses with predominant movement asymmetries associated with a right limb, lungeing to the right was relabelled as ‘inside’ and to the left as ‘outside’ and vice versa for horses with predominant movement asymmetries associated with a left limb. Furthermore, to combine data from horses with left and right limb related asymmetries into one model, the values of the predominant asymmetry parameters were normalised as if all the horses had right-limb predominant asymmetry. This meant that if the baseline value of the predominant asymmetry parameter was negative (for example, HDmin = -7 mm indicating a left forelimb weight-bearing deficit), the values of this parameter were multiplied by (-1) for all exercise conditions.</p>
+</sec>
+</sec>
+<sec id="sec011">
+<title>Statistical analysis</title>
+<p>All statistical analyses were performed in IBM SPSS (v28, IBM, Armonk, NY, USA). The level of significance was set at p&lt;0.05. Four separate linear mixed models were implemented with HDmin, HDmax, PDmin or PDmax as outcome variables, ‘horse’ as random factor, ‘direction’ (straight, inside10, inside15, outside10, outside15) and ‘surface’ (hard, soft) as fixed factors and ‘stride duration’ as covariate. All 2-way and 3-way interactions were initially included in all models. If the interactions were not significant, the model was reduced to include only the individual factors. Bonferroni corrections were implemented when investigating pairwise significant differences for the fixed factors. The histograms of the residuals were inspected for normality and the residual values were plotted against fitted values to assess heteroscedasticity. Normal distribution and homoskedasticity were confirmed for all mixed models used in this study.</p>
+</sec>
+</sec>
+<sec id="sec012" sec-type="results">
+<title>Results</title>
+<sec id="sec013">
+<title>Horses and baseline movement asymmetry</title>
+<p>In total, 76 horses were included with 48 geldings and 28 mares, mean (range) age 12 years (3–22 years), height at withers 167cm (152–180 cm), body mass 600 kg (460–750 kg). Horses included consisted of privately owned horses (n = 31), horses owned by the National Equestrian Centre at Strömsholm (n = 19), by the Swedish Horse Guards Society (n = 14), and by two riding schools (n = 12). Horses were used for dressage (n = 23), show jumping (n = 23), eventing (n = 1) or were all-round horses (n = 26). All included horses were warmbloods (62 Swedish Warmbloods, 5 Dutch Warmbloods, 3 Hanoverian Warmbloods and 4 other warmbloods).</p>
+<p>The allocation to groups based on the predominant movement asymmetry is summarised in <xref ref-type="table" rid="pone.0308996.t001">Table 1</xref>. Thirty horses were included in two groups and four horses were included in three groups. The head movement was more variable between horses as indicated by larger standard deviations and range for HDmin and HDmax groups.</p>
+<table-wrap id="pone.0308996.t001" position="float">
+<object-id pub-id-type="doi">10.1371/journal.pone.0308996.t001</object-id>
+<label>Table 1</label> <caption><title>Summary of the predominant movement asymmetries during straight line trot on a hard surface at horse’s preferred speed (slow condition).</title></caption>
+<alternatives>
+<graphic id="pone.0308996.t001g" mimetype="image" position="float" xlink:href="info:doi/10.1371/journal.pone.0308996.t001" xlink:type="simple"/>
+<table>
+<colgroup>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+</colgroup>
+<thead>
+<tr>
+<th align="justify">Group</th>
+<th align="center">Number of horses</th>
+<th align="right">Mean (mm)</th>
+<th align="right">Standard deviation</th>
+<th align="right">Range (mm)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">HDmin</td>
+<td align="center">N = 25</td>
+<td align="right">11.3</td>
+<td align="right">5.1</td>
+<td align="right">6.1–29.9</td>
+</tr>
+<tr>
+<td align="left">HDmax</td>
+<td align="center">N = 16</td>
+<td align="right">13.3</td>
+<td align="right">7.3</td>
+<td align="right">6.2–30.3</td>
+</tr>
+<tr>
+<td align="left">PDmin</td>
+<td align="center">N = 39</td>
+<td align="right">6.4</td>
+<td align="right">3.7</td>
+<td align="right">3.3–23.1</td>
+</tr>
+<tr>
+<td align="left">PDmax</td>
+<td align="center">N = 34</td>
+<td align="right">5.7</td>
+<td align="right">1.7</td>
+<td align="right">3.1–10.4</td>
+</tr>
+</tbody>
+</table>
+</alternatives>
+</table-wrap>
+</sec>
+<sec id="sec014">
+<title>Stride duration</title>
+<p>Stride duration was obtained from IMU sensors as a proxy for speed. Overall, the mean stride duration was higher during lungeing (+14–47 ms compared to straight line) and on a soft surface (+7–17 ms compared to a hard surface), <xref ref-type="table" rid="pone.0308996.t002">Table 2</xref>. Within the individual horses, the difference between the minimum and maximum stride duration recorded across all the exercise conditions was 68 ms to 227 ms (mean = 128 ms).</p>
+<table-wrap id="pone.0308996.t002" position="float">
+<object-id pub-id-type="doi">10.1371/journal.pone.0308996.t002</object-id>
+<label>Table 2</label> <caption><title>Mean (standard deviation) stride duration in ms for each exercise condition for horses with predominant forelimb related movements asymmetries (HDmin and HDmax groups) and predominant hindlimb related movement asymmetries (PDmin and PDmax groups).</title></caption>
+<alternatives>
+<graphic id="pone.0308996.t002g" mimetype="image" position="float" xlink:href="info:doi/10.1371/journal.pone.0308996.t002" xlink:type="simple"/>
+<table>
+<colgroup>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+</colgroup>
+<thead>
+<tr>
+<th align="center" colspan="2">Group</th>
+<th align="center" colspan="2">HDmin and HDmax groups</th>
+<th align="center" colspan="2">PDmin and PDmax groups</th>
+</tr>
+<tr>
+<th align="center" colspan="2">Surface</th>
+<th align="center">Hard Surface</th>
+<th align="center">Soft Surface</th>
+<th align="center">Hard Surface</th>
+<th align="center">Soft Surface</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center" rowspan="5">Direction</td>
+<td align="left">Straight</td>
+<td align="center">710.5 (46.7)</td>
+<td align="center">717.0 (45.0)</td>
+<td align="center">741.3 (54.2)</td>
+<td align="center">757.3 (50.2)</td>
+</tr>
+<tr>
+<td align="left">Inside10</td>
+<td align="center">753.1 (53.4)</td>
+<td align="center">767.1 (51.2)</td>
+<td align="center">756.9 (48.2)</td>
+<td align="center">774.3 (46.7)</td>
+</tr>
+<tr>
+<td align="left">Inside15</td>
+<td align="center">N/A</td>
+<td align="center">754.6 (46.7)</td>
+<td align="center">N/A</td>
+<td align="center">761.8 (44.9)</td>
+</tr>
+<tr>
+<td align="left">Outside10</td>
+<td align="center">750.8 (54.6)</td>
+<td align="center">763.7 (52.3)</td>
+<td align="center">758.8 (51.5)</td>
+<td align="center">772.9 (47.6)</td>
+</tr>
+<tr>
+<td align="left">Outside15</td>
+<td align="center">N/A</td>
+<td align="center">753.9 (49.8)</td>
+<td align="center">N/A</td>
+<td align="center">759.0 (46.0)</td>
+</tr>
+</tbody>
+</table>
+</alternatives>
+</table-wrap>
+</sec>
+<sec id="sec015">
+<title>Forelimb-related movement asymmetries</title>
+<p>HDmin was only significantly influenced by stride duration (p = 0.01) and not by surface or direction, i.e. the HDmin asymmetries did not differ between a straight line trot and lungeing or between the two types of surface (<xref ref-type="table" rid="pone.0308996.t003">Table 3</xref>). The estimate of the stride duration coefficient indicates that for lower stride duration the HDmin movement asymmetry increased across all conditions by 0.03 mm for each 1 ms decrease in stride duration (<xref ref-type="table" rid="pone.0308996.t003">Table 3</xref>). This would result in up to 1.7mm increase in HDmin during lungeing due to an associated increase in stride duration.</p>
+<table-wrap id="pone.0308996.t003" position="float">
+<object-id pub-id-type="doi">10.1371/journal.pone.0308996.t003</object-id>
+<label>Table 3</label> <caption><title>Summary of results for the linear mixed models for horses with predominant forelimb related movement asymmetries (HDmin and HDmax groups).</title></caption>
+<alternatives>
+<graphic id="pone.0308996.t003g" mimetype="image" position="float" xlink:href="info:doi/10.1371/journal.pone.0308996.t003" xlink:type="simple"/>
+<table>
+<colgroup>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+</colgroup>
+<thead>
+<tr>
+<th align="left" style="background-color:#F2F2F2">Group</th>
+<th align="left" style="background-color:#F2F2F2">Fixed factors</th>
+<th align="center" style="background-color:#F2F2F2">p-value</th>
+<th align="center" colspan="2" style="background-color:#F2F2F2">Exercise Condition</th>
+<th align="center" style="background-color:#F2F2F2">Estimate (95% confidence interval)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"> HDmin</td>
+<td align="left">Intercept</td>
+<td align="right"><bold>&lt;0.001</bold></td>
+<td align="right">-</td>
+<td align="right"/>
+<td align="center">27.9 (13.2, 42.6)</td>
+</tr>
+<tr>
+<td align="left">(N = 25)</td>
+<td align="left">Direction</td>
+<td align="right">0.12</td>
+<td align="right">-</td>
+<td align="right"/>
+<td align="center"/>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">Surface</td>
+<td align="right">0.39</td>
+<td align="right">-</td>
+<td align="right"/>
+<td align="center"/>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">Stride duration</td>
+<td align="right"><bold>0.01</bold></td>
+<td align="right">-</td>
+<td align="right"/>
+<td align="center">-0.03 (-0.05, -0.005)</td>
+</tr>
+<tr>
+<td align="left"> HDmax</td>
+<td align="left">Intercept</td>
+<td align="right">0.17</td>
+<td align="right">-</td>
+<td align="right"/>
+<td align="center"/>
+</tr>
+<tr>
+<td align="left">(N = 16)</td>
+<td align="left">Direction</td>
+<td align="right">0.35</td>
+<td align="right">-</td>
+<td align="right"/>
+<td align="center"/>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">Surface</td>
+<td align="right">0.31</td>
+<td align="right">-</td>
+<td align="right"/>
+<td align="center"/>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">Stride duration</td>
+<td align="right">0.80</td>
+<td align="right">-</td>
+<td align="right"/>
+<td align="center">-0.008 (-0.08, 0.06)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">Direction * Surface<sup>a</sup></td>
+<td align="right"><bold>0.002</bold></td>
+<td align="left">Inside 10</td>
+<td align="left">Hard</td>
+<td align="center">11.4 (7.6, 15.1)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="right"/>
+<td align="left"/>
+<td align="left">Soft</td>
+<td align="center">6.5 (2.7, 10.3)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="right"/>
+<td align="left">Inside15</td>
+<td align="left">Soft</td>
+<td align="center">6.6 (2.8, 10.3)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="right"/>
+<td align="left">Outside10</td>
+<td align="left">Hard</td>
+<td align="center">7.4 (3.7, 11.2)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="right"/>
+<td align="left"/>
+<td align="left">Soft</td>
+<td align="center">10.4 (6.7, 14.1)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="right"/>
+<td align="left">Outside15</td>
+<td align="left">Soft</td>
+<td align="center">11.6 (7.8, 15.4)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="right"/>
+<td align="left">Straight</td>
+<td align="left">Soft</td>
+<td align="center">11.3 (7.4, 15.3)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="right"/>
+<td align="left">Straight</td>
+<td align="left">Hard</td>
+<td align="center">11.2 (7.2, 15.3)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">Direction *Surface <break/>*Stride duration</td>
+<td align="right"><bold>0.03</bold></td>
+<td align="left">Inside10</td>
+<td align="left">Hard</td>
+<td align="center">-0.03 (-0.1, 0.05)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="right"/>
+<td align="left"/>
+<td align="left">Soft</td>
+<td align="center">0.05 (-0.03, 0.1)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="right"/>
+<td align="left">Inside15</td>
+<td align="left">Soft</td>
+<td align="center">0.02 (-0.06, 0.1)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="right"/>
+<td align="left">Outside10</td>
+<td align="left">Hard</td>
+<td align="center">0.05 (-0.03, 0.1)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="right"/>
+<td align="left"/>
+<td align="left">Soft</td>
+<td align="center">-0.09 (-0.09, 0.07)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="right"/>
+<td align="left">Outside15</td>
+<td align="left">Soft</td>
+<td align="center">-0.01 (-0.01, 0.07)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="right"/>
+<td align="left">Straight</td>
+<td align="left">Hard</td>
+<td align="center">-0.03 (-0.1, 0.06)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="right"/>
+<td align="right"/>
+<td align="left">Soft</td>
+<td align="center">0</td>
+</tr>
+</tbody>
+</table>
+</alternatives>
+<table-wrap-foot>
+<fn id="t003fn001"><p>HDmin mean difference between the two halves of a stride for vertical displacement minima of head, HDmax mean difference between the two halves of a stride for vertical displacement maxima of head. Inside or outside refers to the position on the circle for the limb to which the predominant movement asymmetry was assigned to during straight line trot on hard surface at slow speed (higher stride duration), 10 or 15 refers to the diameter of the circle (in m). The estimates indicate movement asymmetry in mm except for terms which include stride duration where the values indicate mm change in movement asymmetry per ms change in stride duration.</p></fn>
+<fn id="t003fn002"><p><sup>a</sup> HDmax estimated marginal means evaluated at mean stride duration of 754ms</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>Although the 3-way interaction of direction, surface and stride duration was significant in the HDmax model (p = 0.03), the confidence intervals of the coefficient estimates included zero (Table 3) and there was no apparent pattern of how surface type influenced HDmax asymmetries (<xref ref-type="fig" rid="pone.0308996.g002">Fig 2</xref>).</p>
+<fig id="pone.0308996.g002" position="float">
+<object-id pub-id-type="doi">10.1371/journal.pone.0308996.g002</object-id>
+<label>Fig 2</label>
+<caption>
+<title>Three-way interaction plot for direction and stride duration for horses with predominant HDmax movement asymmetries (N = 16 horses).</title>
+<p>Solid lines represent soft surface condition and dashed lines represent hard surface condition. HDmax mean difference between the two halves of a stride for vertical displacement maxima of head. Inside or outside refers to the position on the circle for the limb to which the baseline movement asymmetry was assigned to during a straight-line trot on hard surface at slow speed. 10 or 15 refers to the diameter of the circle (in m).</p>
+</caption>
+<graphic mimetype="image" position="float" xlink:href="info:doi/10.1371/journal.pone.0308996.g002" xlink:type="simple"/>
+</fig>
+</sec>
+<sec id="sec016">
+<title>Hindlimb-related movement asymmetries</title>
+<p>PDmin asymmetries were influenced by stride duration but the pattern was not the same across all the direction conditions as indicated but the significant interaction between direction and stride duration (p = &lt;0.001, <xref ref-type="table" rid="pone.0308996.t004">Table 4</xref>). Per 1 ms decrease in stride duration, the PDmin asymmetries increased by 0.02 mm for a straight-line trot condition and by 0.04 mm when the assigned hindlimb was on the inside of a circle (<xref ref-type="fig" rid="pone.0308996.g003">Fig 3</xref>). When the assigned hindlimb was on the outside, the PDmin asymmetries decreased by 0.01 mm for each 1 ms decrease in stride duration. When evaluated at mean stride duration (754 ms), the PDmin asymmetries were greater with the assigned hindlimb on the inside of a circle (10 mm) and smaller when the hindlimb was on the outside the circle (1.7–1.8 mm) in comparison to the straight-line trot (5.5 mm). There was no significant difference in PDmin asymmetries between lungeing on a 10 m or a 15 m circle and between the two types of surfaces.</p>
+<fig id="pone.0308996.g003" position="float">
+<object-id pub-id-type="doi">10.1371/journal.pone.0308996.g003</object-id>
+<label>Fig 3</label>
+<caption>
+<title>Two-way interaction plot for direction and stride duration for horses with predominant PDmin movement asymmetries (N = 39 horses).</title>
+<p>PDmin mean difference between the two halves of a stride for vertical displacement minima of pelvis. Inside or outside refers to the position on the circle for the hindlimb to which the baseline movement asymmetry was assigned to during a straight line trot on hard surface at slow speed. 10 or 15 refers to the diameter of the circle (in m).</p>
+</caption>
+<graphic mimetype="image" position="float" xlink:href="info:doi/10.1371/journal.pone.0308996.g003" xlink:type="simple"/>
+</fig>
+<table-wrap id="pone.0308996.t004" position="float">
+<object-id pub-id-type="doi">10.1371/journal.pone.0308996.t004</object-id>
+<label>Table 4</label> <caption><title>Summary of results for the linear mixed models for horses with predominant hindlimb related movement asymmetries (PDmin and PDmax groups).</title></caption>
+<alternatives>
+<graphic id="pone.0308996.t004g" mimetype="image" position="float" xlink:href="info:doi/10.1371/journal.pone.0308996.t004" xlink:type="simple"/>
+<table>
+<colgroup>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+</colgroup>
+<thead>
+<tr>
+<th align="left" style="background-color:#F2F2F2">Group</th>
+<th align="left" style="background-color:#F2F2F2">Fixed factors</th>
+<th align="center" style="background-color:#F2F2F2">p-value</th>
+<th align="center" style="background-color:#F2F2F2">Exercise Condition</th>
+<th align="center" style="background-color:#F2F2F2">Estimate (95% confidence interval)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"> PDmin</td>
+<td align="left">Intercept</td>
+<td align="right"><bold>&lt;0.001</bold></td>
+<td align="center">-</td>
+<td align="center">18.8 (8.8, 28.8)</td>
+</tr>
+<tr>
+<td align="left">(N = 39)</td>
+<td align="left">Direction<sup>a</sup></td>
+<td align="right"><bold>&lt;0.001</bold></td>
+<td align="center">Inside10</td>
+<td align="center">10.0 (8.7, 11.2)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="right"/>
+<td align="center">Inside15</td>
+<td align="center">10.0 (8.6, 11.4)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="right"/>
+<td align="center">Outside10</td>
+<td align="center">1.8 (0.5, 3.0)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="right"/>
+<td align="center">Outside15</td>
+<td align="center">1.7 (0.3, 3.1)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="right"/>
+<td align="center">Straight</td>
+<td align="center">5.5 (4.2, 6.8)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">Surface</td>
+<td align="right">0.18</td>
+<td align="center">-</td>
+<td align="right"/>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">Stride duration</td>
+<td align="right"><bold>0.007</bold></td>
+<td align="center">-</td>
+<td align="center">-0.02 (-0.03, 0.004)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">Direction * Stride duration</td>
+<td align="right"><bold>&lt;0.001</bold></td>
+<td align="center">Inside10</td>
+<td align="center">-0.02 (-0.04, -0.02)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="right"/>
+<td align="center">Inside15</td>
+<td align="center">-0.02 (-0.04, -0.02)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="right"/>
+<td align="center">Outside10</td>
+<td align="center">0.03 (0.008, 0.04)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="right"/>
+<td align="center">Outside15</td>
+<td align="center">0.03 (0.006, 0.05)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="right"/>
+<td align="center">Straight</td>
+<td align="center">0</td>
+</tr>
+<tr>
+<td align="left"> PDmax</td>
+<td align="left">Intercept</td>
+<td align="right"><bold>0.001</bold></td>
+<td align="center">-</td>
+<td align="center">10.5 (4.5, 16.5)</td>
+</tr>
+<tr>
+<td align="left">(N = 34)</td>
+<td align="left">Direction<sup>a</sup></td>
+<td align="right"><bold>&lt;0.001</bold></td>
+<td align="center">Inside10</td>
+<td align="center">2.9 (1.9, 3.8)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="right"/>
+<td align="center">Inside15</td>
+<td align="center">3.4 (2.3, 4.6)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="right"/>
+<td align="center">Outside10</td>
+<td align="center">5.4 (4.4, 6.4)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="right"/>
+<td align="center">Outside15</td>
+<td align="center">5.4 (4.3, 6.6)</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="right"/>
+<td align="center">Straight</td>
+<td align="center">4.7 (3.7, 5.8)</td>
+</tr>
+<tr>
+<td align="left" rowspan="7"/>
+<td align="left" rowspan="7"/>
+<td align="right" rowspan="7"/>
+<td align="center" colspan="2">Significantly different pairwise comparisons</td>
+</tr>
+<tr>
+<td align="center" colspan="2">(all p&lt;0.001)</td>
+</tr>
+<tr>
+<td align="center" colspan="2">Straight-Inside10</td>
+</tr>
+<tr>
+<td align="center" colspan="2">Inside10-Outside10</td>
+</tr>
+<tr>
+<td align="center" colspan="2">Inside10-Outside15</td>
+</tr>
+<tr>
+<td align="center" colspan="2">Inside15-Outside10</td>
+</tr>
+<tr>
+<td align="center" colspan="2">Inside15-Outside15</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">Surface</td>
+<td align="right">0.14</td>
+<td align="center">-</td>
+<td align="right"/>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">Stride duration</td>
+<td align="right">0.06</td>
+<td align="center">-</td>
+<td align="right"/>
+</tr>
+</tbody>
+</table>
+</alternatives>
+<table-wrap-foot>
+<fn id="t004fn001"><p>PDmin mean difference between the two halves of a stride for vertical displacement minima of pelvis, PDmax mean difference between the two halves of a stride for vertical displacement maxima of pelvis. Inside or outside refers to the position on the circle for the limb to which the predominant movement asymmetry was assigned to during straight line trot on hard surface at slow speed (higher stride duration), 10 or 15 refers to the diameter of the circle (in m). The estimates indicate movement asymmetry in mm except for terms which include stride duration where the values indicate mm change in movement asymmetry per ms change in stride duration.</p></fn>
+<fn id="t004fn002"><p><sup>a</sup> PDmin and PDmax estimated marginal means evaluated at mean stride duration of 754 ms.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>PDmax asymmetries were significantly affected only by direction (p&lt;0.001, Table 4). The PDmax asymmetries were lower when the assigned hindlimb was on the inside of a circle (2.9–3.4 mm) than when the assigned hindlimb was on the outside (5.4 mm). Compared to the straight-line trot, the PDmax asymmetries were lower (by 1.8 mm) when the assigned hindlimb was on the inside of a 10m circle.</p>
+</sec>
+</sec>
+<sec id="sec017" sec-type="conclusions">
+<title>Discussion</title>
+<p>This study investigated how stride duration, surface type and lungeing in circles of different sizes influenced objectively measured head and pelvis movement asymmetries in riding horses in full training. As expected, circular motion systematically affected pelvic movement asymmetries but not head movement asymmetries, i.e. the pelvic asymmetries differed between straight line trot and lungeing. On the other hand, the asymmetries were not different between the 10 m and 15 m circles or the two surface types. Consequently, movement asymmetries recorded in this population of horses in ridden work remained consistent despite some variation in circle size and surface type. However, the gait should be kept as consistent as possible between multiple evaluations as lower stride duration resulted in greater movement asymmetries.</p>
+<sec id="sec018">
+<title>The effect of circular motion on movement asymmetries</title>
+<p>Head and pelvic movement asymmetries during lungeing were previously observed even horses with symmetrical movement on a straight line lungeing [<xref ref-type="bibr" rid="pone.0308996.ref002">2</xref>–<xref ref-type="bibr" rid="pone.0308996.ref005">5</xref>]. These asymmetrical patterns could be attributed to the differences in angulation, forces and weight-bearing time between the inside and outside limbs [<xref ref-type="bibr" rid="pone.0308996.ref007">7</xref>, <xref ref-type="bibr" rid="pone.0308996.ref008">8</xref>, <xref ref-type="bibr" rid="pone.0308996.ref025">25</xref>]. In horses with movement asymmetries, these circle-related asymmetries can potentially increase or decrease pre-existing movement asymmetries depending on whether the assigned limb is on the inside or outside of a circle. Despite this, the head movement asymmetries did not increase during lungeing even though the horses in this study presented with asymmetries above thresholds recommended for clinical use. Same results were reported for reining horses in training, although that study only evaluated the horses on a soft surface [<xref ref-type="bibr" rid="pone.0308996.ref026">26</xref>]. In contrast, another study identified greater HDmin asymmetries when the assigned forelimb was on the inside of a circle during lunging on hard surface [<xref ref-type="bibr" rid="pone.0308996.ref011">11</xref>]. These contradicting results might be due to heterogenous population of horses with a varied degree of movement asymmetries. Although the horses used in this and the two earlier studies were in ridden work and were considered sound by their owners, a full lameness examination was not carried out. Therefore, it is not possible to say whether any of these asymmetries were due to underlying pathologies. It is currently unknown whether asymmetries related to pain are affected by circular motion differently to asymmetries arising from laterality or normal biological variation. Consequently, further studies are warranted to establish how head movement asymmetries are affected by lungeing for specific forelimb lesions in clinically lame horses.</p>
+<p>In agreement with our hypothesis, pelvis movement asymmetries were systematically influence by circular motion. The PDmin asymmetries increased when the assigned hindlimb was on the inside of a circle and decreased when the hindlimb was on the outside, a finding in line with previous studies [<xref ref-type="bibr" rid="pone.0308996.ref003">3</xref>, <xref ref-type="bibr" rid="pone.0308996.ref012">12</xref>, <xref ref-type="bibr" rid="pone.0308996.ref026">26</xref>, <xref ref-type="bibr" rid="pone.0308996.ref027">27</xref>]. During lungeing, the pelvis is held more vertically (with less inward lean) during the inside hindlimb stance compared to the outside hindlimb stance [<xref ref-type="bibr" rid="pone.0308996.ref006">6</xref>]. This might explain why even horses with no pre-existing movement asymmetries display asymmetrical pelvic movement patterns during circular motion [<xref ref-type="bibr" rid="pone.0308996.ref002">2</xref>, <xref ref-type="bibr" rid="pone.0308996.ref004">4</xref>, <xref ref-type="bibr" rid="pone.0308996.ref026">26</xref>]. Consequently, the increase in PDmin asymmetries in one lungeing direction (‘inside’) and the decrease in the other direction (‘outside’) may be related to altered torso orientation on circles [<xref ref-type="bibr" rid="pone.0308996.ref006">6</xref>].</p>
+<p>The PDmax asymmetries were also influenced by lungeing in this study but the only significant difference from a straight-line trot was a decrease in PDmax when the assigned hindlimb was on the inside of a 10-meter circle. On a circle, the outside hindlimb has to travel further [<xref ref-type="bibr" rid="pone.0308996.ref007">7</xref>] and the pelvis might rise less after the outside hindlimb stance in order to cover the increased horizontal distance [<xref ref-type="bibr" rid="pone.0308996.ref004">4</xref>]. In horses with PDmax asymmetries, this would results in a more symmetrical pelvis upward movement when the assigned hindlimb is positioned on the inside of a circle, as seen in this study and previously [<xref ref-type="bibr" rid="pone.0308996.ref026">26</xref>]. Nevertheless, the decrease in PDmax during lungeing in the present study was only small (1.8 mm) and lower than the repeatability thresholds previously established for this system [<xref ref-type="bibr" rid="pone.0308996.ref023">23</xref>] while the changes in PDmin asymmetries were above the repeatability threshold (&gt;3 mm). Therefore, based on the results from this and earlier studies [<xref ref-type="bibr" rid="pone.0308996.ref003">3</xref>, <xref ref-type="bibr" rid="pone.0308996.ref012">12</xref>, <xref ref-type="bibr" rid="pone.0308996.ref026">26</xref>, <xref ref-type="bibr" rid="pone.0308996.ref027">27</xref>], it appears that circular motion affects asymmetries related to reduced weight-bearing more than those related to reduced propulsion in hindlimbs. Future studies should investigate how specific hindlimb orthopaedic conditions are affected by lungeing and the position of the limb on the circle.</p>
+<p>Finally, as the circle size is often not standardized during lungeing evaluation, it is important to understand how variation in a circle size might influence movement asymmetries. In previous studies, a smaller circle diameter resulted in greater body lean and, consequently, greater upper body movement asymmetries [<xref ref-type="bibr" rid="pone.0308996.ref009">9</xref>, <xref ref-type="bibr" rid="pone.0308996.ref010">10</xref>]. In the present study, however, no difference in movement asymmetries was seen between the two circle sizes. Consequently, the circles size might not have to be tightly controlled as small variation in a circle size (here a 5-meter difference in diameter) did not result in significant changes in movement asymmetries.</p>
+</sec>
+<sec id="sec019">
+<title>The effect of surface type on movement asymmetries</title>
+<p>Clinical experience suggests that lameness for certain orthopaedic conditions can be exacerbated on a soft or a hard surface [<xref ref-type="bibr" rid="pone.0308996.ref001">1</xref>]; for example, horses with foot pain often perform worse on a hard surface while horses with suspensory desmitis or tendonitis tend to be more lame on a soft surface. Yet, only small number of studies investigated how changing a surface type affects movement asymmetries [<xref ref-type="bibr" rid="pone.0308996.ref011">11</xref>, <xref ref-type="bibr" rid="pone.0308996.ref013">13</xref>, <xref ref-type="bibr" rid="pone.0308996.ref028">28</xref>].</p>
+<p>Some influence of surface type was previously demonstrated in horses in ridden work with movement asymmetries above thresholds recommended for clinical use [<xref ref-type="bibr" rid="pone.0308996.ref011">11</xref>, <xref ref-type="bibr" rid="pone.0308996.ref013">13</xref>]. Greater asymmetries were identified for HDmin on a soft surface during straight line trot and for PDmax on a hard surface during lungeing with the assigned hindlimb on the inside of a circle [<xref ref-type="bibr" rid="pone.0308996.ref013">13</xref>]. Although statistically significant, the size of the effect was small with only a 2 mm difference in asymmetries between the two surfaces. Given that these values are below the repeatability thresholds of IMU-based systems [<xref ref-type="bibr" rid="pone.0308996.ref023">23</xref>], such small changes might be simply due to normal variation between runs and not due to changes in the surface type. Indeed, this seems to be supported by the results from the present study as there was no difference in head and pelvic movement asymmetries between the evaluations on the soft and hard surfaces. In contrast, a much greater impact of a surface type was observed in another study with the HDmin asymmetries reaching much great values during lungeing on hard surface when the assigned forelimb was on the inside of a circle compared to the outside lungeing condition and lungeing on soft surface [<xref ref-type="bibr" rid="pone.0308996.ref011">11</xref>]. It should be noted that full clinical examination was not carried out in this or the earlier studies so it cannot be ruled out that some of the horses had underlying pathologies. This could have, in turn, influenced how the movement asymmetries changed on the different surfaces possibly explaining these contradicting results.</p>
+<p>ln clinically lame horses, only PDmax asymmetries were affected by surface type with greater changes identified on hard surface following successful diagnostic analgesia [<xref ref-type="bibr" rid="pone.0308996.ref028">28</xref>]. However, as diagnosis for these horses was not provided, it is not possible to say whether certain orthopaedic conditions result in greater asymmetries either on hard or soft surface. Further studies of clinically lame horses with confirmed diagnosis are warranted to better understand how the type of surface, possibly in combination with circular motion, influences movement asymmetries for different types of orthopaedic lesions.</p>
+</sec>
+<sec id="sec020">
+<title>Considerations for repeated evaluations</title>
+<p>Results from previous research suggest that movement asymmetries can increase with increasing speed [<xref ref-type="bibr" rid="pone.0308996.ref015">15</xref>, <xref ref-type="bibr" rid="pone.0308996.ref017">17</xref>, <xref ref-type="bibr" rid="pone.0308996.ref018">18</xref>]. This raises a question of how tightly the trotting speed needs to be controlled if multiple assessments are carried out and by how much the movement asymmetries can vary due to inconsistencies in trotting speed. This is particularly relevant in the clinical practice as speed is rarely strictly controlled or recorded when horses are evaluated during multiple runs or under different conditions. In addition, surface type also influences speed as horses were shown to trot slower on soft artificial arena surface compared to hard surface [<xref ref-type="bibr" rid="pone.0308996.ref029">29</xref>] and in a sand arena compared to asphalt [<xref ref-type="bibr" rid="pone.0308996.ref030">30</xref>]. This is particularly relevant when comparing straight line and lungeing conditions as horses are often trotted in hand on a hard surface but lunged on a soft surface which makes comparison of movement asymmetries between the two conditions challenging.</p>
+<p>In the present study, lower stride duration (a proxy for higher speed) resulted in greater HDmin asymmetries. This increase in HDmin asymmetries might be linked to increased load placed on the affected forelimb due to greater peak vertical forces in forelimbs at higher trotting speeds [<xref ref-type="bibr" rid="pone.0308996.ref019">19</xref>, <xref ref-type="bibr" rid="pone.0308996.ref031">31</xref>], However, results from previous studies are somewhat contradicting. In forelimb lame horses evaluated on a treadmill, one study identified a positive association between speed and head movement asymmetries but only in horses with more severe forelimb lameness [<xref ref-type="bibr" rid="pone.0308996.ref015">15</xref>]. In contrast, another study found no effect of speed on head movement asymmetries in horses with mild to moderate forelimb lameness [<xref ref-type="bibr" rid="pone.0308996.ref018">18</xref>]. However, in the latter study, most horses presented with both forelimb and hindlimb lameness which might have influenced the results. For overground locomotion, positive relationship between head movement asymmetries and speed was only identified during lungeing but not during a straight-line assessment [<xref ref-type="bibr" rid="pone.0308996.ref017">17</xref>] which is only in partial agreement with the results from this study. In the present study, stride duration was used as a proxy for speed as stride duration can be readily obtained from IMU sensors. In general, as speed increases, the stride duration decreases [<xref ref-type="bibr" rid="pone.0308996.ref018">18</xref>–<xref ref-type="bibr" rid="pone.0308996.ref020">20</xref>]. However, stride duration can also change while the horse maintains the same speed, for example if they switch from high stride frequency and shorter strides to lower stride frequency and longer strides. Consequently, the results might vary if stride duration is used instead of direct speed measurement.</p>
+<p>Changes in stride duration also influenced PDmin asymmetries in the present study. During a straight line trot, lower stride duration (a proxy for higher speed) resulted in greater PDmin asymmetries. Similarly, PDmin asymmetries were shown to increase with speed in hindlimb lame horses evaluated on a treadmill [<xref ref-type="bibr" rid="pone.0308996.ref018">18</xref>]. In contrast, PDmin asymmetries in subtly lame horses were not affected by speed during a straight-line trot evaluation [<xref ref-type="bibr" rid="pone.0308996.ref017">17</xref>]. On the other hand, the PDmin asymmetries increased with speed during lungeing which would suggest that keeping speed consistent might be more important for lungeing assessment. This is partially supported by the findings from the present study as the coefficient estimate for stride duration was greater for lungeing with the assigned limb on the inside of a circle compared to a straight-line trot. However, for the outside lungeing condition, the coefficient estimate was the smallest. Consequently, any given change in stride duration would result in proportionately greater changes in PDmin asymmetries during lungeing with the assigned limb on the inside compared to a straight-line trot and lungeing with the limb on the outside. These differences might be attributed to greater angulation and increased weight-bearing time of the inside limb during lungeing [<xref ref-type="bibr" rid="pone.0308996.ref007">7</xref>, <xref ref-type="bibr" rid="pone.0308996.ref008">8</xref>, <xref ref-type="bibr" rid="pone.0308996.ref025">25</xref>]. However, further studies are needed to better understand the mechanism of how horses adapt to changes in speed on a circle and how this impacts movement of the different upper body segments. Interestingly, HDmax and PDmax asymmetries in this study were not affected by changes in stride duration, a finding which is in line with previous research [<xref ref-type="bibr" rid="pone.0308996.ref017">17</xref>, <xref ref-type="bibr" rid="pone.0308996.ref018">18</xref>, <xref ref-type="bibr" rid="pone.0308996.ref026">26</xref>]. This would suggest that asymmetries related to propulsion deficits might not be affected by changes in speed or stride duration. This aspect warrants further investigation, especially in clinically lame horses with orthopaedic lesions that might with affect propulsion.</p>
+</sec>
+</sec>
+<sec id="sec021">
+<title>Limitations</title>
+<p>The aim of this study was to assess how these asymmetries, which are common in many horses in training, changed under different conditions on a given day. The horses included in this study were considered fit to continue in their regular ridden training by the study’s veterinarian even though they were all presenting with a degree of movement asymmetries above thresholds that are often used for lameness screening [<xref ref-type="bibr" rid="pone.0308996.ref023">23</xref>]. While movement asymmetries are often associated with lameness, not all movement asymmetries can be attributed to pain. When movement asymmetries were evaluated in a similar population of horses with no reported lameness issues by the owner [<xref ref-type="bibr" rid="pone.0308996.ref012">12</xref>], 70% of horses had movement asymmetries above the thresholds used for the inclusion in this study. Similarly, majority of polo ponies [<xref ref-type="bibr" rid="pone.0308996.ref032">32</xref>], Quarter Horses [<xref ref-type="bibr" rid="pone.0308996.ref026">26</xref>] and racehorses in training [<xref ref-type="bibr" rid="pone.0308996.ref033">33</xref>] presented with movement asymmetries. However, as the horses in this study did not go through a full lameness workup, the cause of the asymmetries was unknown. Consequently, it is not possible to rule out that some horses might have had underlying orthopaedic conditions which could have influenced the results.</p>
+<p>Ideally, the data collection should be carried out at the same location to eliminate any variation due to different properties of surface which are common between different locations [<xref ref-type="bibr" rid="pone.0308996.ref034">34</xref>]. However, this is not always practical when recruiting participants for equine studies. Consequently, the exact specification of ‘soft’ and ‘hard’ surface varied between locations but the classification as ‘soft’ or ‘hard’ surface was representative of what would be used during orthopaedic evaluation in the field; e.g. ‘soft’ surface was any arena surface regardless of properties. Nevertheless, the surface was kept consistent for each horse, i.e. each horse was evaluated on the same soft or hard surface across the conditions (for both straight line and lungeing).</p>
+</sec>
+<sec id="sec022" sec-type="conclusions">
+<title>Conclusion</title>
+<p>In the riding horses in full work included in this study, changes in stride duration influenced head and pelvis movement asymmetries, highlighting the importance of keeping trotting speed consistent across trials. In addition, pelvic asymmetries were also systematically influence by circular motion but the pattern was different for asymmetries related to hindlimb weightbearing deficits (PDmin) and for asymmetries related to hindlimb propulsion deficits (PDmax). When compared to the straight-line trot condition, the PDmin asymmetries increased and PDmax asymmetries decreased when the hindlimb to which the asymmetry was assigned to was on the inside of a circle. When the affected hindlimb was on the outside, PDmin asymmetries decreased but PDmax asymmetries did not change. Interestingly, the variation in a surface type or the circle size did not influence movement asymmetries. Consequently, keeping surface type and circle size consistent between multiple lungeing evaluations might not be as important as controlling trotting speed. Further studies of horses with confirmed clinical diagnoses are needed to provide evidence of how movement asymmetries for specific orthopaedic conditions are influenced by circular motion, the type of surface and speed.</p>
+</sec>
+<sec id="sec023" sec-type="supplementary-material">
+<title>Supporting information</title>
+<supplementary-material id="pone.0308996.s001" mimetype="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" position="float" xlink:href="info:doi/10.1371/journal.pone.0308996.s001" xlink:type="simple">
+<label>S1 Table</label>
+<caption>
+<title>Full dataset with movement asymmetry values of horses included in this study.</title>
+<p>(XLSX)</p>
+</caption>
+</supplementary-material>
+</sec>
+</body>
+<back>
+<ref-list>
+<title>References</title>
+<ref id="pone.0308996.ref001"><label>1</label><mixed-citation publication-type="book" xlink:type="simple"><name name-style="western"><surname>Ross</surname> <given-names>MW</given-names></name>. <chapter-title>Chapter 7—Movement</chapter-title>. In: <name name-style="western"><surname>Ross</surname> <given-names>MW</given-names></name>, <name name-style="western"><surname>Dyson</surname> <given-names>SJ</given-names></name>, editors. <source>Diagnosis and Management of Lameness in the Horse (Second Edition).</source> <publisher-loc>Saint Louis</publisher-loc>: <publisher-name>W.B. Saunders</publisher-name>; <year>2011</year>. pp. <fpage>64</fpage>–<lpage>80</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/B978-1-4160-6069-7.00007%26%23x2013%3B9" xlink:type="simple">10.1016/B978-1-4160-6069-7.00007–9</ext-link></comment></mixed-citation></ref>
+<ref id="pone.0308996.ref002"><label>2</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Starke</surname> <given-names>SD</given-names></name>, <name name-style="western"><surname>Willems</surname> <given-names>E</given-names></name>, <name name-style="western"><surname>May</surname> <given-names>SA</given-names></name>, <name name-style="western"><surname>Pfau</surname> <given-names>T</given-names></name>. <article-title>Vertical head and trunk movement adaptations of sound horses trotting in a circle on a hard surface</article-title>. <source>The Veterinary Journal</source>. <year>2012</year>;<volume>193</volume>: <fpage>73</fpage>–<lpage>80</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.tvjl.2011.10.019" xlink:type="simple">10.1016/j.tvjl.2011.10.019</ext-link></comment> <object-id pub-id-type="pmid">22104508</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref003"><label>3</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Rhodin</surname> <given-names>M</given-names></name>, <name name-style="western"><surname>Pfau</surname> <given-names>T</given-names></name>, <name name-style="western"><surname>Roepstorff</surname> <given-names>L</given-names></name>, <name name-style="western"><surname>Egenvall</surname> <given-names>A</given-names></name>. <article-title>Effect of lungeing on head and pelvic movement asymmetry in horses with induced lameness</article-title>. <source>The Veterinary Journal</source>. <year>2013</year>;<volume>198</volume>: <fpage>e39</fpage>–<lpage>e45</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.tvjl.2013.09.031" xlink:type="simple">10.1016/j.tvjl.2013.09.031</ext-link></comment> <object-id pub-id-type="pmid">24140227</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref004"><label>4</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Rhodin</surname> <given-names>M</given-names></name>, <name name-style="western"><surname>Roepstorff</surname> <given-names>L</given-names></name>, <name name-style="western"><surname>French</surname> <given-names>A</given-names></name>, <name name-style="western"><surname>Keegan</surname> <given-names>KG</given-names></name>, <name name-style="western"><surname>Pfau</surname> <given-names>T</given-names></name>, <name name-style="western"><surname>Egenvall</surname> <given-names>A</given-names></name>. <article-title>Head and pelvic movement asymmetry during lungeing in horses with symmetrical movement on the straight</article-title>. <source>Equine Vet J</source>. <year>2016</year>;<volume>48</volume>: <fpage>315</fpage>–<lpage>320</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1111/evj.12446" xlink:type="simple">10.1111/evj.12446</ext-link></comment> <object-id pub-id-type="pmid">25808700</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref005"><label>5</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Persson-Sjodin</surname> <given-names>E</given-names></name>, <name name-style="western"><surname>Hernlund</surname> <given-names>E</given-names></name>, <name name-style="western"><surname>Pfau</surname> <given-names>T</given-names></name>, <name name-style="western"><surname>Haubro Andersen</surname> <given-names>P</given-names></name>, <name name-style="western"><surname>Rhodin</surname> <given-names>M</given-names></name>. <article-title>Influence of seating styles on head and pelvic vertical movement symmetry in horses ridden at trot.</article-title> <name name-style="western"><surname>Loor</surname> <given-names>JJ</given-names></name>, editor. <source>PLoS ONE.</source> <year>2018</year>;<volume>13</volume>: <fpage>e0195341</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1371/journal.pone.0195341" xlink:type="simple">10.1371/journal.pone.0195341</ext-link></comment> <object-id pub-id-type="pmid">29621299</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref006"><label>6</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Clayton</surname> <given-names>HM</given-names></name>, <name name-style="western"><surname>Sha</surname> <given-names>DH</given-names></name>. <article-title>Head and body centre of mass movement in horses trotting on a circular path</article-title>. <source>Equine Veterinary Journal</source>. <year>2006</year>;<volume>38</volume>: <fpage>462</fpage>–<lpage>467</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1111/j.2042-3306.2006.tb05588.x" xlink:type="simple">10.1111/j.2042-3306.2006.tb05588.x</ext-link></comment> <object-id pub-id-type="pmid">17402467</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref007"><label>7</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Hobbs</surname> <given-names>SJ</given-names></name>, <name name-style="western"><surname>Licka</surname> <given-names>T</given-names></name>, <name name-style="western"><surname>Polman</surname> <given-names>R</given-names></name>. <article-title>The difference in kinematics of horses walking, trotting and cantering on a flat and banked 10 m circle</article-title>. <source>Equine Veterinary Journal</source>. <year>2011</year>;<volume>43</volume>: <fpage>686</fpage>–<lpage>694</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1111/j.2042-3306.2010.00334.x" xlink:type="simple">10.1111/j.2042-3306.2010.00334.x</ext-link></comment> <object-id pub-id-type="pmid">21496095</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref008"><label>8</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Chateau</surname> <given-names>H</given-names></name>, <name name-style="western"><surname>Camus</surname> <given-names>M</given-names></name>, <name name-style="western"><surname>Holden-Douilly</surname> <given-names>L</given-names></name>, <name name-style="western"><surname>Falala</surname> <given-names>S</given-names></name>, <name name-style="western"><surname>Ravary</surname> <given-names>B</given-names></name>, <name name-style="western"><surname>Vergari</surname> <given-names>C</given-names></name>, <etal>et al</etal>. <article-title>Kinetics of the forelimb in horses circling on different ground surfaces at the trot</article-title>. <source>The Veterinary Journal</source>. <year>2013</year>;<volume>198</volume>: <fpage>e20</fpage>–<lpage>e26</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.tvjl.2013.09.028" xlink:type="simple">10.1016/j.tvjl.2013.09.028</ext-link></comment> <object-id pub-id-type="pmid">24511634</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref009"><label>9</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Pfau</surname> <given-names>T</given-names></name>, <name name-style="western"><surname>Stubbs</surname> <given-names>NC</given-names></name>, <name name-style="western"><surname>Kaiser</surname> <given-names>LJ</given-names></name>, <name name-style="western"><surname>Brown</surname> <given-names>LEA</given-names></name>, <name name-style="western"><surname>Clayton</surname> <given-names>HM</given-names></name>. <article-title>Effect of trotting speed and circle radius on movement symmetry in horses during lunging on a soft surface</article-title>. <source>American Journal of Veterinary Research</source>. <year>2012</year>;<volume>73</volume>: <fpage>1890</fpage>–<lpage>1899</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.2460/ajvr.73.12.1890" xlink:type="simple">10.2460/ajvr.73.12.1890</ext-link></comment> <object-id pub-id-type="pmid">23176414</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref010"><label>10</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Thomsen</surname> <given-names>M</given-names></name>, <name name-style="western"><surname>Sahl-Tjørnholm</surname> <given-names>C</given-names></name>, <name name-style="western"><surname>Sørensen</surname> <given-names>H</given-names></name>, <name name-style="western"><surname>Tolver</surname> <given-names>A</given-names></name>. <article-title>Effect of Lungeing and Circle Size on Movement Symmetry in Sound Riding Horses</article-title>. <source>Equine Veterinary Journal</source>. <year>2014</year>;<volume>46</volume>: <fpage>49</fpage>–<lpage>50</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1111/evj.12267%5F151" xlink:type="simple">10.1111/evj.12267_151</ext-link></comment></mixed-citation></ref>
+<ref id="pone.0308996.ref011"><label>11</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Pfau</surname> <given-names>T</given-names></name>, <name name-style="western"><surname>Jennings</surname> <given-names>C</given-names></name>, <name name-style="western"><surname>Mitchell</surname> <given-names>H</given-names></name>, <name name-style="western"><surname>Olsen</surname> <given-names>E</given-names></name>, <name name-style="western"><surname>Walker</surname> <given-names>A</given-names></name>, <name name-style="western"><surname>Egenvall</surname> <given-names>A</given-names></name>, <etal>et al</etal>. <article-title>Lungeing on hard and soft surfaces: Movement symmetry of trotting horses considered sound by their owners</article-title>. <source>Equine Vet J</source>. <year>2016</year>;<volume>48</volume>: <fpage>83</fpage>–<lpage>89</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1111/evj.12374" xlink:type="simple">10.1111/evj.12374</ext-link></comment> <object-id pub-id-type="pmid">25297461</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref012"><label>12</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Rhodin</surname> <given-names>M</given-names></name>, <name name-style="western"><surname>Egenvall</surname> <given-names>A</given-names></name>, <name name-style="western"><surname>Haubro Andersen</surname> <given-names>P</given-names></name>, <name name-style="western"><surname>Pfau</surname> <given-names>T</given-names></name>. <article-title>Head and pelvic movement asymmetries at trot in riding horses in training and perceived as free from lameness by the owner.</article-title> <name name-style="western"><surname>Loor</surname> <given-names>JJ</given-names></name>, editor. <source>PLoS ONE.</source> <year>2017</year>;<volume>12</volume>: <fpage>e0176253</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1371/journal.pone.0176253" xlink:type="simple">10.1371/journal.pone.0176253</ext-link></comment> <object-id pub-id-type="pmid">28441406</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref013"><label>13</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Pfau</surname> <given-names>T</given-names></name>, <name name-style="western"><surname>Persson-Sjodin</surname> <given-names>E</given-names></name>, <name name-style="western"><surname>Gardner</surname> <given-names>H</given-names></name>, <name name-style="western"><surname>Orssten</surname> <given-names>O</given-names></name>, <name name-style="western"><surname>Hernlund</surname> <given-names>E</given-names></name>, <name name-style="western"><surname>Rhodin</surname> <given-names>M</given-names></name>. <article-title>Effect of Speed and Surface Type on Individual Rein and Combined Left–Right Circle Movement Asymmetry in Horses on the Lunge.</article-title> <source>Front Vet Sci.</source> <year>2021</year>;<volume>8</volume>: <fpage>692031</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.3389/fvets.2021.692031" xlink:type="simple">10.3389/fvets.2021.692031</ext-link></comment> <object-id pub-id-type="pmid">34322537</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref014"><label>14</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Pfau</surname> <given-names>T</given-names></name>, <name name-style="western"><surname>Simons</surname> <given-names>V</given-names></name>, <name name-style="western"><surname>Rombach</surname> <given-names>N</given-names></name>, <name name-style="western"><surname>Stubbs</surname> <given-names>N</given-names></name>, <name name-style="western"><surname>Weller</surname> <given-names>R</given-names></name>. <article-title>Effect of a 4-week elastic resistance band training regimen on back kinematics in horses trotting in-hand and on the lunge</article-title>. <source>Equine Veterinary Journal</source>. <year>2017</year>;<volume>49</volume>: <fpage>829</fpage>–<lpage>835</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1111/evj.12690" xlink:type="simple">10.1111/evj.12690</ext-link></comment> <object-id pub-id-type="pmid">28432739</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref015"><label>15</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Peham</surname> <given-names>C</given-names></name>, <name name-style="western"><surname>Licka</surname> <given-names>T</given-names></name>, <name name-style="western"><surname>Mayr</surname> <given-names>A</given-names></name>, <name name-style="western"><surname>Scheidl</surname> <given-names>M</given-names></name>. <article-title>Individual Speed Dependency of Forelimb Lameness in Trotting Horses.</article-title> <source>The Veterinary Journal</source>. <year>2000</year>;<volume>160</volume>: <fpage>135</fpage>–<lpage>138</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1053/tvjl.2000.0483" xlink:type="simple">10.1053/tvjl.2000.0483</ext-link></comment> <object-id pub-id-type="pmid">10985805</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref016"><label>16</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Chateau</surname> <given-names>H</given-names></name>, <name name-style="western"><surname>Renard</surname> <given-names>L</given-names></name>, <name name-style="western"><surname>Falala</surname> <given-names>S</given-names></name>, <name name-style="western"><surname>Valette</surname> <given-names>J-P</given-names></name>, <name name-style="western"><surname>Audigié</surname> <given-names>F</given-names></name>, <name name-style="western"><surname>Pourcelot</surname> <given-names>P</given-names></name>, <etal>et al</etal>. <article-title>A method for quantifying vertical displacements of the trunk and gait symmetry in horses trotting at high speed</article-title>. <source>Computer Methods in Biomechanics and Biomedical Engineering</source>. <year>2007</year>;<volume>10</volume>: <fpage>165</fpage>–<lpage>166</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1080/10255840701479792" xlink:type="simple">10.1080/10255840701479792</ext-link></comment></mixed-citation></ref>
+<ref id="pone.0308996.ref017"><label>17</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Starke</surname> <given-names>SD</given-names></name>, <name name-style="western"><surname>Raistrick</surname> <given-names>KJ</given-names></name>, <name name-style="western"><surname>May</surname> <given-names>SA</given-names></name>, <name name-style="western"><surname>Pfau</surname> <given-names>T</given-names></name>. <article-title>The effect of trotting speed on the evaluation of subtle lameness in horses</article-title>. <source>The Veterinary Journal</source>. <year>2013</year>;<volume>197</volume>: <fpage>245</fpage>–<lpage>252</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.tvjl.2013.03.006" xlink:type="simple">10.1016/j.tvjl.2013.03.006</ext-link></comment> <object-id pub-id-type="pmid">23611486</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref018"><label>18</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Moorman</surname> <given-names>VJ</given-names></name>, <name name-style="western"><surname>Frisbie</surname> <given-names>DD</given-names></name>, <name name-style="western"><surname>Kawcak</surname> <given-names>CE</given-names></name>, <name name-style="western"><surname>McIlwraith</surname> <given-names>CW</given-names></name>. <article-title>The Effect of Horse Velocity on the Output of an Inertial Sensor System.</article-title> <source>Journal of Equine Veterinary Science</source>. <year>2017</year>;<volume>58</volume>: <fpage>34</fpage>–<lpage>39</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.jevs.2017.08.009" xlink:type="simple">10.1016/j.jevs.2017.08.009</ext-link></comment></mixed-citation></ref>
+<ref id="pone.0308996.ref019"><label>19</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>McLaughlin</surname> <given-names>RM</given-names></name>, <name name-style="western"><surname>Gaughan</surname> <given-names>EM</given-names></name>, <name name-style="western"><surname>Roush</surname> <given-names>JK</given-names></name>, <name name-style="western"><surname>Skaggs</surname> <given-names>CL</given-names></name>. <article-title>Effects of subject velocity on ground reaction force measurements and stance times in clinically normal horses at the walk and trot</article-title>. <source>Am J Vet Res</source>. <year>1996</year>;<volume>57</volume>: <fpage>7</fpage>–<lpage>11</lpage>. <object-id pub-id-type="pmid">8720231</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref020"><label>20</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Robert</surname> <given-names>C</given-names></name>, <name name-style="western"><surname>Valette</surname> <given-names>J-P</given-names></name>, <name name-style="western"><surname>Pourcelot</surname> <given-names>P</given-names></name>, <name name-style="western"><surname>Audigié</surname> <given-names>F</given-names></name>, <name name-style="western"><surname>Denoix</surname> <given-names>J-M</given-names></name>. <article-title>Effects of trotting speed on muscle activity and kinematics in saddlehorses</article-title>. <source>Equine Veterinary Journal</source>. <year>2002</year>;<volume>34</volume>: <fpage>295</fpage>–<lpage>301</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1111/j.2042-3306.2002.tb05436.x" xlink:type="simple">10.1111/j.2042-3306.2002.tb05436.x</ext-link></comment> <object-id pub-id-type="pmid">12405704</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref021"><label>21</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Persson-Sjodin</surname> <given-names>E</given-names></name>, <name name-style="western"><surname>Hernlund</surname> <given-names>E</given-names></name>, <name name-style="western"><surname>Pfau</surname> <given-names>T</given-names></name>, <name name-style="western"><surname>Andersen</surname> <given-names>PH</given-names></name>, <name name-style="western"><surname>Forsström</surname> <given-names>KH</given-names></name>, <name name-style="western"><surname>Rhodin</surname> <given-names>M</given-names></name>. <article-title>Effect of meloxicam treatment on movement asymmetry in riding horses in training.</article-title> <source>PLOS ONE.</source> <year>2019</year>;<volume>14</volume>: <fpage>e0221117</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1371/journal.pone.0221117" xlink:type="simple">10.1371/journal.pone.0221117</ext-link></comment> <object-id pub-id-type="pmid">31408491</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref022"><label>22</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Rhodin</surname> <given-names>M</given-names></name>, <name name-style="western"><surname>Persson-Sjodin</surname> <given-names>E</given-names></name>, <name name-style="western"><surname>Egenvall</surname> <given-names>A</given-names></name>, <name name-style="western"><surname>Serra Bragança</surname> <given-names>FM</given-names></name>, <name name-style="western"><surname>Pfau</surname> <given-names>T</given-names></name>, <name name-style="western"><surname>Roepstorff</surname> <given-names>L</given-names></name>, <etal>et al</etal>. <article-title>Vertical movement symmetry of the withers in horses with induced forelimb and hindlimb lameness at trot</article-title>. <source>Equine Vet J</source>. <year>2018</year>;<volume>50</volume>: <fpage>818</fpage>–<lpage>824</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1111/evj.12844" xlink:type="simple">10.1111/evj.12844</ext-link></comment> <object-id pub-id-type="pmid">29658147</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref023"><label>23</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Keegan</surname> <given-names>KG</given-names></name>, <name name-style="western"><surname>Kramer</surname> <given-names>J</given-names></name>, <name name-style="western"><surname>Yonezawa</surname> <given-names>Y</given-names></name>, <name name-style="western"><surname>Maki</surname> <given-names>H</given-names></name>, <name name-style="western"><surname>Pai</surname> <given-names>PF</given-names></name>, <name name-style="western"><surname>Dent</surname> <given-names>EV</given-names></name>, <etal>et al</etal>. <article-title>Assessment of repeatability of a wireless, inertial sensor-based lameness evaluation system for horses</article-title>. <source>Am J Vet Res</source>. <year>2011</year>;<volume>72</volume>: <fpage>1156</fpage>–<lpage>1163</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.2460/ajvr.72.9.1156" xlink:type="simple">10.2460/ajvr.72.9.1156</ext-link></comment> <object-id pub-id-type="pmid">21879972</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref024"><label>24</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Keegan</surname> <given-names>KG</given-names></name>, <name name-style="western"><surname>Pai</surname> <given-names>PF</given-names></name>, <name name-style="western"><surname>Wilson</surname> <given-names>DA</given-names></name>, <name name-style="western"><surname>Smith</surname> <given-names>BK</given-names></name>. <article-title>Signal decomposition method of evaluating head movement to measure induced forelimb lameness in horses trotting on a treadmill</article-title>. <source>Equine Veterinary Journal</source>. <year>2001</year>;<volume>33</volume>: <fpage>446</fpage>–<lpage>451</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.2746/042516401776254781" xlink:type="simple">10.2746/042516401776254781</ext-link></comment> <object-id pub-id-type="pmid">11558738</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref025"><label>25</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Logan</surname> <given-names>AA</given-names></name>, <name name-style="western"><surname>Snyder</surname> <given-names>AJ</given-names></name>, <name name-style="western"><surname>Nielsen</surname> <given-names>BD</given-names></name>. <article-title>Circle Diameter Impacts Stride Frequency and Forelimb Stance Duration at Various Gaits in Horses.</article-title> <source>Sensors</source>. <year>2023</year>;<volume>23</volume>: <fpage>4232</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.3390/s23094232" xlink:type="simple">10.3390/s23094232</ext-link></comment> <object-id pub-id-type="pmid">37177435</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref026"><label>26</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Pfau</surname> <given-names>T</given-names></name>, <name name-style="western"><surname>Scott</surname> <given-names>WM</given-names></name>, <name name-style="western"><surname>Sternberg Allen</surname> <given-names>T</given-names></name>. <article-title>Upper Body Movement Symmetry in Reining Quarter Horses during Trot In-Hand, on the Lunge and during Ridden Exercise.</article-title> <source>Animals.</source> <year>2022</year>;<volume>12</volume>: <fpage>596</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.3390/ani12050596" xlink:type="simple">10.3390/ani12050596</ext-link></comment> <object-id pub-id-type="pmid">35268165</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref027"><label>27</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Greve</surname> <given-names>L</given-names></name>, <name name-style="western"><surname>Pfau</surname> <given-names>T</given-names></name>, <name name-style="western"><surname>Dyson</surname> <given-names>S</given-names></name>. <article-title>Thoracolumbar movement in sound horses trotting in straight lines in hand and on the lunge and the relationship with hind limb symmetry or asymmetry</article-title>. <source>The Veterinary Journal</source>. <year>2017</year>;<volume>220</volume>: <fpage>95</fpage>–<lpage>104</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.tvjl.2017.01.003" xlink:type="simple">10.1016/j.tvjl.2017.01.003</ext-link></comment> <object-id pub-id-type="pmid">28190505</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref028"><label>28</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Marunova</surname> <given-names>E</given-names></name>, <name name-style="western"><surname>Hoenecke</surname> <given-names>K</given-names></name>, <name name-style="western"><surname>Fiske-Jackson</surname> <given-names>A</given-names></name>, <name name-style="western"><surname>Smith</surname> <given-names>RKW</given-names></name>, <name name-style="western"><surname>Bolt</surname> <given-names>DM</given-names></name>, <name name-style="western"><surname>Perrier</surname> <given-names>M</given-names></name>, <etal>et al</etal>. <article-title>Changes in Head, Withers, and Pelvis Movement Asymmetry in Lame Horses as a Function of Diagnostic Anesthesia Outcome, Surface and Direction.</article-title> <source>Journal of Equine Veterinary Science</source>. <year>2022</year>;<volume>118</volume>: <fpage>104136</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.jevs.2022.104136" xlink:type="simple">10.1016/j.jevs.2022.104136</ext-link></comment> <object-id pub-id-type="pmid">36210019</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref029"><label>29</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Hardeman</surname> <given-names>AM</given-names></name>, <name name-style="western"><surname>Byström</surname> <given-names>A</given-names></name>, <name name-style="western"><surname>Roepstorff</surname> <given-names>L</given-names></name>, <name name-style="western"><surname>Swagemakers</surname> <given-names>JH</given-names></name>, <name name-style="western"><surname>van</surname> <given-names>Weeren PR</given-names></name>, <name name-style="western"><surname>Serra Bragança</surname> <given-names>FM</given-names></name><article-title>Range of motion and between-measurement variation of spinal kinematics in sound horses at trot on the straight line and on the lunge.</article-title> <source>PLOS ONE.</source> <year>2020</year>;<volume>15</volume>: <fpage>e0222822</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1371/journal.pone.0222822" xlink:type="simple">10.1371/journal.pone.0222822</ext-link></comment> <object-id pub-id-type="pmid">32097432</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref030"><label>30</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Crevier-Denoix</surname> <given-names>N</given-names></name>, <name name-style="western"><surname>Ravary-Plumioën</surname> <given-names>B</given-names></name>, <name name-style="western"><surname>Vergari</surname> <given-names>C</given-names></name>, <name name-style="western"><surname>Camus</surname> <given-names>M</given-names></name>, <name name-style="western"><surname>Holden-Douilly</surname> <given-names>L</given-names></name>, <name name-style="western"><surname>Falala</surname> <given-names>S</given-names></name>, <etal>et al</etal>. <article-title>Comparison of superficial digital flexor tendon loading on asphalt and sand in horses at the walk and trot</article-title>. <source>The Veterinary Journal</source>. <year>2013</year>;<volume>198</volume>: <fpage>e130</fpage>–<lpage>e136</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.tvjl.2013.09.047" xlink:type="simple">10.1016/j.tvjl.2013.09.047</ext-link></comment> <object-id pub-id-type="pmid">24360732</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref031"><label>31</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Dutto</surname> <given-names>DJ</given-names></name>, <name name-style="western"><surname>Hoyt</surname> <given-names>DF</given-names></name>, <name name-style="western"><surname>Cogger</surname> <given-names>EA</given-names></name>, <name name-style="western"><surname>Wickler</surname> <given-names>SJ</given-names></name>. <article-title>Ground reaction forces in horses trotting up an incline and on the level over a range of speeds</article-title>. <source>Journal of Experimental Biology</source>. <year>2004</year>;<volume>207</volume>: <fpage>3507</fpage>–<lpage>3514</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1242/jeb.01171" xlink:type="simple">10.1242/jeb.01171</ext-link></comment> <object-id pub-id-type="pmid">15339946</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref032"><label>32</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Pfau</surname> <given-names>T</given-names></name>, <name name-style="western"><surname>Parkes</surname> <given-names>RS</given-names></name>, <name name-style="western"><surname>Burden</surname> <given-names>ER</given-names></name>, <name name-style="western"><surname>Bell</surname> <given-names>N</given-names></name>, <name name-style="western"><surname>Fairhurst</surname> <given-names>H</given-names></name>, <name name-style="western"><surname>Witte</surname> <given-names>TH</given-names></name>. <article-title>Movement asymmetry in working polo horses</article-title>. <source>Equine Veterinary Journal</source>. <year>2016</year>;<volume>48</volume>: <fpage>517</fpage>–<lpage>522</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1111/evj.12467" xlink:type="simple">10.1111/evj.12467</ext-link></comment> <object-id pub-id-type="pmid">26037947</object-id></mixed-citation></ref>
+<ref id="pone.0308996.ref033"><label>33</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Pfau</surname> <given-names>T</given-names></name>, <name name-style="western"><surname>Sepulveda Caviedes</surname> <given-names>MF</given-names></name>, <name name-style="western"><surname>McCarthy</surname> <given-names>R</given-names></name>, <name name-style="western"><surname>Cheetham</surname> <given-names>L</given-names></name>, <name name-style="western"><surname>Forbes</surname> <given-names>B</given-names></name>, <name name-style="western"><surname>Rhodin</surname> <given-names>M</given-names></name>. <article-title>Comparison of visual lameness scores to gait asymmetry in racing Thoroughbreds during trot in-hand.</article-title> <source>Equine Vet Educ.</source> <year>2018</year> [cited 18 Jan 2020]. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1111/eve.12914" xlink:type="simple">10.1111/eve.12914</ext-link></comment></mixed-citation></ref>
+<ref id="pone.0308996.ref034"><label>34</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Rohlf</surname> <given-names>CM</given-names></name>, <name name-style="western"><surname>Garcia</surname> <given-names>TC</given-names></name>, <name name-style="western"><surname>Fyhrie</surname> <given-names>DP</given-names></name>, <name name-style="western"><surname>le Jeune</surname> <given-names>SS</given-names></name>, <name name-style="western"><surname>Peterson</surname> <given-names>ML</given-names></name>, <name name-style="western"><surname>Stover</surname> <given-names>SM</given-names></name>. <article-title>Shear ground reaction force variation among equine arena surfaces</article-title>. <source>The Veterinary Journal</source>. <year>2022</year>; <volume>105930</volume>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.tvjl.2022.105930" xlink:type="simple">10.1016/j.tvjl.2022.105930</ext-link></comment> <object-id pub-id-type="pmid">36427603</object-id></mixed-citation></ref>
+</ref-list>
+</back>
+<sub-article article-type="aggregated-review-documents" id="pone.0308996.r001" specific-use="decision-letter">
+<front-stub>
+<article-id pub-id-type="doi">10.1371/journal.pone.0308996.r001</article-id>
+<title-group>
+<article-title>Decision Letter 0</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name name-style="western">
+<surname>Rogers</surname>
+<given-names>Chris</given-names>
+</name>
+<role>Academic Editor</role>
+</contrib>
+</contrib-group>
+<permissions>
+<copyright-year>2024</copyright-year>
+<copyright-holder>Chris Rogers</copyright-holder>
+<license xlink:href="http://creativecommons.org/licenses/by/4.0/">
+<license-p>This is an open access article distributed under the terms of the <ext-link ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/" xlink:type="simple">Creative Commons Attribution License</ext-link>, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.</license-p>
+</license>
+</permissions>
+<related-object document-id="10.1371/journal.pone.0308996" document-id-type="doi" document-type="article" id="rel-obj001" link-type="peer-reviewed-article"/>
+<custom-meta-group>
+<custom-meta>
+<meta-name>Submission Version</meta-name>
+<meta-value>0</meta-value>
+</custom-meta>
+</custom-meta-group>
+</front-stub>
+<body>
+<p>
+<named-content content-type="letter-date">23 Nov 2023</named-content>
+</p>
+<p><!-- <div> -->PONE-D-23-26830<!-- </div> --><!-- <div> -->Effect of circle, surface type and stride duration on vertical head and pelvis movement in ridden horses with pre-existing movement asymmetries identified during a straight-line trot<!-- </div> --><!-- <div> -->PLOS ONE</p>
+<p>Dear Dr. Marunova,</p>
+<p>Thank you for submitting your manuscript to PLOS ONE. After careful consideration, we feel that it has merit but does not fully meet PLOS ONE’s publication criteria as it currently stands. Therefore, we invite you to submit a revised version of the manuscript that addresses the points raised during the review process.</p>
+<p>Please submit your revised manuscript by Jan 07 2024 11:59PM. If you will need more time than this to complete your revisions, please reply to this message or contact the journal office at <email xlink:type="simple">plosone@plos.org</email>. When you're ready to submit your revision, log on to <ext-link ext-link-type="uri" xlink:href="https://www.editorialmanager.com/pone/" xlink:type="simple">https://www.editorialmanager.com/pone/</ext-link> and select the 'Submissions Needing Revision' folder to locate your manuscript file.</p>
+<p>Please include the following items when submitting your revised manuscript:<!-- </div> --><list list-type="bullet"><list-item><p>A rebuttal letter that responds to each point raised by the academic editor and reviewer(s). You should upload this letter as a separate file labeled 'Response to Reviewers'.</p></list-item><list-item><p>A marked-up copy of your manuscript that highlights changes made to the original version. You should upload this as a separate file labeled 'Revised Manuscript with Track Changes'.</p></list-item><list-item><p>An unmarked version of your revised paper without tracked changes. You should upload this as a separate file labeled 'Manuscript'.</p></list-item></list></p>
+<p>If you would like to make changes to your financial disclosure, please include your updated statement in your cover letter. Guidelines for resubmitting your figure files are available below the reviewer comments at the end of this letter.</p>
+<p>If applicable, we recommend that you deposit your laboratory protocols in protocols.io to enhance the reproducibility of your results. Protocols.io assigns your protocol its own identifier (DOI) so that it can be cited independently in the future. For instructions see: <ext-link ext-link-type="uri" xlink:href="https://journals.plos.org/plosone/s/submission-guidelines#loc-laboratory-protocols" xlink:type="simple">https://journals.plos.org/plosone/s/submission-guidelines#loc-laboratory-protocols</ext-link>. Additionally, PLOS ONE offers an option for publishing peer-reviewed Lab Protocol articles, which describe protocols hosted on protocols.io. Read more information on sharing protocols at <ext-link ext-link-type="uri" xlink:href="https://plos.org/protocols?utm_medium=editorial-email&amp;utm_source=authorletters&amp;utm_campaign=protocols" xlink:type="simple">https://plos.org/protocols?utm_medium=editorial-email&amp;utm_source=authorletters&amp;utm_campaign=protocols</ext-link>.</p>
+<p>We look forward to receiving your revised manuscript.</p>
+<p>Kind regards,</p>
+<p>Chris Rogers</p>
+<p>Academic Editor</p>
+<p>PLOS ONE</p>
+<p>Journal Requirements:</p>
+<p>When submitting your revision, we need you to address these additional requirements.</p>
+<p>1. Please ensure that your manuscript meets PLOS ONE's style requirements, including those for file naming. The PLOS ONE style templates can be found at </p>
+<p><ext-link ext-link-type="uri" xlink:href="https://journals.plos.org/plosone/s/file?id=wjVg/PLOSOne_formatting_sample_main_body.pdf" xlink:type="simple">https://journals.plos.org/plosone/s/file?id=wjVg/PLOSOne_formatting_sample_main_body.pdf</ext-link> and </p>
+<p><ext-link ext-link-type="uri" xlink:href="https://journals.plos.org/plosone/s/file?id=ba62/PLOSOne_formatting_sample_title_authors_affiliations.pdf" xlink:type="simple">https://journals.plos.org/plosone/s/file?id=ba62/PLOSOne_formatting_sample_title_authors_affiliations.pdf</ext-link></p>
+<p>2. Thank you for stating the following financial disclosure: </p>
+<p>"The author(s) received no specific funding for this work."</p>
+<p>At this time, please address the following queries:</p>
+<p>a) Please clarify the sources of funding (financial or material support) for your study. List the grants or organizations that supported your study, including funding received from your institution. </p>
+<p>b) State what role the funders took in the study. If the funders had no role in your study, please state: “The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.”</p>
+<p>c) If any authors received a salary from any of your funders, please state which authors and which funders.</p>
+<p>d) If you did not receive any funding for this study, please state: “The authors received no specific funding for this work.”</p>
+<p>Please include your amended statements within your cover letter; we will change the online submission form on your behalf.</p>
+<p>3. Thank you for stating the following in the Acknowledgments Section of your manuscript: </p>
+<p>"The data used in this study were collected as a part of a study assessing the effect of oral administration of non-steroidal anti-inflammatory drugs (NSAID) on upper body movement asymmetries [18] and which was funded by The Swedish-Norwegian Foundation for Equine Research (grant number H1347029) and the Swedish Research Council Formas (grant number 2014-1200328225-26)."</p>
+<p>We note that you have provided funding information that is not currently declared in your Funding Statement. However, funding information should not appear in the Acknowledgments section or other areas of your manuscript. We will only publish funding information present in the Funding Statement section of the online submission form. </p>
+<p>Please remove any funding-related text from the manuscript and let us know how you would like to update your Funding Statement. Currently, your Funding Statement reads as follows: </p>
+<p>"The author(s) received no specific funding for this work."</p>
+<p>Please include your amended statements within your cover letter; we will change the online submission form on your behalf.</p>
+<p>4. Thank you for stating the following in the Competing Interests section: </p>
+<p>"Data used in this study was originally collected for a previous study, Effect of meloxicam treatment on movement asymmetry in riding horses in training. doi:10.1371/journal.pone.0221117. Co-authors Elin Hernlund and Emma Persson-Sjodin co-authored this previous study. However, they were not the recipients of the grant that supported data collection for the previous study. Grants from The Swedish-Norwegian Foundation for Equine Research (grant number H1347029) and the Swedish Research Council Formas (grant number 2014-1200328225-26) supported collection of data for the previous study."</p>
+<p>Please confirm that this does not alter your adherence to all PLOS ONE policies on sharing data and materials, by including the following statement: ""This does not alter our adherence to  PLOS ONE policies on sharing data and materials.” (as detailed online in our guide for authors <ext-link ext-link-type="uri" xlink:href="http://journals.plos.org/plosone/s/competing-interests" xlink:type="simple">http://journals.plos.org/plosone/s/competing-interests</ext-link>).  If there are restrictions on sharing of data and/or materials, please state these. Please note that we cannot proceed with consideration of your article until this information has been declared. </p>
+<p>Please include your updated Competing Interests statement in your cover letter; we will change the online submission form on your behalf.</p>
+<p>Additional Editor Comments:</p>
+<p>Thank you for the submission. Please find attached the reviewers comments. Both reviewers have suggested major review. Please have a look at these, complete the changes requested and I look forward to receiving the revised manuscript</p>
+<p>Kind Regards</p>
+<p>Chris</p>
+<p>[Note: HTML markup is below. Please do not edit.]</p>
+<p>Reviewers' comments:</p>
+<p>Reviewer's Responses to Questions</p>
+<p><!-- <font color="black"> --><bold>Comments to the Author</bold></p>
+<p>1. Is the manuscript technically sound, and do the data support the conclusions?</p>
+<p>The manuscript must describe a technically sound piece of scientific research with data that supports the conclusions. Experiments must have been conducted rigorously, with appropriate controls, replication, and sample sizes. The conclusions must be drawn appropriately based on the data presented. <!-- </font> --></p>
+<p>Reviewer #1: Partly</p>
+<p>Reviewer #2: Yes</p>
+<p>**********</p>
+<p><!-- <font color="black"> -->2. Has the statistical analysis been performed appropriately and rigorously? <!-- </font> --></p>
+<p>Reviewer #1: Yes</p>
+<p>Reviewer #2: Yes</p>
+<p>**********</p>
+<p><!-- <font color="black"> -->3. Have the authors made all data underlying the findings in their manuscript fully available?</p>
+<p>The <ext-link ext-link-type="uri" xlink:href="http://www.plosone.org/static/policies.action#sharing" xlink:type="simple">PLOS Data policy</ext-link> requires authors to make all data underlying the findings described in their manuscript fully available without restriction, with rare exception (please refer to the Data Availability Statement in the manuscript PDF file). The data should be provided as part of the manuscript or its supporting information, or deposited to a public repository. For example, in addition to summary statistics, the data points behind means, medians and variance measures should be available. If there are restrictions on publicly sharing data—e.g. participant privacy or use of data from a third party—those must be specified.<!-- </font> --></p>
+<p>Reviewer #1: Yes</p>
+<p>Reviewer #2: Yes</p>
+<p>**********</p>
+<p><!-- <font color="black"> -->4. Is the manuscript presented in an intelligible fashion and written in standard English?</p>
+<p>PLOS ONE does not copyedit accepted manuscripts, so the language in submitted articles must be clear, correct, and unambiguous. Any typographical or grammatical errors should be corrected at revision, so please note any specific errors here.<!-- </font> --></p>
+<p>Reviewer #1: Yes</p>
+<p>Reviewer #2: Yes</p>
+<p>**********</p>
+<p><!-- <font color="black"> -->5. Review Comments to the Author</p>
+<p>Please use the space provided to explain your answers to the questions above. You may also include additional comments for the author, including concerns about dual publication, research ethics, or publication ethics. (Please upload your review as an attachment if it exceeds 20,000 characters)<!-- </font> --></p>
+<p>Reviewer #1: This study builds on previous work to explore some of the practical challenges of measuring/analysing the results of vertical head and pelvic movement asymmetries during a clinical examination. Because the work is taken from another study I find the methods lacking and end up with a number of questions related to the research design that need clarification. The use of a soft surface would have been enhanced if the authors had defined ‘soft’ a little better. This distinction may also be a reason for the lack of significance of this factor. The discussion becomes rather long and unclear as it develops and I feel the clinical implications are largely not clinical implications, but further discussion. This section needs considerable revision. Currently the conclusion largely follows previous work. Perhaps the authors could consider how their analysis of data could be improved to pull out more meaningful outcomes.</p>
+<p>Abstract</p>
+<p>Too many results. Stick to the key results instead of including all of them and then explain what they mean instead of just writing a very general conclusion, which is really just another way of stating the results.</p>
+<p>Line 70-71: Increased on a hard surface compared to what?</p>
+<p>Line 71: the not this, and remove s</p>
+<p>Line 71-73: Is this in a straight line? Please clarify.</p>
+<p>Line 73: why potential?</p>
+<p>Line 76 to 77: Horses may trot at different speeds or something like that instead of the speed might vary.</p>
+<p>Line 79: Also, why is this? How was the difference in speed explained by these authors?</p>
+<p>Line 90 to 92: Technically these are factors related to lunging compared to straight line motion asymmetries. No sure that ‘exercise related’ is really the right way to describe your factors.</p>
+<p>Line 93: H1. What do you mean by direction and where is this justified as a hypothesis in your introduction?</p>
+<p>Line 95: H2. You have already stated this has been found in Lines 51 to 54 from previous studies, so I am not sure how this hypothesis contributes additional knowledge?</p>
+<p>Line 117-118: Reference for stride splitting?</p>
+<p>Line 121 to 126: Please expand on your sign convention, so it is very clear when asymmetry is increased.</p>
+<p>Line 129: Not clear in the introduction why circle diameter was introduced into the design.</p>
+<p>Line 131: Define what you mean by fast</p>
+<p>Line 136: More information is needed about the ‘soft’ surfaces. How soft was soft?</p>
+<p>Line 137 to 140: If there were 16 conditions and the horses were already identified as having asymmetries in a straight line, how did you measure the conditions? How do you know that the increases in asymmetry are not a result of the order in which you collected the data?</p>
+<p>Line 142: The inclusion criteria is somewhat confusing. You have said that the horses were in full training and considered sound by their owner. Then you go on to state that any judged as 2 or more out of 5 were excluded and that all had movement asymmetries above the Lameness Locator thresholds. Were the horses still in training on the day they came in for the testing and the owners considered them to be sound when they came in? Or did they come in for a veterinary assessment because they had become asymmetric/lame and were then included in the study if the owner agreed? This is very important. Please revise to clarify.</p>
+<p>Line 150: Referring to another study related to the trial days and how each horse was grouped is not appropriate here, as it raises many more questions. Did the movement asymmetry change between days for straight line trot? If so, this suggests that these horses were not consistently asymmetric, which is quite different to a horse being consistently asymmetric (which would suggest sub-clinical or clinical pathologies). Non consistent asymmetry might not provide you with relevant results.</p>
+<p>How many days were between trial days?</p>
+<p>If horses had more than one predominant asymmetry, were they unilateral or multi-limb lame, as this may affect your results?</p>
+<p>Please be very clear about what you did.</p>
+<p>Line 175 to 181: Why? I don’t follow your reasoning here (as above).</p>
+<p>Line 202: Not sure direction is the best description for inside-outside limbs on a circle/circle size/straight line. I am also wondering why straight is here. I thought you wanted to compare the difference between other conditions and straight?</p>
+<p>Line 334-335: Your description of ‘movement direction’ which relates to inside/outside limbs probably needs to state inside/outside limb (where relevant) throughout the discussion for clarity.</p>
+<p>Line 398 to 402: This statement (and actually Figure 2) might suggest that in order to unpick changes due to exercise condition related to head movement you may have been better to evaluate the difference between straight line and the other conditions.</p>
+<p>Line 406: Inside and outside hindlimbs?</p>
+<p>Line 454 – 456: Again, it depends on what the meaning of a ‘soft’ surface is.</p>
+<p>Line 476 to 482: It is not clear what you are trying to say here. Please revise.</p>
+<p>Line 483-503: It is very unclear what points you are trying to make here. This section is too long and lacks focus.</p>
+<p>Line 513 to 529: What has this got to do with clinical implications? The only thing I am taking home from that sat the moment is that you are suggesting that horses with greater movement asymmetries/lameness should be trotted faster when they are assessed. Is this really your take home message? In addition, please be careful when reporting on studies that have found differences (in speed for example) with sound horses at much faster speeds compared to lame horses.</p>
+<p>Line 530 to 547: If head asymmetry can change by up to the threshold, then surely that could mean that a horse trotted faster could exceed the threshold compared to the same horse that was trotted slower where a 3 mm difference was found? Would it not be a good idea to look at improving how speed is regulated?</p>
+<p>Conclusion is rather long and mainly supports other work without really pulling out new and important information. Consider revising.</p>
+<p>Reviewer #2: REVIEW PLOS ONE CIRCLE</p>
+<p>14 could this sentence be made less vague? Aka …different conditions, like circles and various surfaces, yet better understanding of how these alter movement asymmetries is needed.</p>
+<p>17 how did you control changing stride duration? Looking for this later, also were horses asymmetric for the same or different reasons? The underlying cause of the asymmetry is potentially influential</p>
+<p>18 What discipline?</p>
+<p>19 determined via subjective or objective measures? A grade 1 is very inconsistent so how can we know it is consistent enough to be present reliably under the new conditions?</p>
+<p>24 what was the range? 6 mm to what? 3 mm to what? what did you classify as a grade 1?</p>
+<p>25 to right front or hind limb? Or ?</p>
+<p>69-71 confusing repetitive sentence and not sure what the s is at the end? Size?</p>
+<p>121 why didn’t you use the Q score for the head?</p>
+<p>129 how did you ensure the diameter ?</p>
+<p>131 what were the cut offs to distinguish between slow and fast? A 10 percent difference? More?</p>
+<p>136 how many on dirst vs aphalt?</p>
+<p>144 is this the aaep scale? Reference?</p>
+<p>146 unclear what at the discretion of the study vets meant? Were they or weren’t they allowed?</p>
+<p>147 how far out from an NSAID were they?</p>
+<p>164-170 this font seems smaller?</p>
+<p>164 I thought they weren’t looked at while actively getting the NSAID? 167 I think you can leave the NSAID time point out and just discuss 3 times, else it is confusing</p>
+<p>167-170 is not a complete sentence</p>
+<p>104 need a section on where the horses came from? State the N even if in the other paper need some basic details here. I’m expecting breed, discipline, and more on their lameness in the results</p>
+<p>189 unclear what inverted means? You used it twice vs explaining it , are we talking side? Or positive or negative? Or a fraction?</p>
+<p>Results</p>
+<p>Need descriptors for the animals, some indication of discipline, site of lameness may cause them to behave in different ways, signalment, breed etc.</p>
+<p>Did you assess for normality?</p>
+<p>Table 1 put the data regarding slow st line etc above the table</p>
+<p>PD min seems to go below 3 when you look at the SD?</p>
+<p>234 was stride duration really the same front and hind ?</p>
+<p>Did you see statistically sig dif in stride duration bweteen conditions? P balues?</p>
+<p>244 not clear what direction means? Inside or outside as you removed right and left?</p>
+<p>Please add N to your tables</p>
+<p>244 to 252 can you add in some comment about how it affected things? Like what you did in lines 259-262?</p>
+<p>278-282 this sentence is unclear. What is smallest influence mean? Was it significant still ?</p>
+<p>267 assuming the journal wants a smaller font for the fig?</p>
+<p>278 see above re smallest influence etc.</p>
+<p>296 I think the in interaction needs to be placed elsewuere to make more sense? Influenced by the interaction of direction and stide duration.</p>
+<p>Please confirm all trotted and there were no pacers.</p>
+<p>560 I think the term movement direction is unclear and misleading if it is truly straight line vs circling. Can you find a better indicator for it?</p>
+<p>Did you run a power analysis to see how many animals you needed before hand?</p>
+<p>For the discussion there are no limitations described. please add</p>
+<p>Some commentary should be addressed to the cause of the asymmetry and what impact that can have on the parameters. WHat if there is bilateral hind limb lameness - what might that look like while circling etc.</p>
+<p>**********</p>
+<p><!-- <font color="black"> -->6. PLOS authors have the option to publish the peer review history of their article (<ext-link ext-link-type="uri" xlink:href="https://journals.plos.org/plosone/s/editorial-and-peer-review-process#loc-peer-review-history" xlink:type="simple">what does this mean?</ext-link>). If published, this will include your full peer review and any attached files.</p>
+<p>If you choose “no”, your identity will remain anonymous but your review may still be made public.</p>
+<p><bold>Do you want your identity to be public for this peer review?</bold> For information about this choice, including consent withdrawal, please see our <ext-link ext-link-type="uri" xlink:href="https://www.plos.org/privacy-policy" xlink:type="simple">Privacy Policy</ext-link>.<!-- </font> --></p>
+<p>Reviewer #1: No</p>
+<p>Reviewer #2: No</p>
+<p>**********</p>
+<p>[NOTE: If reviewer comments were submitted as an attachment file, they will be attached to this email and accessible via the submission site. Please log into your account, locate the manuscript record, and check for the action link "View Attachments". If this link does not appear, there are no attachment files.]</p>
+<p>While revising your submission, please upload your figure files to the Preflight Analysis and Conversion Engine (PACE) digital diagnostic tool, <ext-link ext-link-type="uri" xlink:href="https://pacev2.apexcovantage.com/" xlink:type="simple">https://pacev2.apexcovantage.com/</ext-link>. PACE helps ensure that figures meet PLOS requirements. To use PACE, you must first register as a user. Registration is free. Then, login and navigate to the UPLOAD tab, where you will find detailed instructions on how to use the tool. If you encounter any issues or have any questions when using PACE, please email PLOS at <email xlink:type="simple">figures@plos.org</email>. Please note that Supporting Information files do not need this step.</p>
+<supplementary-material id="pone.0308996.s002" mimetype="application/vnd.openxmlformats-officedocument.wordprocessingml.document" position="float" xlink:href="info:doi/10.1371/journal.pone.0308996.s002" xlink:type="simple">
+<label>Attachment</label>
+<caption>
+<p>Submitted filename: <named-content content-type="submitted-filename">PONE-D-23-26830.docx</named-content></p>
+</caption>
+</supplementary-material>
+</body>
+</sub-article>
+<sub-article article-type="author-comment" id="pone.0308996.r002">
+<front-stub>
+<article-id pub-id-type="doi">10.1371/journal.pone.0308996.r002</article-id>
+<title-group>
+<article-title>Author response to Decision Letter 0</article-title>
+</title-group>
+<related-object document-id="10.1371/journal.pone.0308996" document-id-type="doi" document-type="peer-reviewed-article" id="rel-obj002" link-type="rebutted-decision-letter" object-id="10.1371/journal.pone.0308996.r001" object-id-type="doi" object-type="decision-letter"/>
+<custom-meta-group>
+<custom-meta>
+<meta-name>Submission Version</meta-name>
+<meta-value>1</meta-value>
+</custom-meta>
+</custom-meta-group>
+</front-stub>
+<body>
+<p>
+<named-content content-type="author-response-date">15 Mar 2024</named-content>
+</p>
+<p>All responses are provided in the 'Response to Reviewers' document.</p>
+<supplementary-material id="pone.0308996.s003" mimetype="application/vnd.openxmlformats-officedocument.wordprocessingml.document" position="float" xlink:href="info:doi/10.1371/journal.pone.0308996.s003" xlink:type="simple">
+<label>Attachment</label>
+<caption>
+<p>Submitted filename: <named-content content-type="submitted-filename">Response to Reviewers.docx</named-content></p>
+</caption>
+</supplementary-material>
+</body>
+</sub-article>
+<sub-article article-type="aggregated-review-documents" id="pone.0308996.r003" specific-use="decision-letter">
+<front-stub>
+<article-id pub-id-type="doi">10.1371/journal.pone.0308996.r003</article-id>
+<title-group>
+<article-title>Decision Letter 1</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name name-style="western">
+<surname>Rogers</surname>
+<given-names>Chris</given-names>
+</name>
+<role>Academic Editor</role>
+</contrib>
+</contrib-group>
+<permissions>
+<copyright-year>2024</copyright-year>
+<copyright-holder>Chris Rogers</copyright-holder>
+<license xlink:href="http://creativecommons.org/licenses/by/4.0/">
+<license-p>This is an open access article distributed under the terms of the <ext-link ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/" xlink:type="simple">Creative Commons Attribution License</ext-link>, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.</license-p>
+</license>
+</permissions>
+<related-object document-id="10.1371/journal.pone.0308996" document-id-type="doi" document-type="article" id="rel-obj003" link-type="peer-reviewed-article"/>
+<custom-meta-group>
+<custom-meta>
+<meta-name>Submission Version</meta-name>
+<meta-value>1</meta-value>
+</custom-meta>
+</custom-meta-group>
+</front-stub>
+<body>
+<p>
+<named-content content-type="letter-date">22 Apr 2024</named-content>
+</p>
+<p><!-- <div> -->PONE-D-23-26830R1<!-- </div> --><!-- <div> -->Effect of circle, surface type and stride duration on vertical head and pelvis movement in ridden horses with pre-existing movement asymmetries identified during a straight-line trot<!-- </div> --><!-- <div> -->PLOS ONE</p>
+<p>Dear Dr. Marunova,</p>
+<p>Thank you for submitting your manuscript to PLOS ONE. After careful consideration, we feel that it has merit but does not fully meet PLOS ONE’s publication criteria as it currently stands. Therefore, we invite you to submit a revised version of the manuscript that addresses the points raised during the review process.<!-- </div> --><!-- <div> --> <!-- </div> --><!-- <div> -->Thank you for the edits to the manuscript. The changes have improved the manuscript, but the reviewer have provided some additional changes / suggestions for the manuscript. Please have a look at these, as a number of these would improve the flow and readability of the manuscript.<!-- </div> --><!-- <div> --> <!-- </div> --><!-- <div> --> <!-- </div> --><!-- <div> -->Please submit your revised manuscript by Jun 06 2024 11:59PM. If you will need more time than this to complete your revisions, please reply to this message or contact the journal office at <email xlink:type="simple">plosone@plos.org</email>. When you're ready to submit your revision, log on to <ext-link ext-link-type="uri" xlink:href="https://www.editorialmanager.com/pone/" xlink:type="simple">https://www.editorialmanager.com/pone/</ext-link> and select the 'Submissions Needing Revision' folder to locate your manuscript file.</p>
+<p>Please include the following items when submitting your revised manuscript:<!-- </div> --><list list-type="bullet"><list-item><p>A rebuttal letter that responds to each point raised by the academic editor and reviewer(s). You should upload this letter as a separate file labeled 'Response to Reviewers'.</p></list-item><list-item><p>A marked-up copy of your manuscript that highlights changes made to the original version. You should upload this as a separate file labeled 'Revised Manuscript with Track Changes'.</p></list-item><list-item><p>An unmarked version of your revised paper without tracked changes. You should upload this as a separate file labeled 'Manuscript'.</p></list-item></list></p>
+<p>If you would like to make changes to your financial disclosure, please include your updated statement in your cover letter. Guidelines for resubmitting your figure files are available below the reviewer comments at the end of this letter.</p>
+<p>If applicable, we recommend that you deposit your laboratory protocols in protocols.io to enhance the reproducibility of your results. Protocols.io assigns your protocol its own identifier (DOI) so that it can be cited independently in the future. For instructions see: <ext-link ext-link-type="uri" xlink:href="https://journals.plos.org/plosone/s/submission-guidelines#loc-laboratory-protocols" xlink:type="simple">https://journals.plos.org/plosone/s/submission-guidelines#loc-laboratory-protocols</ext-link>. Additionally, PLOS ONE offers an option for publishing peer-reviewed Lab Protocol articles, which describe protocols hosted on protocols.io. Read more information on sharing protocols at <ext-link ext-link-type="uri" xlink:href="https://plos.org/protocols?utm_medium=editorial-email&amp;utm_source=authorletters&amp;utm_campaign=protocols" xlink:type="simple">https://plos.org/protocols?utm_medium=editorial-email&amp;utm_source=authorletters&amp;utm_campaign=protocols</ext-link>.</p>
+<p>We look forward to receiving your revised manuscript.</p>
+<p>Kind regards,</p>
+<p>Chris Rogers</p>
+<p>Academic Editor</p>
+<p>PLOS ONE</p>
+<p>[Note: HTML markup is below. Please do not edit.]</p>
+<p>Reviewers' comments:</p>
+<p>Reviewer's Responses to Questions</p>
+<p><!-- <font color="black"> --><bold>Comments to the Author</bold></p>
+<p>1. If the authors have adequately addressed your comments raised in a previous round of review and you feel that this manuscript is now acceptable for publication, you may indicate that here to bypass the “Comments to the Author” section, enter your conflict of interest statement in the “Confidential to Editor” section, and submit your "Accept" recommendation.<!-- </font> --></p>
+<p>Reviewer #2: (No Response)</p>
+<p>Reviewer #3: (No Response)</p>
+<p>**********</p>
+<p><!-- <font color="black"> -->2. Is the manuscript technically sound, and do the data support the conclusions?</p>
+<p>The manuscript must describe a technically sound piece of scientific research with data that supports the conclusions. Experiments must have been conducted rigorously, with appropriate controls, replication, and sample sizes. The conclusions must be drawn appropriately based on the data presented. <!-- </font> --></p>
+<p>Reviewer #2: Partly</p>
+<p>Reviewer #3: Partly</p>
+<p>**********</p>
+<p><!-- <font color="black"> -->3. Has the statistical analysis been performed appropriately and rigorously? <!-- </font> --></p>
+<p>Reviewer #2: Yes</p>
+<p>Reviewer #3: Yes</p>
+<p>**********</p>
+<p><!-- <font color="black"> -->4. Have the authors made all data underlying the findings in their manuscript fully available?</p>
+<p>The <ext-link ext-link-type="uri" xlink:href="http://www.plosone.org/static/policies.action#sharing" xlink:type="simple">PLOS Data policy</ext-link> requires authors to make all data underlying the findings described in their manuscript fully available without restriction, with rare exception (please refer to the Data Availability Statement in the manuscript PDF file). The data should be provided as part of the manuscript or its supporting information, or deposited to a public repository. For example, in addition to summary statistics, the data points behind means, medians and variance measures should be available. If there are restrictions on publicly sharing data—e.g. participant privacy or use of data from a third party—those must be specified.<!-- </font> --></p>
+<p>Reviewer #2: Yes</p>
+<p>Reviewer #3: Yes</p>
+<p>**********</p>
+<p><!-- <font color="black"> -->5. Is the manuscript presented in an intelligible fashion and written in standard English?</p>
+<p>PLOS ONE does not copyedit accepted manuscripts, so the language in submitted articles must be clear, correct, and unambiguous. Any typographical or grammatical errors should be corrected at revision, so please note any specific errors here.<!-- </font> --></p>
+<p>Reviewer #2: No</p>
+<p>Reviewer #3: Yes</p>
+<p>**********</p>
+<p><!-- <font color="black"> -->6. Review Comments to the Author</p>
+<p>Please use the space provided to explain your answers to the questions above. You may also include additional comments for the author, including concerns about dual publication, research ethics, or publication ethics. (Please upload your review as an attachment if it exceeds 20,000 characters)<!-- </font> --></p>
+<p>Reviewer #2: Effect of circle, surface type and stride duration on vertical head and pelvis movement</p>
+<p>3 I’d leave off the identified during st line at the trot in the title- this is confusing as you say effect of circle…. Then straight line trot. I’ve fine with just pre-existing movement asymmetries.</p>
+<p>14 unclear what upper body movement asymmetries is? This makes it sound like you mean a lameness of the shoulder, hip or pelvis. I’d remove upper body minimally and work to clarify this</p>
+<p>18 I’d make mention of pre-existing asymmetries here somehow. After pelvis would seem appropriate</p>
+<p>20 unclear what predominant asymmetries is? Do you mean front vs hind limb or objective degree of asymmetry? Aka the more lame together and the less lame/asymmetric together?</p>
+<p>23 surfaces</p>
+<p>24 for later, how was slow and fast set? How were these compared between horses in real time?</p>
+<p>40 do we have diagnoses for these horses? Aka were all OA or all soft tissue? Before making a claim that surface doesn’t matter we would need to know this, as this statement can be misleading without that knowledge</p>
+<p>48 looks like an extra space</p>
+<p>65 a hard surface</p>
+<p>66 a soft surface</p>
+<p>71-72 how is your study different then if this has been established?</p>
+<p>77 any pd min results?</p>
+<p>I’d clarify if these asymmetries are considered clinically relevant by veterinarians even if the clients didn’t think so.</p>
+<p>123 did you look at the q score?</p>
+<p>162 did predominant asymmetries change between days? If so more details are needed. How many changed from front to hind etc if not reported below</p>
+<p>Esp did asymmetries change if on the circle from the main one seen at the straight line?</p>
+<p>214- what was the magnitude of the difference between the two? How did that range between horses? Was any horse fast as a default? How did they slow down with time?</p>
+<p>219 how did you maintain either a 10 or 15 m circle assuredly?</p>
+<p>221 how different were the surface types and how many different types were there (aka how many barns were evals performed at? Were evals at the same barn performed in the same spot)? Surface differences should be mentioned in limitations.</p>
+<p>245 do you have BCS scores? Breeds? Lameness eval diagnoses?</p>
+<p>268 I’d re mention what stride duration is a proxy for here</p>
+<p>362-363 without knowledge of the cause of the assymetries I don’t feel we can make this conclusion as broad sweeping as it is.</p>
+<p>366 a summary sentence with speed should be made here aka the faster they go the more asymmetry or whatever the finding is.</p>
+<p>383 here again, the LLis calling them lame, but are they clinically lame? This needs to be clarified. The owners thinking they are not lame is not sufficient.</p>
+<p>402 more comparison to previous papers should be undertaken to compare outcome variables to your study</p>
+<p>435-440 please address if these horses are clinically lame as determined by a veterinarian and if so if diagnoses are known. If you aren’t considering them clinically lame how was this determined? How can you say they aren’t clinically lame when objective data is beyond the norm? did they have a full lameness work up?</p>
+<p>500 why do you think your results differed?</p>
+<p>540 given all of this, since horses did not have a full lameness eval, statements regarding circle size etc should be always qualified. Why was a full lameness not performed? Were subjective scores assigned at all? Was there a clinical corroboration with the LL? I have seen the LL fail especially with how it uses the law of sides (aka saying it’s a hind limb lameness when the forelimb issue is clearly a real cause of pain when issues present on the same side).</p>
+<p>547 how do you recommend this is kept the same? Use stride duration on objective LL? How far beyond the same can it be and still be ok, please discuss this further in the discussion and add in more in results as needed.</p>
+<p>548 decreased</p>
+<p>553 surface type needs qualification aka unknown primary cause of asymmetry</p>
+<p>Reviewer #3: This study aimed to determine the effect of several conditions, relating to surface type, trot stride duration, lunging diameter, and movement type (straight line vs. circular motion), on upper-body movement asymmetry parameters. The study is interesting and relevant, particularly as it has the potential to inform clinical practice. It is obvious that the authors have made significant changes to this manuscript, which should be applauded. However, the manuscript is still far too long and repetitive, making it very difficult to follow and thus to draw out the most important/relevant information. Further, clarity and conciseness are an essential element for any study, but particularly for a study design like this where over 15 different conditions are presented. Unfortunately, this is often not the case with this study, which increases the difficulty in reading, following, and drawing conclusions from such a long and repetitive piece of writing. There are several grammatical errors (particularly comma use) and run-on sentences throughout, which must be addressed. The methods section left me with several unanswered questions and there are several methodological limitations of this study which I do not feel have been adequately addressed/highlighted to the reader. I have attempted to highlight my more specific concerns in the points below.</p>
+<p>INTRODUCTION:</p>
+<p>Line 50: do you mean to say that these movement asymmetries are the result of natural/physiological adaptations that occur when a horse moves on a circular path? If so, what might some of these asymmetries on the lunge be caused by (i.e. body angle lean?)? You get into this later, in line 60, but the paragraph could be rearranged for clarity.</p>
+<p>Line 55: “inside” – please check grammar and spelling throughout.</p>
+<p>Line 57: not consistent in what sense? Please concisely add more context for the reader here. Not consistent within or between studies?</p>
+<p>Line 63: “so it is important”</p>
+<p>Line 65: secondly to what? Evaluated for what? Hard surface is also often used (albeit less frequently) for lunging, please edit this sentence for clarity.</p>
+<p>Line 68: “uneven weightbearing” is this the most accurate description for the source of HDMin asymmetry?</p>
+<p>Line 71: “and a small increase” were these increases significant? Same for the next lines?</p>
+<p>Line 76: what is meant by “greater changes”? Be specific so that the reader obtains the appropriate level of context/background knowledge from the introduction section.</p>
+<p>Line 78: new paragraph.</p>
+<p>Line 84: “multiple runs” – define what is meant by this. Some readers may not be familiar with some of the terms used in this field.</p>
+<p>Line 86: run on sentence – please revise for clarity and check grammar.</p>
+<p>Line 91: “influence”. Also another run on sentence.</p>
+<p>Line 93: lunging and circular motion are used interchangeably, which is fine, but probably confusing for the non-familiar reader. It would be useful to describe lunging as an exercise where the horse moves on a circular path around a handler at the beginning of the introduction. Why is this an important part of the lameness work up? This is also relevant information to (concisely) include. In line 93, do you mean that circle diameter will have a greater influence on movement asymmetry than surface …. Or do you mean lunging vs. straight line motion? Clarity needed for the hypotheses.</p>
+<p>Line 97: consider using increase instead of amplified.</p>
+<p>M&amp;M:</p>
+<p>This section lacks flow and is very difficult to follow (for example putting data processing before any description of the included horses and data collection procedures). One simple way to address this is by re-organising the sections (and their content) for clarity. I would suggest re-arranging this section so that the subsections are in the following order: Inclusion Criteria and Data Collection (including protocols for number of trials/runs etc., and a brief description of the proprietary software and asymmetry outputs that are used to define the inclusion criteria) �<!--  --> Data Processing �<!--  --> Data Analysis �<!--  --> Statistical Analysis. Note that the “Allocation to predominant movement asymmetry groups” and “Data normalisation” sections should go under Data Analysis and/or Processing sections.</p>
+<p>Line 140: were screened.</p>
+<p>Line 146: please provide a reference for the scale. This sentence should be revised to state that qualified veterinarians clinically evaluated each horse and those that were subjectively deemed to have a lameness grade &gt;2/5 were excluded from the study. Assuming this is true and that veterinarians assessed each horse. Include the initials of the veterinarians if they are also authors on this manuscript.</p>
+<p>Line 150 – thresholds.</p>
+<p>Line 148 – 152 – run on sentence. Difficult to follow, particularly for readers unfamiliar with these thresholds/methods. Please revise for clarity.</p>
+<p>I would argue that line 152 – 157 is not necessary, as it does not relate to the data used in this study. Line 157 can be moved to the beginning of this section (before Briefly, in line 138) and the rest removed. You can refer to Figure 1 in this section too.</p>
+<p>Line 159: data were (data = plural).</p>
+<p>Line 161 – 165: confusing and requires clarity. The irrelevant information about the larger study can be removed for clarity. In lines 159 – 163 it almost reads like all 4 time pointes were used in this study, as the 4-day washout period ensured that any influence of NSAID treatment on movement asymmetry was eliminated. Then you go on to say that actually only 3 of these timepoints were used for this study, so the above lines seem totally irrelevant/confusing (especially as we have Figure 1 and the reference for the larger study to refer to if needed). Remove Lines 159 – 163 and simply state that data from three trial days (PP, P, P-NSAID) were included for screening for predominant movement asymmetries, as this ensured that any treatment effect of NSAIDS were eliminated from this study. What do you mean by “up to three trial days” in line 163: does this mean that not all horses underwent screening over 3 days?</p>
+<p>Did horses undergo screening for “predominant movement asymmetry” on the same day as data collection for this study? This needs clarification, as the actual procedures for data collection for the current study are very unclear. If data were not collected on the same day then how long between screening and data collection? The authors mention that nearly half of the horses included in this study did not consistently exhibit the same movement asymmetry across screening days, so how might this have influenced data grouping/analysis/interpretation if data were not collected on the same day (i.e. how could you be sure that this horse wouldn’t exhibit a different predominant movement asymmetry on the actual day of data collection)? More context needed here and this does need to be discussed as a limitation of your study if data were not collected on the same day as screening, particularly for horse without a consistent predominant asymmetry.</p>
+<p>Time points and trial day are used interchangeably – be consistent. Are these referring to the same thing? What is meant by trial mean? How many straight line “runs/trials” were conducted per horse? Was this standardised and was the distance/surface/handler standardised across horses for screening?</p>
+<p>Line 166: “greatest asymmetry” could the authors be certain that this was in fact related to a primary asymmetry or could this have been compensatory movement that resulted in greater asymmetry (i.e. primary hindlimb asymmetry exhibiting a greater compensatory asymmetry in head vertical displacement). If not, how may this have influenced some of your findings once the horse was evaluated across conditions? Is a compensatory asymmetry more likely to change across conditions than the primary source of asymmetry? If so, are your results valid? I realise that this is a difficult question to answer and that the answer is likely reliant on a full lameness evaluation or using induced lameness models, but this is definitely something that should be discussed in your limitations/discussion section.</p>
+<p>Line 174: “data were”</p>
+<p>Line 179: HDMin “mean difference across run/trail between the two halves of a stride for vertical displacement…..”? revise this definition, it us cumbersome and confusing.</p>
+<p>Line 187: So did you exclude useful data from horses that showed consistent predominant movement asymmetries? Surely these data are key to truly understanding the effect of the different conditions studied here on horses that present with a consistent movement asymmetries, but yet you underrepresent these horses? These additional data seem invaluable and suggest that your dataset is saturated by data from horses with inconsistent movement patters/asymmetry, which increases the complexity of understanding the effects of these different conditions. Please explain. I may be confused, as I’m still unsure as to whether these IMU data were actually included in your analysis or were just used for grouping horses. This requires clarification.</p>
+<p>Line 210: this information needs to come sooner in the methods section (see my suggestions above). Again – are these data the same as the “screening data”? Were they collected at the same time/day? If not, this information needs to be included in the article.</p>
+<p>213: markers placed on the lunge to denote where the handler should hold the line? How were the handlers instructed to trot the horses faster? What was the subjective indicator of this so that it was kept consistent across horses?</p>
+<p>Line 232 – these conditions should be defined and this should be done earlier in the methods section. For example: the direction condition is inconsistently defined. In line 212 and 227 you refer to left and right rein, but here it is inside/outside. Please clarify/be consistent throughout.</p>
+<p>RESULTS</p>
+<p>Line 250 – “one or more”. As stated above, nearly half of the horses showed inconsistent movement asymmetries. It would be interesting to know the proportion within of each Group of horses with consistent asymmetries and horses that were also included in one or more other groups. Were there patterns here? i.e., did some groups/asymmetry parameters have more horses with consistent asymmetry and did other groups have a greater proportion of horses included in 1 or more other groups? How might this have influenced your findings?</p>
+<p>Line 255: the text should not repeat information provided in tables or figures, so line 255 – 257 can be removed. Lines 264 – 265 also repeat information provided in the text – is this relevant information for a table footer? Please review this throughout as the results section is currently too long.</p>
+<p>Mean ± SD stride duration data should be placed in a table and referred to in the text. By putting these values in a text, the authors can remove lines 267 – 274 and keep only lines 274 – 278 (referring to the table). This will help to shorten this already too lengthy section.</p>
+<p>Throughout – there should be a space between values and units (i.e. 714 ms). Consider presenting stride duration in s, which is arguably the norm. Descriptive stats should be presented as 714 ± 46 ms (example from line 268).</p>
+<p>Line 278: mean range? What do you mean by this. Do you mean mean stride duration of 128 ms (range: 68 – 227 ms). Please check formatting for correctness throughout. Did you run any statistics on stride duration data between conditions? Surely this is important information. Was stride duration affected by circle diameter? It seems like there is some picking and choosing of what conditions are presented and what conditions are not in results. This should be addressed.</p>
+<p>Line 284: “if stride length stays unchanged” – as far as I can tell, this was not quantified, so can you confirm that this is the case? Do you really expect that the horses trotted at a steady state and did not alter their stride length across these conditions? If not, how can you confidently infer that these horses actually trotted at a faster speed when interpreting your findings and clinical implications? I would be very cautious in making these statements, or at the very least, let the reader know that they should be cautious when interpreting your findings related to “trot speed”.</p>
+<p>Line 286 and 323: what is meant by “on average horses altered their stride duration by 128 ms between the different exercise conditions”? this the average difference in stride duration between conditions? This is where a table for stride duration descriptive statistics would be helpful. What conditions can I expect to see this average increase in stride duration, and the resultant increase(?) in HDmin and PDMin? More information required – again, the table for stride duration data would be very useful.</p>
+<p>Lines 299 – 303: run on.</p>
+<p>Line 305: why was this stride duration chosen?</p>
+<p>Line 306: “limb to which the predominant asymmetry was attributed to on the inside” this is repetitively used throughout the manuscript and is such a lengthy description. Consider including this definition in the methods section and then using a shorter description like “affected/assigned (?) limb on inside or outside of circle”. It would make for better readability throughout.</p>
+<p>Line 317: re-word “significant interaction revealed that PDMin was affected by..”</p>
+<p>Doesn’t line 321 repeat line 318?</p>
+<p>DISCUSSION:</p>
+<p>The discussion section is far too long, which makes it very difficult to identify the main take-away messages from this work. Please make this section more concise and try to focus on significant findings instead of discussing every variable/condition.</p>
+<p>Line 355 – 358: run-on. Please revise so that the introductory sentence is a clear, concise description of what you did.</p>
+<p>Lines 358 – 364 do an excellent job of summarising the main findings. However, because you did not directly measure trot speed, I would suggest altering lines 364 – 366 to state that “changes in stride duration resulted in significant differences in X, Y, Z movement asymmetries, which suggests that handlers should endeavour to keep trot speed consistent during clinical evaluations”.</p>
+<p>Line 376: why might this be? Please use the discussion section to identify reasons for why your findings agree with, or differ from, other studies. Were there methodological reasons that might explain these differences between studies? Line 383, are you inferring that the movement asymmetries in your study are due to laterality and normal biological variation and this is why you didn’t see significant differences during lunging conditions? Can you be sure that this is the only reason, as horses were not clinically assessed for lameness? More detail needed and methodological limitations of this study should be considered when interpreting findings/comparing with other studies.</p>
+<p>Line 380: “increases in head movement asymmetry were not identified”.</p>
+<p>Line 388: “higher peace vertical forces increased load placed on affected structure”? please revise.</p>
+<p>Line 394: “suggests”. How might they be affected differently by changes in stride duration/”speed”?</p>
+<p>Line 396: please be sure to clearly state where results are drawn from previous studies, as it is sometimes hard to differentiate between discussion of your own findings and those of others. “Previous studies have demonstrated and effect of surface type on trot speed….”</p>
+<p>Line 401: as “stride duration and speed” – please be clear that you only measured stride duration and are making inferences about speed from these data.</p>
+<p>Line 407: repetitive, please remove.</p>
+<p>Line 413: why is this?</p>
+<p>Line 418/419: “decreasing vertical displacement of the pelvis” instead of “lower rise”. This line needs a reference. Line 422: asymmetric hindlimb propulsion.</p>
+<p>Lines 424 – 427: run on sentence and repeats results. Revise.</p>
+<p>Lines 434 – 446: Caution should be taken when stating that surface type has no influence on pelvic movement asymmetries, especially given the limitations of this study where a variety of surfaces were used/not standardised, which will undoubtedly have influenced your findings. Please make this clear to the reader and avoid sweeping statements. Lines 436 – 440 – run on sentence, revise. Doesn’t line 441 contradict your statements in the previous paragraph?</p>
+<p>Line 449: “significant”.</p>
+<p>Line 452: “moderate”.</p>
+<p>Line 456: “influences”</p>
+<p>Line 455: The authors need to consider the influence of steady state treadmill vs. overground locomotion when making this type of claim. Please revise as it is a sweeping statement.</p>
+<p>Line 466: So what can we draw from these findings in relation to stride duration and pelvic movement asymmetries? The take home message is unclear.</p>
+<p>“Implications for Clinical Practice” – consider removing this section. It is highly repetitive (of results and previous parts of the discussion section) and will help to make your discussion section more concise. Further, and importantly, is it wise to extrapolate the results of this study into clinical practice? There are several methodological limitations that influence the validity of these findings and surely more standardised work is required before clinical recommendations can be made.</p>
+<p>Line 472 “in clinical practice”.</p>
+<p>Line 476: very large variation, hence my point above.</p>
+<p>Lines 474 – 487: repeats what has already been presented in results and discussion. The question of “how tightly does speed need to be controlled in a clinical setting” is never answered. Can you make this conclusion based on your measurements in this study?</p>
+<p>Line 490: Second to what? Again, this paragraph is repetitive and does not provide recommendations for clinical practice. Please remove.</p>
+<p>Line 510 – 518 is well written and could be incorporated elsewhere in the discussion section.</p>
+<p>Limitations: several of the main limitations of this study are not addressed in this section.</p>
+<p>Line 524: these are mainly treadmill studies where velocity is standardised. The limitations related to extrapolating changes in stride duration with speed during overground locomotion need to be clearly highlighted to the reader, especially if you’re going to recommend that SD could be a proxy for speed (which I would recommend removing).</p>
+<p>The lack of standardisation of surfaces, stride velocity etc need to be highlighted as limitations of this study as these are confounding factors that will undoubtedly have influenced your results. Further, my above concerns regarding the groupings/analysis of horses with inconsistent/vs consistent movement asymmetries should be addressed in this section.</p>
+<p>Conclusion:</p>
+<p>Line 548: “decreased”. Lines 547 – 552: extremely vague – does not leave the reader with a good take-away message relating to how movement asymmetries are affected by “circle direction”. Please look to the conclusions drawn in the abstract and try to incorporate these in the conclusions section to improve the take-away message.</p>
+<p>**********</p>
+<p><!-- <font color="black"> -->7. PLOS authors have the option to publish the peer review history of their article (<ext-link ext-link-type="uri" xlink:href="https://journals.plos.org/plosone/s/editorial-and-peer-review-process#loc-peer-review-history" xlink:type="simple">what does this mean?</ext-link>). If published, this will include your full peer review and any attached files.</p>
+<p>If you choose “no”, your identity will remain anonymous but your review may still be made public.</p>
+<p><bold>Do you want your identity to be public for this peer review?</bold> For information about this choice, including consent withdrawal, please see our <ext-link ext-link-type="uri" xlink:href="https://www.plos.org/privacy-policy" xlink:type="simple">Privacy Policy</ext-link>.<!-- </font> --></p>
+<p>Reviewer #2: No</p>
+<p>Reviewer #3: No</p>
+<p>**********</p>
+<p>[NOTE: If reviewer comments were submitted as an attachment file, they will be attached to this email and accessible via the submission site. Please log into your account, locate the manuscript record, and check for the action link "View Attachments". If this link does not appear, there are no attachment files.]</p>
+<p>While revising your submission, please upload your figure files to the Preflight Analysis and Conversion Engine (PACE) digital diagnostic tool, <ext-link ext-link-type="uri" xlink:href="https://pacev2.apexcovantage.com/" xlink:type="simple">https://pacev2.apexcovantage.com/</ext-link>. PACE helps ensure that figures meet PLOS requirements. To use PACE, you must first register as a user. Registration is free. Then, login and navigate to the UPLOAD tab, where you will find detailed instructions on how to use the tool. If you encounter any issues or have any questions when using PACE, please email PLOS at <email xlink:type="simple">figures@plos.org</email>. Please note that Supporting Information files do not need this step.</p>
+<supplementary-material id="pone.0308996.s004" mimetype="application/vnd.openxmlformats-officedocument.wordprocessingml.document" position="float" xlink:href="info:doi/10.1371/journal.pone.0308996.s004" xlink:type="simple">
+<label>Attachment</label>
+<caption>
+<p>Submitted filename: <named-content content-type="submitted-filename">Effect of circle.docx</named-content></p>
+</caption>
+</supplementary-material>
+</body>
+</sub-article>
+<sub-article article-type="author-comment" id="pone.0308996.r004">
+<front-stub>
+<article-id pub-id-type="doi">10.1371/journal.pone.0308996.r004</article-id>
+<title-group>
+<article-title>Author response to Decision Letter 1</article-title>
+</title-group>
+<related-object document-id="10.1371/journal.pone.0308996" document-id-type="doi" document-type="peer-reviewed-article" id="rel-obj004" link-type="rebutted-decision-letter" object-id="10.1371/journal.pone.0308996.r003" object-id-type="doi" object-type="decision-letter"/>
+<custom-meta-group>
+<custom-meta>
+<meta-name>Submission Version</meta-name>
+<meta-value>2</meta-value>
+</custom-meta>
+</custom-meta-group>
+</front-stub>
+<body>
+<p>
+<named-content content-type="author-response-date">30 Jul 2024</named-content>
+</p>
+<p>All responses are included in the attached document.</p>
+<supplementary-material id="pone.0308996.s005" mimetype="application/vnd.openxmlformats-officedocument.wordprocessingml.document" position="float" xlink:href="info:doi/10.1371/journal.pone.0308996.s005" xlink:type="simple">
+<label>Attachment</label>
+<caption>
+<p>Submitted filename: <named-content content-type="submitted-filename">Reviewer comments R2 Final.docx</named-content></p>
+</caption>
+</supplementary-material>
+</body>
+</sub-article>
+<sub-article article-type="editor-report" id="pone.0308996.r005" specific-use="decision-letter">
+<front-stub>
+<article-id pub-id-type="doi">10.1371/journal.pone.0308996.r005</article-id>
+<title-group>
+<article-title>Decision Letter 2</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name name-style="western">
+<surname>Rogers</surname>
+<given-names>Chris</given-names>
+</name>
+<role>Academic Editor</role>
+</contrib>
+</contrib-group>
+<permissions>
+<copyright-year>2024</copyright-year>
+<copyright-holder>Chris Rogers</copyright-holder>
+<license xlink:href="http://creativecommons.org/licenses/by/4.0/">
+<license-p>This is an open access article distributed under the terms of the <ext-link ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/" xlink:type="simple">Creative Commons Attribution License</ext-link>, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.</license-p>
+</license>
+</permissions>
+<related-object document-id="10.1371/journal.pone.0308996" document-id-type="doi" document-type="article" id="rel-obj005" link-type="peer-reviewed-article"/>
+<custom-meta-group>
+<custom-meta>
+<meta-name>Submission Version</meta-name>
+<meta-value>2</meta-value>
+</custom-meta>
+</custom-meta-group>
+</front-stub>
+<body>
+<p>
+<named-content content-type="letter-date">5 Aug 2024</named-content>
+</p>
+<p>Effect of circle, surface type and stride duration on vertical head and pelvis movement in riding horses with pre-existing movement asymmetries in trot</p>
+<p>PONE-D-23-26830R2</p>
+<p>Dear Dr. Marunova,</p>
+<p>We’re pleased to inform you that your manuscript has been judged scientifically suitable for publication and will be formally accepted for publication once it meets all outstanding technical requirements.</p>
+<p>Within one week, you’ll receive an e-mail detailing the required amendments. When these have been addressed, you’ll receive a formal acceptance letter and your manuscript will be scheduled for publication.</p>
+<p>An invoice will be generated when your article is formally accepted. Please note, if your institution has a publishing partnership with PLOS and your article meets the relevant criteria, all or part of your publication costs will be covered. Please make sure your user information is up-to-date by logging into Editorial Manager at <ext-link ext-link-type="uri" xlink:href="https://www.editorialmanager.com/pone/" xlink:type="simple">Editorial Manager®</ext-link> and clicking the ‘Update My Information' link at the top of the page. If you have any questions relating to publication charges, please contact our Author Billing department directly at <email xlink:type="simple">authorbilling@plos.org</email>.</p>
+<p>If your institution or institutions have a press office, please notify them about your upcoming paper to help maximize its impact. If they’ll be preparing press materials, please inform our press team as soon as possible -- no later than 48 hours after receiving the formal acceptance. Your manuscript will remain under strict press embargo until 2 pm Eastern Time on the date of publication. For more information, please contact <email xlink:type="simple">onepress@plos.org</email>.</p>
+<p>Kind regards,</p>
+<p>Chris Rogers</p>
+<p>Academic Editor</p>
+<p>PLOS ONE</p>
+<p>Additional Editor Comments (optional):</p>
+<p>Thank you for the edits to the manuscript. The changes have greatly increased the clarity and the quality of the manuscript. I am happy for the manuscript to now proceed with the publication process.</p>
+<p>Reviewers' comments:</p>
+</body>
+</sub-article>
+<sub-article article-type="editor-report" id="pone.0308996.r006" specific-use="acceptance-letter">
+<front-stub>
+<article-id pub-id-type="doi">10.1371/journal.pone.0308996.r006</article-id>
+<title-group>
+<article-title>Acceptance letter</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name name-style="western">
+<surname>Rogers</surname>
+<given-names>Chris</given-names>
+</name>
+<role>Academic Editor</role>
+</contrib>
+</contrib-group>
+<permissions>
+<copyright-year>2024</copyright-year>
+<copyright-holder>Chris Rogers</copyright-holder>
+<license xlink:href="http://creativecommons.org/licenses/by/4.0/">
+<license-p>This is an open access article distributed under the terms of the <ext-link ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/" xlink:type="simple">Creative Commons Attribution License</ext-link>, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.</license-p>
+</license>
+</permissions>
+<related-object document-id="10.1371/journal.pone.0308996" document-id-type="doi" document-type="article" id="rel-obj006" link-type="peer-reviewed-article"/>
+</front-stub>
+<body>
+<p>
+<named-content content-type="letter-date">8 Aug 2024</named-content>
+</p>
+<p>PONE-D-23-26830R2 </p>
+<p>PLOS ONE</p>
+<p>Dear Dr.  Marunova, </p>
+<p>I'm pleased to inform you that your manuscript has been deemed suitable for publication in PLOS ONE. Congratulations! Your manuscript is now being handed over to our production team.</p>
+<p>At this stage, our production department will prepare your paper for publication. This includes ensuring the following:</p>
+<p>* All references, tables, and figures are properly cited</p>
+<p>* All relevant supporting information is included in the manuscript submission,</p>
+<p>* There are no issues that prevent the paper from being properly typeset</p>
+<p>If revisions are needed, the production department will contact you directly to resolve them. If no revisions are needed, you will receive an email when the publication date has been set. At this time, we do not offer pre-publication proofs to authors during production of the accepted work. Please keep in mind that we are working through a large volume of accepted articles, so please give us a few weeks to review your paper and let you know the next and final steps. </p>
+<p>Lastly, if your institution or institutions have a press office, please let them know about your upcoming paper now to help maximize its impact. If they'll be preparing press materials, please inform our press team within the next 48 hours. Your manuscript will remain under strict press embargo until 2 pm Eastern Time on the date of publication. For more information, please contact <email xlink:type="simple">onepress@plos.org</email>.</p>
+<p>If we can help with anything else, please email us at <email xlink:type="simple">customercare@plos.org</email>.</p>
+<p>Thank you for submitting your work to PLOS ONE and supporting open access. </p>
+<p>Kind regards, </p>
+<p>PLOS ONE Editorial Office Staff</p>
+<p>on behalf of</p>
+<p>Dr. Chris Rogers </p>
+<p>Academic Editor</p>
+<p>PLOS ONE</p>
+</body>
+</sub-article>
+</article>

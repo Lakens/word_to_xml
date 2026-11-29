@@ -1,0 +1,24 @@
+Package: wordtoxml
+Title: Convert Word Documents to JATS XML
+Version: 0.0.0.9000
+Authors@R: c(
+    person("Daniel", "Lakens", email = "lakens@gmail.com", role = c("aut", "cre"))
+  )
+Description: Converts Word (.docx) manuscripts to JATS XML. Extracts
+    headers and sections, tables and figures (with captions),
+    footnotes and endnotes, hyperlinks, equations, and reference
+    lists. References are read from the citation data that Zotero,
+    EndNote, Mendeley, or Word's own native bibliography feature
+    embed in the document, with a fallback that parses the rendered
+    bibliography text when no citation manager data is present.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports:
+    xml2,
+    jsonlite,
+    base64enc
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.0.0

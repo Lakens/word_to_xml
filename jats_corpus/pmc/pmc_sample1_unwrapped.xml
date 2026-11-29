@@ -1,0 +1,1529 @@
+<article article-type="research-article" xml:lang="en" dtd-version="1.4">
+  <front>
+    <journal-meta>
+      <journal-id journal-id-type="nlm-ta">ScientificWorldJournal</journal-id>
+      <journal-id journal-id-type="iso-abbrev">ScientificWorldJournal</journal-id>
+      <journal-id journal-id-type="pmc-domain-id">1623</journal-id>
+      <journal-id journal-id-type="pmc-domain">tswj</journal-id>
+      <journal-id journal-id-type="nlm-id">101131163</journal-id>
+      <journal-id journal-id-type="publisher-id">TSWJ</journal-id>
+      <journal-title-group>
+        <journal-title>The Scientific World Journal</journal-title>
+      </journal-title-group>
+      <issn pub-type="ppub">2356-6140</issn>
+      <issn pub-type="epub">1537-744X</issn>
+      <publisher>
+        <publisher-name>Wiley</publisher-name>
+      </publisher>
+    </journal-meta>
+    <article-meta>
+      <article-id pub-id-type="pmcid">PMC3804407</article-id>
+      <article-id pub-id-type="pmcid-ver">PMC3804407.1</article-id>
+      <article-id pub-id-type="pmcaid">3804407</article-id>
+      <article-id pub-id-type="pmcaiid">3804407</article-id>
+      <article-id pub-id-type="pmid">24191136</article-id>
+      <article-id pub-id-type="doi">10.1155/2013/248349</article-id>
+      <article-version article-version-type="pmc-version">1</article-version>
+      <article-categories>
+        <subj-group subj-group-type="heading">
+          <subject>Research Article</subject>
+        </subj-group>
+      </article-categories>
+      <title-group>
+        <article-title>Investigation of Time Series Representations and Similarity Measures for Structural Damage Pattern Recognition</article-title>
+      </title-group>
+      <contrib-group>
+        <contrib contrib-type="author">
+          <contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0002-2328-614X</contrib-id>
+          <name name-style="western">
+            <surname>Liu</surname>
+            <given-names initials="W">Wenjia</given-names>
+          </name>
+          <xref ref-type="aff" rid="I1">
+            <sup>1</sup>
+          </xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0002-2296-4498</contrib-id>
+          <name name-style="western">
+            <surname>Chen</surname>
+            <given-names initials="B">Bo</given-names>
+          </name>
+          <xref ref-type="aff" rid="I2">
+            <sup>2</sup>
+          </xref>
+          <xref ref-type="corresp" rid="cor1">*</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <name name-style="western">
+            <surname>Swartz</surname>
+            <given-names initials="RA">R. Andrew</given-names>
+          </name>
+          <xref ref-type="aff" rid="I3">
+            <sup>3</sup>
+          </xref>
+        </contrib>
+      </contrib-group>
+      <aff id="I1"><sup>1</sup>Elektrobit Automotive Inc. Detroit, Farmington Hills, MI 48331, USA</aff>
+      <aff id="I2"><sup>2</sup>Department of Mechanical Engineering—Engineering Mechanics, Department of Electrical and Computer Engineering, Michigan Technological University, Houghton, MI 49931, USA</aff>
+      <aff id="I3"><sup>3</sup>Department of Civil and Environmental Engineering, Department of Electrical and Computer Engineering, Michigan Technological University, Houghton, MI 49931, USA</aff>
+      <author-notes>
+        <corresp id="cor1">*Bo Chen: <email>bochen@mtu.edu</email></corresp>
+        <fn fn-type="other">
+          <p>Academic Editors: D. G. Aggelis, N. Alver, and H. K. Chai</p>
+        </fn>
+      </author-notes>
+      <pub-date pub-type="collection">
+        <year>2013</year>
+      </pub-date>
+      <pub-date pub-type="epub">
+        <day>26</day>
+        <month>9</month>
+        <year>2013</year>
+      </pub-date>
+      <volume>2013</volume>
+      <issue-id pub-id-type="pmc-issue-id">218845</issue-id>
+      <elocation-id>248349</elocation-id>
+      <history>
+        <date date-type="received">
+          <day>20</day>
+          <month>7</month>
+          <year>2013</year>
+        </date>
+        <date date-type="accepted">
+          <day>25</day>
+          <month>8</month>
+          <year>2013</year>
+        </date>
+      </history>
+      <pub-history>
+        <event event-type="pmc-release">
+          <date>
+            <day>26</day>
+            <month>09</month>
+            <year>2013</year>
+          </date>
+        </event>
+        <event event-type="pmc-live">
+          <date>
+            <day>04</day>
+            <month>11</month>
+            <year>2013</year>
+          </date>
+        </event>
+        <event event-type="pmc-last-change">
+          <date iso-8601-date="2018-01-17 14:42:33.070">
+            <day>17</day>
+            <month>01</month>
+            <year>2018</year>
+          </date>
+        </event>
+      </pub-history>
+      <permissions>
+        <copyright-statement>Copyright © 2013 Wenjia Liu et al.</copyright-statement>
+        <copyright-year>2013</copyright-year>
+        <license xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://creativecommons.org/licenses/by/3.0/">
+          <ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/3.0/</ali:license_ref>
+          <license-p>This is an open access article distributed under the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited.</license-p>
+        </license>
+      </permissions>
+      <self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="TSWJ2013-248349.pdf"/>
+      <abstract>
+        <p>This paper investigates the time series representation methods and similarity measures for sensor data feature extraction and structural damage pattern recognition. Both model-based time series representation and dimensionality reduction methods are studied to compare the effectiveness of feature extraction for damage pattern recognition. The evaluation of feature extraction methods is performed by examining the separation of feature vectors among different damage patterns and the pattern recognition success rate. In addition, the impact of similarity measures on the pattern recognition success rate and the metrics for damage localization are also investigated. The test data used in this study are from the System Identification to Monitor Civil Engineering Structures (SIMCES) Z24 Bridge damage detection tests, a rigorous instrumentation campaign that recorded the dynamic performance of a concrete box-girder bridge under progressively increasing damage scenarios. A number of progressive damage test case datasets and damage test data with different damage modalities are used. The simulation results show that both time series representation methods and similarity measures have significant impact on the pattern recognition success rate.</p>
+      </abstract>
+      <funding-group>
+        <award-group>
+          <funding-source>http://dx.doi.org/10.13039/100000001 National Science Foundation</funding-source>
+          <award-id>CMMI-1049294</award-id>
+        </award-group>
+      </funding-group>
+      <custom-meta-group>
+        <custom-meta>
+          <meta-name>pmc-status-qastatus</meta-name>
+          <meta-value>0</meta-value>
+        </custom-meta>
+        <custom-meta>
+          <meta-name>pmc-status-live</meta-name>
+          <meta-value>yes</meta-value>
+        </custom-meta>
+        <custom-meta>
+          <meta-name>pmc-status-embargo</meta-name>
+          <meta-value>no</meta-value>
+        </custom-meta>
+        <custom-meta>
+          <meta-name>pmc-status-released</meta-name>
+          <meta-value>yes</meta-value>
+        </custom-meta>
+        <custom-meta>
+          <meta-name>pmc-prop-open-access</meta-name>
+          <meta-value>yes</meta-value>
+        </custom-meta>
+        <custom-meta>
+          <meta-name>pmc-prop-olf</meta-name>
+          <meta-value>no</meta-value>
+        </custom-meta>
+        <custom-meta>
+          <meta-name>pmc-prop-manuscript</meta-name>
+          <meta-value>no</meta-value>
+        </custom-meta>
+        <custom-meta>
+          <meta-name>pmc-prop-legally-suppressed</meta-name>
+          <meta-value>no</meta-value>
+        </custom-meta>
+        <custom-meta>
+          <meta-name>pmc-prop-has-pdf</meta-name>
+          <meta-value>yes</meta-value>
+        </custom-meta>
+        <custom-meta>
+          <meta-name>pmc-prop-has-supplement</meta-name>
+          <meta-value>no</meta-value>
+        </custom-meta>
+        <custom-meta>
+          <meta-name>pmc-prop-pdf-only</meta-name>
+          <meta-value>no</meta-value>
+        </custom-meta>
+        <custom-meta>
+          <meta-name>pmc-prop-suppress-copyright</meta-name>
+          <meta-value>no</meta-value>
+        </custom-meta>
+        <custom-meta>
+          <meta-name>pmc-prop-is-real-version</meta-name>
+          <meta-value>no</meta-value>
+        </custom-meta>
+        <custom-meta>
+          <meta-name>pmc-prop-is-scanned-article</meta-name>
+          <meta-value>no</meta-value>
+        </custom-meta>
+        <custom-meta>
+          <meta-name>pmc-prop-preprint</meta-name>
+          <meta-value>no</meta-value>
+        </custom-meta>
+        <custom-meta>
+          <meta-name>pmc-prop-in-epmc</meta-name>
+          <meta-value>yes</meta-value>
+        </custom-meta>
+        <custom-meta>
+          <meta-name>pmc-license-ref</meta-name>
+          <meta-value>CC BY</meta-value>
+        </custom-meta>
+      </custom-meta-group>
+    </article-meta>
+  </front>
+  <body>
+    <sec id="sec1">
+      <title>1. Introduction</title>
+      <p>Time series is one of the most commonly used data formats in real world. It is being generated in a tremendous speed from almost every application area. Processing raw time series data is expensive due to its high dimension. Two key aspects for achieving effectiveness and efficiency when managing time series data are representation methods and similarity measures [<xref rid="B1" ref-type="bibr">1</xref>]. In the last decades, a number of representation methods and similarity measures have been proposed to extract features from time series data for indexing, classification, and clustering. The objective of feature extraction is to find a representation at a lower dimensionality that preserves the fundamental characteristics of the original time-series data [<xref rid="B2" ref-type="bibr">2</xref>]. The time series representation methods can be classified as shape-based method, structure-based (or model-based) method, and dimensionality reduction. For long time series data, model-based and dimensionality reduction methods are more effective. </p>
+      <p>Model-based time series representation methods extract global features from time series, create feature vectors, and use these feature vectors to measure similarity of time series for classification and clustering. Time series data are usually fitted into models, such as Box Jenkins model or Markov Model, and the parameters of the model are used to form feature vectors. The dimensionality reduction methods are typically based on data transformation. Many dimensionality reduction methods have been reported in the literature, such as discrete Fourier transformation (DFT) [<xref rid="B3" ref-type="bibr">3</xref>, <xref rid="B4" ref-type="bibr">4</xref>], single value decomposition (SVD) [<xref rid="B5" ref-type="bibr">5</xref>], discrete wavelet transformation (DWT) [<xref rid="B6" ref-type="bibr">6</xref>], piecewise approximation [<xref rid="B7" ref-type="bibr">7</xref>], and Chebyshev polynomials (CHEB) [<xref rid="B8" ref-type="bibr">8</xref>]. </p>
+      <p>Similarity measure is important for both evaluating feature extraction methods and time series classification. Feature extraction process consists of following steps: establishing a distance metric, producing a dimensionality reduction technique that reduces the dimensionality of the data from <italic toggle="yes">n</italic> to <italic toggle="yes">N</italic> (where <italic toggle="yes">N</italic> &lt; <italic toggle="yes">n</italic>), and producing a distance measure defined on the <italic toggle="yes">N</italic>-dimensional representation of the data. There are over a dozen distance measures that have been reported in the literature for mining and indexing time series. These similarity measures include Euclidean distance [<xref rid="B4" ref-type="bibr">4</xref>], Mahalanobis distance, Cosine distance, Standardized Euclidean (Seuclidean) distance, Correlation distance, and Dynamic Time Warping (DTW) [<xref rid="B9" ref-type="bibr">9</xref>, <xref rid="B10" ref-type="bibr">10</xref>]. </p>
+      <p>This paper examines several time series representation methods and similarity measures for structural damage feature extraction and pattern recognition. Smart sensors have been widely used for structural health monitoring, and sensor data-based structural damage detection has received increased attention recently [<xref rid="B11" ref-type="bibr">11</xref>–<xref rid="B13" ref-type="bibr">13</xref>]. In this paper, pattern-recognition-based structural damage detection and classification are based on the similarity measure of damage feature vectors with normal feature vectors. The goal of the feature extraction is to select features which will result in the separation of damage feature vectors and normal feature vectors in the feature space. This will allow us to distinguish damage and normal patterns. The performance of representation methods and similarity measures are evaluated utilizing acceleration data collected from the Z24 Bridge as part of the System Identification to Monitor Civil Engineering Structures (SIMCES) project.</p>
+      <p>The rest of the paper is organized as follows. <xref ref-type="sec" rid="sec2"> Section 2</xref> introduces the Z24 bridge datasets which are used for the validation. <xref ref-type="sec" rid="sec3"> Section 3</xref> presents feature representation methods studied in this paper for structural damage feature extraction from time series sensor data. <xref ref-type="sec" rid="sec4"> Section 4</xref> evaluates the effects of multiple similarity measures and the length of time series data on the performance of structural damage pattern recognition. <xref ref-type="sec" rid="sec5"> Section 5</xref> concludes the work. </p>
+    </sec>
+    <sec id="sec2">
+      <title>2. Validation Structural Data: Z24 Bridge Datasets</title>
+      <p>To investigate the effectiveness of time series representation methods and similarity measures applied to structural damage pattern recognition, the Z24 Bridge test datasets are used as validation data in this paper [<xref rid="B14" ref-type="bibr">14</xref>]. The Z24 Bridge datasets are especially appealing because the progressive damage scenarios include scenarios of the same type of damage but varying levels (support settlement) as well as radically distinct damage modalities (support settlement versus concrete spalling versus damage to pretension elements). These features of the damage scenarios allow us to differentiate between damage patterns that differ based on damage modality versus damage patterns that differ based on damage severity.</p>
+      <p>Sensors collecting global level vibrational data (e.g., displacements or accelerations in frequency ranges consistent with global modes of the structure) are capable of capturing dynamic effects that can give an indication of the overall health of the structure. The Z24 Bridge datasets are global level vibrational data that are well known within the civil structural health monitoring community and that have been made widely available for other health monitoring studies. The SIMCES project began in 1997 with a goal to collect real-world data from an operational bridge under realistic damage scenarios. The Z24 Bridge, crossing Bern to Zurich highway and located between Koppigen and Utzenstorf, Switzerland, was heavily instrumented and tested under a systematic program of progressive damage scenarios before it was demolished to make way for a new railway line [<xref rid="B14" ref-type="bibr">14</xref>]. Extensive acceleration measurements were made both from the undamaged bridge (correlated with environmental effects) and during the progressive damage scenarios. Data from this project has been used in a number of published studies on the properties of the structure [<xref rid="B15" ref-type="bibr">15</xref>–<xref rid="B20" ref-type="bibr">20</xref>] as well as damage detection strategies [<xref rid="B20" ref-type="bibr">20</xref>–<xref rid="B25" ref-type="bibr">25</xref>]. </p>
+      <p>The bridge itself was a three-span, medium-span prestressed concrete, two-cell, closed box-girder bridge with concrete columns. Global level acceleration data were recorded in both ambient vibration test (AVT) and forced vibration test (FVT). Two vertical shakers were used to excite the bridge for the forced tests. The distribution of bridge surface accelerometers is shown in <xref ref-type="fig" rid="fig1">Figure 1</xref>. A series of progressive damage cases were applied beginning with the most reversible cases (including multiple levels of support settlement) and progressing to irreversible cases (e.g., concrete spalling, damage to prestressing tendons, anchor heads, etc.). <xref ref-type="table" rid="tab1"> Table 1</xref> provides a list of damage scenarios. In the presented study, the data collected from these damage scenarios are divided into training and test subsets. The training subset was used to generate representative feature vectors for damage patterns, and the test subset was used to find the success rate of the pattern recognition.</p>
+    </sec>
+    <sec id="sec3">
+      <title>3. Feature Representation of Time Series Sensor Data </title>
+      <p>Many high-level representations of time series data have been proposed for similarity search and data mining as shown in <xref ref-type="fig" rid="fig2">Figure 2</xref>, including single value decomposition (SVD) [<xref rid="B5" ref-type="bibr">5</xref>], discrete Fourier transformation [<xref rid="B3" ref-type="bibr">3</xref>, <xref rid="B4" ref-type="bibr">4</xref>], discrete wavelet transformation [<xref rid="B6" ref-type="bibr">6</xref>], adaptive piecewise constant approximation [<xref rid="B7" ref-type="bibr">7</xref>], discrete cosine transformation [<xref rid="B5" ref-type="bibr">5</xref>], Chebyshev polynomials [<xref rid="B8" ref-type="bibr">8</xref>], piecewise aggregate approximation [<xref rid="B27" ref-type="bibr">29</xref>], and symbolic aggregate approximation [<xref rid="B28" ref-type="bibr">30</xref>]. In this paper, autoregressive (AR) model-based and dimensionality reduction (DFT and DWT) feature extraction methods are investigated.</p>
+      <sec id="sec3.1">
+        <title>3.1. Model-Based Feature Extraction Methods</title>
+        <p>In this paper, autoregressive model is used to model a time series sensor data. The AR model-based feature extraction method fits time series into an AR model and uses the coefficients of the AR model as members of the feature vector. For a time series sensor data <italic toggle="yes">x</italic>, it can be fitted into an AR model of order <italic toggle="yes">p</italic> as shown by
+<disp-formula id="EEq1"><label>(1)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="M1" overflow="scroll"><mml:mtable><mml:mtr><mml:mtd><mml:msub><mml:mrow><mml:mi>x</mml:mi></mml:mrow><mml:mrow><mml:mi>k</mml:mi></mml:mrow></mml:msub><mml:mo>=</mml:mo><mml:mrow><mml:munderover><mml:mo stretchy="false">∑</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn mathvariant="normal">1</mml:mn></mml:mrow><mml:mrow><mml:mi>p</mml:mi></mml:mrow></mml:munderover><mml:mrow><mml:msub><mml:mrow><mml:mi>α</mml:mi></mml:mrow><mml:mrow><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:msub><mml:mrow><mml:mi>x</mml:mi></mml:mrow><mml:mrow><mml:mi>k</mml:mi><mml:mo>−</mml:mo><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mo>+</mml:mo><mml:msub><mml:mrow><mml:mi>r</mml:mi></mml:mrow><mml:mrow><mml:mi>k</mml:mi></mml:mrow></mml:msub><mml:mo>,</mml:mo><mml:mo> </mml:mo><mml:mi>k</mml:mi><mml:mo>=</mml:mo><mml:mi>p</mml:mi><mml:mo>+</mml:mo><mml:mn mathvariant="normal">1</mml:mn><mml:mo>,</mml:mo><mml:mo>…</mml:mo><mml:mo>,</mml:mo><mml:mi>n</mml:mi></mml:mrow></mml:mrow><mml:mo>,</mml:mo></mml:mtd></mml:mtr></mml:mtable></mml:math></disp-formula>
+Where <italic toggle="yes">α</italic>
+<sub><italic toggle="yes">i</italic></sub>, <italic toggle="yes">i</italic> = 1,2,…, and <italic toggle="yes">p</italic> are the coefficients of the AR model. The order of AR model is 20 in this paper. The feature vector of the time series sensor data <italic toggle="yes">x</italic>, <italic toggle="yes">F</italic>(<italic toggle="yes">X</italic>), is formed by the coefficients of the AR model as shown by
+<disp-formula id="EEq2"><label>(2)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="M2" overflow="scroll"><mml:mtable><mml:mtr><mml:mtd><mml:mi>F</mml:mi><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:mi>X</mml:mi></mml:mrow><mml:mo>)</mml:mo></mml:mrow><mml:mo>=</mml:mo><mml:msup><mml:mrow><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:msub><mml:mrow><mml:mi>α</mml:mi></mml:mrow><mml:mrow><mml:mn mathvariant="normal">1</mml:mn></mml:mrow></mml:msub><mml:mo>,</mml:mo><mml:msub><mml:mrow><mml:mi>α</mml:mi></mml:mrow><mml:mrow><mml:mn mathvariant="normal">2</mml:mn></mml:mrow></mml:msub><mml:mo>,</mml:mo><mml:mo>…</mml:mo><mml:mo>,</mml:mo><mml:msub><mml:mrow><mml:mi>α</mml:mi></mml:mrow><mml:mrow><mml:mi>P</mml:mi></mml:mrow></mml:msub></mml:mrow><mml:mo>)</mml:mo></mml:mrow></mml:mrow><mml:mrow><mml:mi>T</mml:mi></mml:mrow></mml:msup><mml:mo>.</mml:mo></mml:mtd></mml:mtr></mml:mtable></mml:math></disp-formula>
+</p>
+        <p>To reduce noise effects, the measurement sensor data <italic toggle="yes">Z</italic> are standardized by
+<disp-formula id="EEq3"><label>(3)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="M3" overflow="scroll"><mml:mtable><mml:mtr><mml:mtd><mml:msub><mml:mrow><mml:mi>x</mml:mi></mml:mrow><mml:mrow><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mo>=</mml:mo><mml:mfrac><mml:mrow><mml:msub><mml:mrow><mml:mi>z</mml:mi></mml:mrow><mml:mrow><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mo>−</mml:mo><mml:msub><mml:mrow><mml:mi>μ</mml:mi></mml:mrow><mml:mrow><mml:mi>i</mml:mi></mml:mrow></mml:msub></mml:mrow><mml:mrow><mml:msub><mml:mrow><mml:mi>σ</mml:mi></mml:mrow><mml:mrow><mml:mi>i</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:mfrac><mml:mo>,</mml:mo><mml:mo> </mml:mo><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn mathvariant="normal">1,2</mml:mn><mml:mo>,</mml:mo><mml:mo>…</mml:mo><mml:mo>,</mml:mo><mml:mi>n</mml:mi><mml:mo>,</mml:mo></mml:mtd></mml:mtr></mml:mtable></mml:math></disp-formula>
+where <italic toggle="yes">μ</italic>
+<sub><italic toggle="yes">i</italic></sub> and <italic toggle="yes">σ</italic>
+<sub><italic toggle="yes">i</italic></sub> are the mean and standard deviation of the time series <italic toggle="yes">Z</italic>.</p>
+      </sec>
+      <sec id="sec3.2">
+        <title>3.2. Dimensionality Reduction Methods</title>
+        <sec id="sec3.2.1">
+          <title>3.2.1. Discrete Fourier Transform</title>
+          <p>The Discrete Fourier Transform (DFT) is one type of discrete transforms which transforms a function in the time domain into another in the frequency domain. Given a time series <italic toggle="yes">x</italic> with the length of <italic toggle="yes">n</italic>, the DFT of <italic toggle="yes">x</italic> is defined to be <italic toggle="yes">X</italic> consisting of <italic toggle="yes">n</italic> complex numbers <italic toggle="yes">X</italic>
+<sub><italic toggle="yes">k</italic></sub>, <italic toggle="yes">k</italic> = 1,2,…<italic toggle="yes">n</italic> as shown by
+<disp-formula id="EEq4"><label>(4)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="M4" overflow="scroll"><mml:mtable><mml:mtr><mml:mtd><mml:msub><mml:mrow><mml:mi>X</mml:mi></mml:mrow><mml:mrow><mml:mi>k</mml:mi></mml:mrow></mml:msub><mml:mo>=</mml:mo><mml:mrow><mml:munderover><mml:mo stretchy="false">∑</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn mathvariant="normal">1</mml:mn></mml:mrow><mml:mrow><mml:mi>n</mml:mi></mml:mrow></mml:munderover><mml:mrow><mml:msup><mml:mrow><mml:msub><mml:mrow><mml:mi>x</mml:mi></mml:mrow><mml:mrow><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mi>e</mml:mi></mml:mrow><mml:mrow><mml:mo>−</mml:mo><mml:mi>j</mml:mi><mml:mo minsize="0.75em" maxsize="0.75em">(</mml:mo><mml:mrow><mml:mrow><mml:mrow><mml:mn mathvariant="normal">2</mml:mn><mml:mi>π</mml:mi></mml:mrow><mml:mo>/</mml:mo><mml:mrow><mml:mi>n</mml:mi></mml:mrow></mml:mrow></mml:mrow><mml:mo minsize="0.75em" maxsize="0.75em">)</mml:mo><mml:mo minsize="0.75em" maxsize="0.75em">(</mml:mo><mml:mrow><mml:mi>k</mml:mi><mml:mo>−</mml:mo><mml:mn mathvariant="normal">1</mml:mn></mml:mrow><mml:mo minsize="0.75em" maxsize="0.75em">)</mml:mo><mml:mo minsize="0.75em" maxsize="0.75em">(</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>−</mml:mo><mml:mn mathvariant="normal">1</mml:mn></mml:mrow><mml:mo minsize="0.75em" maxsize="0.75em">)</mml:mo></mml:mrow></mml:msup><mml:mo>,</mml:mo><mml:mo> </mml:mo></mml:mrow></mml:mrow><mml:mi>k</mml:mi><mml:mo>=</mml:mo><mml:mn mathvariant="normal">1,2</mml:mn><mml:mo>,</mml:mo><mml:mo>…</mml:mo><mml:mi>n</mml:mi><mml:mo>.</mml:mo></mml:mtd></mml:mtr></mml:mtable></mml:math></disp-formula>
+</p>
+          <p>To perform the dimensionality reduction of the time series <italic toggle="yes">X</italic> into a reduced feature space of dimensionality <italic toggle="yes">R</italic>, two feature selection methods are compared. The first method uses the first <italic toggle="yes">R</italic> number of DFT coefficients to form an <italic toggle="yes">R</italic>-dimensional feature vector to represent the time series <italic toggle="yes">X</italic> in the <italic toggle="yes">R</italic>-dimensional feature space [<xref rid="B4" ref-type="bibr">4</xref>]. The second method uses first 8 model frequencies and corresponding signal amplitudes to form feature vectors. Model frequencies of the bridge presented in [<xref rid="B30" ref-type="bibr">31</xref>] are used as references in the search of real modal frequencies and signal amplitudes in sensor time series. Assume that the first 8 model frequencies and amplitudes of a time series signal are <italic toggle="yes">f</italic>
+<sub>1</sub>, <italic toggle="yes">f</italic>
+<sub>2</sub>, <italic toggle="yes">f</italic>
+<sub>3</sub>, <italic toggle="yes">f</italic>
+<sub>4</sub>, <italic toggle="yes">f</italic>
+<sub>5</sub>, <italic toggle="yes">f</italic>
+<sub>6</sub>, <italic toggle="yes">f</italic>
+<sub>7</sub>, and <italic toggle="yes">f</italic>
+<sub>8</sub> and <italic toggle="yes">a</italic>
+<sub>1</sub>, <italic toggle="yes">a</italic>
+<sub>2</sub>, <italic toggle="yes">a</italic>
+<sub>3</sub>, <italic toggle="yes">a</italic>
+<sub>4</sub>, <italic toggle="yes">a</italic>
+<sub>5</sub>, <italic toggle="yes">a</italic>
+<sub>6</sub>, <italic toggle="yes">a</italic>
+<sub>7</sub>, and <italic toggle="yes">a</italic>
+<sub>8</sub>, the feature vector of the time series is defined as
+<disp-formula id="EEq5"><label>(5)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="M5" overflow="scroll"><mml:mtable><mml:mtr><mml:mtd><mml:maligngroup/><mml:mi>F</mml:mi><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:mi>X</mml:mi></mml:mrow><mml:mo>)</mml:mo></mml:mrow><mml:malignmark/><mml:mo>=</mml:mo><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:msub><mml:mrow><mml:mi>f</mml:mi></mml:mrow><mml:mrow><mml:mn mathvariant="normal">1</mml:mn></mml:mrow></mml:msub><mml:mo>,</mml:mo><mml:mi>k</mml:mi><mml:mo>×</mml:mo><mml:msub><mml:mrow><mml:mi>a</mml:mi></mml:mrow><mml:mrow><mml:mn mathvariant="normal">1</mml:mn></mml:mrow></mml:msub><mml:mo>,</mml:mo><mml:msub><mml:mrow><mml:mi>f</mml:mi></mml:mrow><mml:mrow><mml:mn mathvariant="normal">2</mml:mn></mml:mrow></mml:msub><mml:mo>,</mml:mo><mml:mi>k</mml:mi><mml:mo>×</mml:mo><mml:msub><mml:mrow><mml:mi>a</mml:mi></mml:mrow><mml:mrow><mml:mn mathvariant="normal">2</mml:mn></mml:mrow></mml:msub><mml:mo>,</mml:mo><mml:msub><mml:mrow><mml:mi>f</mml:mi></mml:mrow><mml:mrow><mml:mn mathvariant="normal">3</mml:mn></mml:mrow></mml:msub><mml:mo>,</mml:mo><mml:mi>k</mml:mi><mml:mo>×</mml:mo><mml:msub><mml:mrow><mml:mi>a</mml:mi></mml:mrow><mml:mrow><mml:mn mathvariant="normal">3</mml:mn></mml:mrow></mml:msub><mml:mo>,</mml:mo><mml:msub><mml:mrow><mml:mi>f</mml:mi></mml:mrow><mml:mrow><mml:mn mathvariant="normal">4</mml:mn></mml:mrow></mml:msub><mml:mo>,</mml:mo><mml:mi>k</mml:mi><mml:mo>×</mml:mo><mml:mo> </mml:mo><mml:msub><mml:mrow><mml:mi>a</mml:mi></mml:mrow><mml:mrow><mml:mn mathvariant="normal">4</mml:mn></mml:mrow></mml:msub><mml:mo>,</mml:mo></mml:mrow></mml:mrow></mml:mtd></mml:mtr><mml:mtr><mml:mtd><mml:maligngroup/><mml:malignmark/><mml:mo> </mml:mo><mml:mrow><mml:mrow><mml:msub><mml:mrow><mml:mi>f</mml:mi></mml:mrow><mml:mrow><mml:mn mathvariant="normal">5</mml:mn></mml:mrow></mml:msub><mml:mo>,</mml:mo><mml:mi>k</mml:mi><mml:mo>×</mml:mo><mml:msub><mml:mrow><mml:mi>a</mml:mi></mml:mrow><mml:mrow><mml:mn mathvariant="normal">5</mml:mn></mml:mrow></mml:msub><mml:mo>,</mml:mo><mml:msub><mml:mrow><mml:mi>f</mml:mi></mml:mrow><mml:mrow><mml:mn mathvariant="normal">6</mml:mn></mml:mrow></mml:msub><mml:mo>,</mml:mo><mml:mi>k</mml:mi><mml:mo>×</mml:mo><mml:msub><mml:mrow><mml:mi>a</mml:mi></mml:mrow><mml:mrow><mml:mn mathvariant="normal">6</mml:mn></mml:mrow></mml:msub><mml:mo>,</mml:mo><mml:msub><mml:mrow><mml:mi>f</mml:mi></mml:mrow><mml:mrow><mml:mn mathvariant="normal">7</mml:mn></mml:mrow></mml:msub><mml:mo>,</mml:mo><mml:mi>k</mml:mi><mml:mo>×</mml:mo><mml:msub><mml:mrow><mml:mi>a</mml:mi></mml:mrow><mml:mrow><mml:mn mathvariant="normal">7</mml:mn></mml:mrow></mml:msub><mml:mo>,</mml:mo><mml:msub><mml:mrow><mml:mi>f</mml:mi></mml:mrow><mml:mrow><mml:mn mathvariant="normal">8</mml:mn></mml:mrow></mml:msub><mml:mo>,</mml:mo><mml:mi>k</mml:mi><mml:mo>×</mml:mo><mml:msub><mml:mrow><mml:mi>a</mml:mi></mml:mrow><mml:mrow><mml:mn mathvariant="normal">8</mml:mn></mml:mrow></mml:msub></mml:mrow><mml:mo>)</mml:mo></mml:mrow><mml:mo>,</mml:mo></mml:mtd></mml:mtr></mml:mtable></mml:math></disp-formula>
+where <italic toggle="yes">k</italic> is the weight factor of the amplitudes. </p>
+        </sec>
+        <sec id="sec3.2.2">
+          <title>3.2.2. Discrete Wavelet Transform</title>
+          <p>Discrete wavelet transform decomposes a signal into layers of coefficients. These coefficients contain both frequency and time domain information. Discrete wavelet transform has been applied for feature extraction in different fields [<xref rid="B31" ref-type="bibr">32</xref>–<xref rid="B33" ref-type="bibr">34</xref>]. Given a time series <italic toggle="yes">x</italic> with the length of <italic toggle="yes">n</italic>, the discrete wavelet transform (DWT) of <italic toggle="yes">x</italic> is calculated by passing the time series signal through a series of low pass and high pass filters as shown by
+<disp-formula id="EEq6"><label>(6)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="M6" overflow="scroll"><mml:mtable><mml:mtr><mml:mtd><mml:msub><mml:mrow><mml:mi>y</mml:mi></mml:mrow><mml:mrow><mml:mi>l</mml:mi></mml:mrow></mml:msub><mml:mrow><mml:mo>[</mml:mo><mml:mrow><mml:mi>n</mml:mi></mml:mrow><mml:mo>]</mml:mo></mml:mrow><mml:mo>=</mml:mo><mml:mi>x</mml:mi><mml:mrow><mml:mo>[</mml:mo><mml:mrow><mml:mi>n</mml:mi></mml:mrow><mml:mo>]</mml:mo></mml:mrow><mml:mi>∗</mml:mi><mml:mi>g</mml:mi><mml:mrow><mml:mo>[</mml:mo><mml:mrow><mml:mi>n</mml:mi></mml:mrow><mml:mo>]</mml:mo></mml:mrow><mml:mo>=</mml:mo><mml:mrow><mml:munderover><mml:mo stretchy="false">∑</mml:mo><mml:mrow><mml:mi>k</mml:mi><mml:mo>=</mml:mo><mml:mo>−</mml:mo><mml:mi>∞</mml:mi></mml:mrow><mml:mrow><mml:mi>∞</mml:mi></mml:mrow></mml:munderover><mml:mrow><mml:mi>x</mml:mi><mml:mrow><mml:mo>[</mml:mo><mml:mrow><mml:mi>k</mml:mi></mml:mrow><mml:mo>]</mml:mo></mml:mrow><mml:mi>g</mml:mi><mml:mrow><mml:mo>[</mml:mo><mml:mrow><mml:mi>n</mml:mi><mml:mo>−</mml:mo><mml:mi>k</mml:mi></mml:mrow><mml:mo>]</mml:mo></mml:mrow></mml:mrow></mml:mrow><mml:mo>,</mml:mo></mml:mtd></mml:mtr><mml:mtr><mml:mtd><mml:msub><mml:mrow><mml:mi>y</mml:mi></mml:mrow><mml:mrow><mml:mi>h</mml:mi></mml:mrow></mml:msub><mml:mrow><mml:mo>[</mml:mo><mml:mrow><mml:mi>n</mml:mi></mml:mrow><mml:mo>]</mml:mo></mml:mrow><mml:mo>=</mml:mo><mml:mi>x</mml:mi><mml:mrow><mml:mo>[</mml:mo><mml:mrow><mml:mi>n</mml:mi></mml:mrow><mml:mo>]</mml:mo></mml:mrow><mml:mi>∗</mml:mi><mml:mi>h</mml:mi><mml:mrow><mml:mo>[</mml:mo><mml:mrow><mml:mi>n</mml:mi></mml:mrow><mml:mo>]</mml:mo></mml:mrow><mml:mo>=</mml:mo><mml:mrow><mml:munderover><mml:mo stretchy="false">∑</mml:mo><mml:mrow><mml:mi>k</mml:mi><mml:mo>=</mml:mo><mml:mo>−</mml:mo><mml:mi>∞</mml:mi></mml:mrow><mml:mrow><mml:mi>∞</mml:mi></mml:mrow></mml:munderover><mml:mrow><mml:mi>x</mml:mi><mml:mrow><mml:mo>[</mml:mo><mml:mrow><mml:mi>k</mml:mi></mml:mrow><mml:mo>]</mml:mo></mml:mrow><mml:mi>h</mml:mi><mml:mrow><mml:mo>[</mml:mo><mml:mrow><mml:mi>n</mml:mi><mml:mo>−</mml:mo><mml:mi>k</mml:mi></mml:mrow><mml:mo>]</mml:mo></mml:mrow></mml:mrow></mml:mrow><mml:mo>,</mml:mo></mml:mtd></mml:mtr></mml:mtable></mml:math></disp-formula>
+where <italic toggle="yes">g</italic>[<italic toggle="yes">n</italic>] and <italic toggle="yes">h</italic>[<italic toggle="yes">n</italic>] are low pass filter and high pass filter, respectively. The outputs of the high pass filter are detail coefficients, while the outputs of the low pass filter are approximation coefficients. The approximation coefficients are further decomposed in the next iteration while the detail coefficients are kept as the current level wavelet coefficients. </p>
+          <p>To form feature vectors from wavelet coefficients, feature extraction method proposed in [<xref rid="B34" ref-type="bibr">28</xref>] is employed. This feature extraction method consists of two steps: cluster determination and feature extraction. The cluster determination process divides the wavelet coefficients into a number of clusters <italic toggle="yes">c</italic>
+<sub>1</sub>, <italic toggle="yes">c</italic>
+<sub>2</sub>,…<italic toggle="yes">c</italic>
+<sub><italic toggle="yes">k</italic></sub>, and the feature extraction process calculates the feature vector for a time series of sensor data. The elements of a feature vector are Euclidean norms of each cluster <italic toggle="yes">F</italic> = (||<italic toggle="yes">c</italic>
+<sub>1</sub>||<sub>2</sub>, ||<italic toggle="yes">c</italic>
+<sub>2</sub>||<sub>2</sub>,…||<italic toggle="yes">c</italic>
+<sub><italic toggle="yes">k</italic></sub>||<sub>2</sub>). The clusters <italic toggle="yes">c</italic>
+<sub>1</sub>, <italic toggle="yes">c</italic>
+<sub>2</sub>,…<italic toggle="yes">c</italic>
+<sub><italic toggle="yes">k</italic></sub> are determined as row vectors such that each cluster contains a significant wavelet coefficient near the midpoint of each cluster. </p>
+          <p><xref ref-type="fig" rid="fig3">Figure 3</xref> shows the process of cluster determination and feature extraction from the sensor data of multiple data patterns. First, the DWT coefficient matrices of sensor data from multiple patterns are calculated. The dimensions of these coefficient matrices are the same if time series sensor data have the same length. To find significant wavelet coefficients, the Central Limit Theorem [<xref rid="B35" ref-type="bibr">35</xref>] is applied to the elements of the DWT coefficient matrices to generate a new matrix <italic toggle="yes">G</italic> as shown by
+<disp-formula id="EEq7"><label>(7)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="M7" overflow="scroll"><mml:mtable><mml:mtr><mml:mtd><mml:mi>G</mml:mi><mml:mo>=</mml:mo><mml:mfrac><mml:mrow><mml:mn mathvariant="normal">1</mml:mn></mml:mrow><mml:mrow><mml:mi>σ</mml:mi><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:mi>R</mml:mi><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:mrow><mml:msubsup><mml:mo stretchy="false">∑</mml:mo><mml:mrow><mml:mi>k</mml:mi><mml:mo>=</mml:mo><mml:mn mathvariant="normal">1</mml:mn></mml:mrow><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:msubsup><mml:mrow><mml:msub><mml:mrow><mml:mover accent="true"><mml:mrow><mml:mi>B</mml:mi></mml:mrow><mml:mo>~</mml:mo></mml:mover></mml:mrow><mml:mrow><mml:mi>k</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:mrow></mml:mrow><mml:mo>)</mml:mo></mml:mrow></mml:mrow><mml:mo>)</mml:mo></mml:mrow></mml:mrow></mml:mfrac><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:mrow><mml:munderover><mml:mo stretchy="false">∑</mml:mo><mml:mrow><mml:mi>k</mml:mi><mml:mo>=</mml:mo><mml:mn mathvariant="normal">1</mml:mn></mml:mrow><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:munderover><mml:mrow><mml:msub><mml:mrow><mml:mover accent="true"><mml:mrow><mml:mi>B</mml:mi></mml:mrow><mml:mo>~</mml:mo></mml:mover></mml:mrow><mml:mrow><mml:mi>k</mml:mi></mml:mrow></mml:msub><mml:mo>−</mml:mo><mml:mi>μ</mml:mi><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:mi>R</mml:mi><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:mrow><mml:munderover><mml:mo stretchy="false">∑</mml:mo><mml:mrow><mml:mi>k</mml:mi><mml:mo>=</mml:mo><mml:mn mathvariant="normal">1</mml:mn></mml:mrow><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:munderover><mml:mrow><mml:msub><mml:mrow><mml:mover accent="true"><mml:mrow><mml:mi>B</mml:mi></mml:mrow><mml:mo>~</mml:mo></mml:mover></mml:mrow><mml:mrow><mml:mi>k</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:mrow></mml:mrow><mml:mo>)</mml:mo></mml:mrow></mml:mrow><mml:mo>)</mml:mo></mml:mrow></mml:mrow></mml:mrow><mml:mo>·</mml:mo><mml:mi>I</mml:mi></mml:mrow><mml:mo>)</mml:mo></mml:mrow><mml:mo>,</mml:mo></mml:mtd></mml:mtr></mml:mtable></mml:math></disp-formula>
+where <italic toggle="yes">R</italic> is the operator to reduce a matrix by its last row and <italic toggle="yes">I</italic> is a matrix which has the same size as <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="M8" overflow="scroll"><mml:mrow><mml:msub><mml:mrow><mml:mover accent="true"><mml:mrow><mml:mi>B</mml:mi></mml:mrow><mml:mo>~</mml:mo></mml:mover></mml:mrow><mml:mrow><mml:mi>k</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math></inline-formula> and has all the elements of 1. The members of the <italic toggle="yes">G</italic> matrix are then compared with a threshold and save the comparison results to the corresponding location in a matrix <italic toggle="yes">G</italic>
+<sub><italic toggle="yes">b</italic></sub>. The comparison result is 1 when the member of the <italic toggle="yes">G</italic> matrix is greater than the threshold and 0 when the member of the <italic toggle="yes">G</italic> matrix is less than the threshold. Pittner and Kamarthi [<xref rid="B34" ref-type="bibr">28</xref>] prove that the 1s in the matrix <italic toggle="yes">G</italic>
+<sub><italic toggle="yes">b</italic></sub> occur at the same locations where the significant wavelet coefficients occur in the matrices <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="M9" overflow="scroll"><mml:mrow><mml:msub><mml:mrow><mml:mover accent="true"><mml:mrow><mml:mi>B</mml:mi></mml:mrow><mml:mo>~</mml:mo></mml:mover></mml:mrow><mml:mrow><mml:mi>k</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math></inline-formula>. Based on the <italic toggle="yes">G</italic>
+<sub><italic toggle="yes">b</italic></sub> matrix, the clusters are then formed with the following rules: (1) each cluster contains one “1” element and (2) if one row contains no “1” element, this row is treated as one cluster. After the boundaries of each cluster are determined from the <italic toggle="yes">G</italic>
+<sub><italic toggle="yes">b</italic></sub> matrix, the wavelet coefficients in the <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="M10" overflow="scroll"><mml:mrow><mml:msub><mml:mrow><mml:mover accent="true"><mml:mrow><mml:mi>B</mml:mi></mml:mrow><mml:mo>~</mml:mo></mml:mover></mml:mrow><mml:mrow><mml:mi>k</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math></inline-formula> matrices are grouped into clusters using the cluster boundary information obtained from the <italic toggle="yes">G</italic>
+<sub><italic toggle="yes">b</italic></sub> matrix. The feature vector of the <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="M11" overflow="scroll"><mml:mrow><mml:msub><mml:mrow><mml:mover accent="true"><mml:mrow><mml:mi>B</mml:mi></mml:mrow><mml:mo>~</mml:mo></mml:mover></mml:mrow><mml:mrow><mml:mi>k</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math></inline-formula> matrix is calculated with the Euclidean norms of each cluster as shown in <xref ref-type="fig" rid="fig3">Figure 3</xref>.</p>
+        </sec>
+      </sec>
+    </sec>
+    <sec id="sec4">
+      <title>4. Performance Evaluation</title>
+      <p>Performance evaluation was conducted to test the effectiveness of the feature extraction methods. Two test scenarios were designed: (1) same type of structural damage with different extents (patterns 2–6 in <xref ref-type="table" rid="tab1">Table 1</xref>) and (2) different damage modalities (patterns 6, 10, 11, 12, 14, and 16 in <xref ref-type="table" rid="tab1">Table 1</xref>). We adopted sensor data collected by sensor node 232 in the forced vibration test. Data points in the sensor data files were divided into two groups: training data and test data. Feature vectors generated from training data were used to find the representative feature vectors for each damage pattern using <italic toggle="yes">K</italic>-means method. The feature vectors created from test data were used to test the effectiveness of feature extraction methods for damage pattern recognition using <italic toggle="yes">K</italic>-nearest neighbor (<italic toggle="yes">K</italic>NN-1) classification method.</p>
+      <p>To find good similarity measures for structural damage pattern recognition, a number of commonly used similarity measures are evaluated using Z24 bridge datasets. The tested similarity measures include Manhattan distance, Euclidean distance, L-infinity (Maximum) norm, Mahalanobis distance, cosine distance, standardized Euclidean (Seuclidean) distance, and correlation distance. Let <italic toggle="yes">X</italic> and <italic toggle="yes">Y</italic> be two feature vectors with dimension <italic toggle="yes">n</italic>. The definitions of these similarity measures are given as follows.<list list-type="simple"><list-item><label>(i)</label><p> Manhattan distance:
+<disp-formula id="EEq8"><label>(8)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="M12" overflow="scroll"><mml:mtable><mml:mtr><mml:mtd><mml:msub><mml:mrow><mml:mi>d</mml:mi></mml:mrow><mml:mrow><mml:mi>X</mml:mi><mml:mi>Y</mml:mi></mml:mrow></mml:msub><mml:mo>=</mml:mo><mml:mrow><mml:munderover><mml:mo stretchy="false">∑</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn mathvariant="normal">1</mml:mn></mml:mrow><mml:mrow><mml:mi>n</mml:mi></mml:mrow></mml:munderover><mml:mrow><mml:mrow><mml:mo>|</mml:mo><mml:mrow><mml:msub><mml:mrow><mml:mi>X</mml:mi></mml:mrow><mml:mrow><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mo>−</mml:mo><mml:msub><mml:mrow><mml:mi>Y</mml:mi></mml:mrow><mml:mrow><mml:mi>i</mml:mi></mml:mrow></mml:msub></mml:mrow><mml:mo>|</mml:mo></mml:mrow></mml:mrow></mml:mrow><mml:mo>.</mml:mo></mml:mtd></mml:mtr></mml:mtable></mml:math></disp-formula>
+</p></list-item><list-item><label>(ii)</label><p> Euclidean distance:
+<disp-formula id="EEq9"><label>(9)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="M13" overflow="scroll"><mml:mtable><mml:mtr><mml:mtd><mml:mi>D</mml:mi><mml:mo>=</mml:mo><mml:msqrt><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:mi>X</mml:mi><mml:mo>−</mml:mo><mml:mi>Y</mml:mi></mml:mrow><mml:mo>)</mml:mo></mml:mrow><mml:msup><mml:mrow><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:mi>X</mml:mi><mml:mo>−</mml:mo><mml:mi>Y</mml:mi></mml:mrow><mml:mo>)</mml:mo></mml:mrow></mml:mrow><mml:mrow><mml:mi>T</mml:mi></mml:mrow></mml:msup></mml:msqrt><mml:mo>.</mml:mo></mml:mtd></mml:mtr></mml:mtable></mml:math></disp-formula>
+</p></list-item><list-item><label>(iii)</label><p> L-infinity:
+<disp-formula id="EEq10"><label>(10)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="M14" overflow="scroll"><mml:mtable><mml:mtr><mml:mtd><mml:msub><mml:mrow><mml:mi>d</mml:mi></mml:mrow><mml:mrow><mml:mi>X</mml:mi><mml:mi>Y</mml:mi></mml:mrow></mml:msub><mml:mo>=</mml:mo><mml:mi>max</mml:mi><mml:mo>⁡</mml:mo><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:mrow><mml:mo>|</mml:mo><mml:mrow><mml:msub><mml:mrow><mml:mi>X</mml:mi></mml:mrow><mml:mrow><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mo>−</mml:mo><mml:msub><mml:mrow><mml:mi>Y</mml:mi></mml:mrow><mml:mrow><mml:mi>i</mml:mi></mml:mrow></mml:msub></mml:mrow><mml:mo>|</mml:mo></mml:mrow></mml:mrow><mml:mo>)</mml:mo></mml:mrow><mml:mo>,</mml:mo><mml:mo> </mml:mo><mml:mi>i</mml:mi><mml:mo>∈</mml:mo><mml:mi>n</mml:mi><mml:mo>.</mml:mo><mml:mi/></mml:mtd></mml:mtr></mml:mtable></mml:math></disp-formula>
+</p></list-item><list-item><label>(iv)</label><p> The Mahalanobis distance of a multivariate vector <italic toggle="yes">X</italic> = (<italic toggle="yes">x</italic>
+<sub>1</sub>, <italic toggle="yes">x</italic>
+<sub>2</sub>,…, <italic toggle="yes">x</italic>
+<sub><italic toggle="yes">n</italic></sub>)<sup><italic toggle="yes">T</italic></sup> from a group of values with mean  <italic toggle="yes">μ</italic> = (<italic toggle="yes">μ</italic>
+<sub>1</sub>, <italic toggle="yes">μ</italic>
+<sub>2</sub>,…, <italic toggle="yes">μ</italic>
+<sub><italic toggle="yes">n</italic></sub>)<sup><italic toggle="yes">T</italic></sup> and covariance matrix <italic toggle="yes">S</italic> is defined as
+<disp-formula id="EEq11"><label>(11)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="M15" overflow="scroll"><mml:mtable><mml:mtr><mml:mtd><mml:mi>D</mml:mi><mml:mo>=</mml:mo><mml:msqrt><mml:msup><mml:mrow><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:mi>X</mml:mi><mml:mo>−</mml:mo><mml:mi>μ</mml:mi></mml:mrow><mml:mo>)</mml:mo></mml:mrow></mml:mrow><mml:mrow><mml:mi>T</mml:mi></mml:mrow></mml:msup><mml:msup><mml:mrow><mml:mi>S</mml:mi></mml:mrow><mml:mrow><mml:mo>−</mml:mo><mml:mn mathvariant="normal">1</mml:mn></mml:mrow></mml:msup><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:mi>X</mml:mi><mml:mo>−</mml:mo><mml:mi>μ</mml:mi></mml:mrow><mml:mo>)</mml:mo></mml:mrow></mml:msqrt><mml:mo>.</mml:mo></mml:mtd></mml:mtr></mml:mtable></mml:math></disp-formula>
+</p></list-item><list-item><label>(v)</label><p> Cosine distance:
+<disp-formula id="EEq12"><label>(12)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="M16" overflow="scroll"><mml:mtable><mml:mtr><mml:mtd><mml:msub><mml:mrow><mml:mi>d</mml:mi></mml:mrow><mml:mrow><mml:mi>X</mml:mi><mml:mi>Y</mml:mi></mml:mrow></mml:msub><mml:mo>=</mml:mo><mml:mn mathvariant="normal">1</mml:mn><mml:mo>−</mml:mo><mml:mfrac><mml:mrow><mml:mi>X</mml:mi><mml:msup><mml:mrow><mml:mi>Y</mml:mi></mml:mrow><mml:mrow><mml:mi>T</mml:mi></mml:mrow></mml:msup></mml:mrow><mml:mrow><mml:msup><mml:mrow><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:mi>X</mml:mi><mml:msup><mml:mrow><mml:mi>X</mml:mi></mml:mrow><mml:mrow><mml:mi>T</mml:mi></mml:mrow></mml:msup></mml:mrow><mml:mo>)</mml:mo></mml:mrow></mml:mrow><mml:mrow><mml:mn mathvariant="normal">1</mml:mn><mml:mo>/</mml:mo><mml:mn mathvariant="normal">2</mml:mn></mml:mrow></mml:msup><mml:msup><mml:mrow><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:mi>Y</mml:mi><mml:msup><mml:mrow><mml:mi>Y</mml:mi></mml:mrow><mml:mrow><mml:mi>T</mml:mi></mml:mrow></mml:msup></mml:mrow><mml:mo>)</mml:mo></mml:mrow></mml:mrow><mml:mrow><mml:mn mathvariant="normal">1</mml:mn><mml:mo>/</mml:mo><mml:mn mathvariant="normal">2</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:mfrac><mml:mo>.</mml:mo></mml:mtd></mml:mtr></mml:mtable></mml:math></disp-formula>
+</p></list-item><list-item><label>(vi)</label><p> Standardized Euclidean (Seuclidean) distance:
+<disp-formula id="EEq13"><label>(13)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="M17" overflow="scroll"><mml:mtable><mml:mtr><mml:mtd><mml:msubsup><mml:mrow><mml:mi>d</mml:mi></mml:mrow><mml:mrow><mml:mi>X</mml:mi><mml:mi>Y</mml:mi></mml:mrow><mml:mrow><mml:mn mathvariant="normal">2</mml:mn></mml:mrow></mml:msubsup><mml:mo>=</mml:mo><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:mi>X</mml:mi><mml:mo>−</mml:mo><mml:mi>Y</mml:mi></mml:mrow><mml:mo>)</mml:mo></mml:mrow><mml:msup><mml:mrow><mml:mi>D</mml:mi></mml:mrow><mml:mrow><mml:mo>−</mml:mo><mml:mn mathvariant="normal">1</mml:mn></mml:mrow></mml:msup><mml:msup><mml:mrow><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:mi>X</mml:mi><mml:mo>−</mml:mo><mml:mi>Y</mml:mi></mml:mrow><mml:mo>)</mml:mo></mml:mrow></mml:mrow><mml:mrow><mml:mi>T</mml:mi></mml:mrow></mml:msup><mml:mo>,</mml:mo></mml:mtd></mml:mtr></mml:mtable></mml:math></disp-formula>
+</p></list-item><list-item><label> </label><p>where <italic toggle="yes">D</italic> is a diagonal matrix with diagonal elements given by <italic toggle="yes">v</italic>
+<sub><italic toggle="yes">j</italic></sub>
+<sup>2</sup>, which denotes the variance of the <italic toggle="yes">j</italic>th-feature over all the features vectors contained by <italic toggle="yes">X</italic> and <italic toggle="yes">Y</italic>.</p></list-item><list-item><label>(vii)</label><p> Correlation distance:
+<disp-formula id="EEq14"><label>(14)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="M18" overflow="scroll"><mml:mtable><mml:mtr><mml:mtd><mml:msub><mml:mrow><mml:mi>d</mml:mi></mml:mrow><mml:mrow><mml:mi>X</mml:mi><mml:mi>Y</mml:mi></mml:mrow></mml:msub><mml:mo>=</mml:mo><mml:mn mathvariant="normal">1</mml:mn><mml:mo>−</mml:mo><mml:mfrac><mml:mrow><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:mi>X</mml:mi><mml:mo>−</mml:mo><mml:mover accent="false"><mml:mrow><mml:mi>X</mml:mi></mml:mrow><mml:mo>¯</mml:mo></mml:mover></mml:mrow><mml:mo>)</mml:mo></mml:mrow><mml:msup><mml:mrow><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:mi>Y</mml:mi><mml:mo>−</mml:mo><mml:mover accent="false"><mml:mrow><mml:mi>Y</mml:mi></mml:mrow><mml:mo>¯</mml:mo></mml:mover></mml:mrow><mml:mo>)</mml:mo></mml:mrow></mml:mrow><mml:mrow><mml:mi>T</mml:mi></mml:mrow></mml:msup></mml:mrow><mml:mrow><mml:msup><mml:mrow><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:mi>X</mml:mi><mml:mo>−</mml:mo><mml:mover accent="false"><mml:mrow><mml:mi>X</mml:mi></mml:mrow><mml:mo>¯</mml:mo></mml:mover></mml:mrow><mml:mo>)</mml:mo></mml:mrow><mml:msup><mml:mrow><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:mi>X</mml:mi><mml:mo>−</mml:mo><mml:mover accent="false"><mml:mrow><mml:mi>X</mml:mi></mml:mrow><mml:mo>¯</mml:mo></mml:mover></mml:mrow><mml:mo>)</mml:mo></mml:mrow></mml:mrow><mml:mrow><mml:mi>T</mml:mi></mml:mrow></mml:msup></mml:mrow><mml:mo>)</mml:mo></mml:mrow></mml:mrow><mml:mrow><mml:mrow><mml:mrow><mml:mn mathvariant="normal">1</mml:mn></mml:mrow><mml:mo>/</mml:mo><mml:mrow><mml:mn mathvariant="normal">2</mml:mn></mml:mrow></mml:mrow></mml:mrow></mml:msup><mml:msup><mml:mrow><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:mi>Y</mml:mi><mml:mo>−</mml:mo><mml:mover accent="false"><mml:mrow><mml:mi>Y</mml:mi></mml:mrow><mml:mo>¯</mml:mo></mml:mover></mml:mrow><mml:mo>)</mml:mo></mml:mrow><mml:msup><mml:mrow><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:mi>Y</mml:mi><mml:mo>−</mml:mo><mml:mover accent="false"><mml:mrow><mml:mi>Y</mml:mi></mml:mrow><mml:mo>¯</mml:mo></mml:mover></mml:mrow><mml:mo>)</mml:mo></mml:mrow></mml:mrow><mml:mrow><mml:mi>T</mml:mi></mml:mrow></mml:msup></mml:mrow><mml:mo>)</mml:mo></mml:mrow></mml:mrow><mml:mrow><mml:mrow><mml:mrow><mml:mn mathvariant="normal">1</mml:mn></mml:mrow><mml:mo>/</mml:mo><mml:mrow><mml:mn mathvariant="normal">2</mml:mn></mml:mrow></mml:mrow></mml:mrow></mml:msup></mml:mrow></mml:mfrac><mml:mo>,</mml:mo><mml:mi/></mml:mtd></mml:mtr></mml:mtable></mml:math></disp-formula>
+</p></list-item></list>where <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="M19" overflow="scroll"><mml:mover accent="false"><mml:mrow><mml:mi>X</mml:mi></mml:mrow><mml:mo>¯</mml:mo></mml:mover><mml:mo>=</mml:mo><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mrow><mml:mrow><mml:mrow><mml:mn>1</mml:mn></mml:mrow><mml:mo>/</mml:mo><mml:mrow><mml:mi>p</mml:mi></mml:mrow></mml:mrow></mml:mrow><mml:mo stretchy="false">)</mml:mo></mml:mrow><mml:mrow><mml:msub><mml:mo stretchy="false">∑</mml:mo><mml:mrow><mml:mi>j</mml:mi></mml:mrow></mml:msub><mml:mrow><mml:msub><mml:mrow><mml:mi>X</mml:mi></mml:mrow><mml:mrow><mml:mi>j</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:mrow><mml:mo>,</mml:mo><mml:mover accent="false"><mml:mrow><mml:mi>Y</mml:mi></mml:mrow><mml:mo>¯</mml:mo></mml:mover><mml:mo>=</mml:mo><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mrow><mml:mrow><mml:mrow><mml:mn>1</mml:mn></mml:mrow><mml:mo>/</mml:mo><mml:mrow><mml:mi>p</mml:mi></mml:mrow></mml:mrow></mml:mrow><mml:mo stretchy="false">)</mml:mo></mml:mrow><mml:mrow><mml:msub><mml:mo stretchy="false">∑</mml:mo><mml:mrow><mml:mi>j</mml:mi></mml:mrow></mml:msub><mml:mrow><mml:msub><mml:mrow><mml:mi>Y</mml:mi></mml:mrow><mml:mrow><mml:mi>j</mml:mi></mml:mrow></mml:msub><mml:mo>.</mml:mo></mml:mrow></mml:mrow></mml:math></inline-formula>
+</p>
+      <sec id="sec4.1">
+        <title>4.1. The Effects of Similarity Measures and the Length of Time Series on the Performance of Pattern Recognition Using AR-Based Feature Extraction</title>
+        <p>To test the performance of feature extraction methods, the Z24 Bridge datasets described in <xref ref-type="sec" rid="sec2">Section 2</xref> are used. In the Z24 bridge datasets, each sensor data file contains 65536 acceleration data points. To avoid unstable measurement data in the beginning of each test, the first 4999 data points are abandoned. The rest of the measurement data in data files are used for feature extraction. The first time series starts from 5000th data point. The next time series is formed by shifting 100 data points from previous time series. For example, the second time series starts from 5100th data point and the third time series starts from 5200th data point. Various lengths of time series are formed to test the impact of time series length on the performance of pattern recognition. The selected time series lengths include 100, 200, 300, 500, 700, 1000, 1500, 2000, 3000, and 5000. </p>
+        <p>The success rate of classifying test data to corresponding damage patterns using AR-based feature extraction method was evaluated for different damage modalities and progressive damage patterns. <xref ref-type="fig" rid="fig4"> Figure 4</xref> shows the average success rate of pattern recognition in first scenario (pattern 2–6 in <xref ref-type="table" rid="tab1">Table 1</xref>) using similarity measures defined above. Five data patterns defined in the first scenario are No damage, pier 3 settlement—20 mm, pier 3 settlement—40 mm, pier 3 settlement—80 mm, and pier 3 settlement—95 mm. The <italic toggle="yes">x</italic>-axis stands for the length of time series for feature extraction; the <italic toggle="yes">y</italic> axis stands for the type of similarity measures; and the <italic toggle="yes">z</italic> axis is the average success rate of AR-based feature extraction method. From <xref ref-type="fig" rid="fig4">Figure 4</xref>, we can see that the Mahalanobis distance outperforms over other similarity measures. For each similarity measure, the success rate increases as the length of time series gets longer.</p>
+        <p><xref ref-type="fig" rid="fig5">Figure 5</xref> shows the average success rate of pattern recognition for Patterns 6, 10, 11, 12, 14, and 16 in <xref ref-type="table" rid="tab1">Table 1</xref> (pier 3 settlement—95 mm, concrete spalling—24 m<sup>2</sup>, landslide at abutment, concrete hinge failure, anchor head failure (<xref ref-type="disp-formula" rid="EEq4">4</xref>), and tendon wire failure (100/4)). <xref ref-type="fig" rid="fig5">Figure 5</xref> presents similar trends as <xref ref-type="fig" rid="fig4">Figure 4</xref> with regard to the effects of similarity measures on the pattern recognition success rate for AR-based feature extraction method. The success rate in <xref ref-type="fig" rid="fig5">Figure 5</xref>, however, is generally lower than in <xref ref-type="fig" rid="fig4">Figure 4</xref>. This is due to the separation of feature vectors in first scenario is better than that of the second scenario. This can be observed from Figures <xref ref-type="fig" rid="fig6">6</xref> and <xref ref-type="fig" rid="fig7">7</xref>. These two figures show the distribution of AR feature vectors of data patterns in the first and second scenarios from the sensor node 232 using Mahalanobis distance. To display high dimensional feature vectors in 2D space, 20-dimensional feature vectors are reduced to 2-dimensional feature vectors using principal component analysis (PCA). The <italic toggle="yes">x</italic>-axis is the first component after PCA and the <italic toggle="yes">y</italic>-axis is the second component after PCA.</p>
+        <p>The impact of the length of time series on pattern recognition success rate using Mahalanobis distance as similarity measure was also investigated. <xref ref-type="fig" rid="fig8"> Figure 8</xref> shows the success rates of pattern recognition in first scenario and <xref ref-type="fig" rid="fig9">Figure 9</xref> shows the success rates of pattern recognition in second scenario. <xref ref-type="fig" rid="fig8"> Figure 8</xref> indicates that the success rate increases as the length of time series increases. In addition, the severity of damage affects the pattern recognition success rate. Pattern 6, with largest settlement, has the highest pattern recognition success rate. <xref ref-type="fig" rid="fig9">Figure 9</xref> shows the success rate of pattern recognition performed on different damage modalities. Similarly, the success rates go up as the lengths of time series increases.</p>
+        <p>The success rate is also affected by the separation of feature vectors in feature space. Figures <xref ref-type="fig" rid="fig6">6</xref> and <xref ref-type="fig" rid="fig7">7</xref> show the distribution of feature vectors in the first and second scenarios. The length of time series is 5000 in both plots. In <xref ref-type="fig" rid="fig6">Figure 6</xref>, the feature vectors of pattern 6 are located far away from feature vectors of other patterns. As a result, pattern 6 is easy to be recognized. The success rate of pattern 6 is the highest one compared with other patterns. <xref ref-type="fig" rid="fig7"> Figure 7</xref> shows the distribution of the feature vectors from different damage modalities. As we can see from <xref ref-type="fig" rid="fig7">Figure 7</xref>, feature vectors of pattern 14 are located far away from feature vectors of other patterns, so the success rates of pattern 14 is higher than the success rate of other patterns. In general, the separation of feature vectors in first scenario is better than that of the second scenario. The overall success rate in first scenario is also higher than that of the second scenario.</p>
+      </sec>
+      <sec id="sec4.2">
+        <title>4.2. The Effects of Similarity Measures on the Performance of Pattern Recognition Using DFT-Based Feature Extraction</title>
+        <p>Figures <xref ref-type="fig" rid="fig10">10</xref> and <xref ref-type="fig" rid="fig11">11</xref> show the average success rate of DFT-based feature extraction method for structural damage pattern recognition with different similarity measures. In general, the success rate of DFT-based feature extraction is lower than that of AR-based feature extraction method. Compare with two test scenarios, the first scenario has relatively high success rate. In both test scenarios, the dissimilarity measure—Mahalanobis distance again showing better performance than other similarity measures.</p>
+      </sec>
+      <sec id="sec4.3">
+        <title>4.3. The Effects of Time Series Length on Success Rate Using DFT-Based Feature Extraction</title>
+        <p>Figures <xref ref-type="fig" rid="fig12">12</xref> and <xref ref-type="fig" rid="fig13">13</xref> show the success rates of pattern recognition for each damage pattern with different lengths of time series. The similarity measure used in the tests is the Mahalanobis distance. For most damage patterns, the success rate increases as the length of time series increases. In general, the success rate of pattern recognition in first scenario is better than that of the second scenario. Figures <xref ref-type="fig" rid="fig14">14</xref> and <xref ref-type="fig" rid="fig15">15</xref> show the distribution of the feature vectors in two scenarios using DFT-based feature extraction method. The length of time series is 5000 in both plots. The separation of feature vectors using AR-based feature extraction method (Figures <xref ref-type="fig" rid="fig6">6</xref> and <xref ref-type="fig" rid="fig7">7</xref>) is better than that of the DFT-based feature extraction method (Figures <xref ref-type="fig" rid="fig14">14</xref> and <xref ref-type="fig" rid="fig15">15</xref>). As a result, the success rates of pattern recognition using AR-based feature extraction (Figures <xref ref-type="fig" rid="fig8">8</xref> and <xref ref-type="fig" rid="fig9">9</xref>) are higher than that of the DFT-based feature extraction (Figures <xref ref-type="fig" rid="fig12">12</xref> and <xref ref-type="fig" rid="fig13">13</xref>).</p>
+      </sec>
+      <sec id="sec4.4">
+        <title>4.4. The Effects of Similarity Measures on the Performance of Pattern Recognition Using DWT-Based Feature Extraction</title>
+        <p>Figures <xref ref-type="fig" rid="fig16">16</xref> and <xref ref-type="fig" rid="fig17">17</xref> show the average success rate of DWT-based feature extraction method for structural damage pattern recognition with different similarity measures. In general, the success rate of DWT-based feature extraction is lower than that of AR-based feature extraction method but higher than that of the DFT-based feature extraction method. Compare with two test scenarios, the first scenario has relatively high success rate. In both test scenarios, the dissimilarity measure—Mahalanobis distance again showing better performance than other similarity measures.</p>
+      </sec>
+      <sec id="sec4.5">
+        <title>4.5. The Effects of Time Series Length on Success Rate Using DWT-Based Feature Extraction</title>
+        <p>Figures <xref ref-type="fig" rid="fig18">18</xref> and <xref ref-type="fig" rid="fig19">19</xref> show the success rates of pattern recognition for each damage pattern with different lengths of time series. The similarity measure used in the tests is the Mahalanobis distance. For most damage patterns, the success rate increases as the length of time series increases. Figures <xref ref-type="fig" rid="fig20">20</xref> and <xref ref-type="fig" rid="fig21">21</xref> show the distribution of the feature vectors in two scenarios. The length of time series is 5000 in both plots. Comparing the success rate plot with feature distribution in both test scenarios, the impact of the separation of feature vectors on the success rate can clearly be seen again. The success rates of patterns 2 and 3 in the first scenario are much higher compared with other patterns, and the success rates of patterns 6 and 14 in the second scenario are much higher compared with other patterns. </p>
+      </sec>
+      <sec id="sec4.6">
+        <title>4.6. Damage Localization Analysis Using Pattern Recognition Approach</title>
+        <p>Damage localization is important when the damage is detected. To investigate the applicability of pattern recognition approach for structural damage localization, the numerical analysis study has been conducted to examine the shift of the representative feature vectors of the damage patterns from the normal pattern in the feature space using damage pattern 6 data of Z24 Bridge. To find out the potential relationship between damage location and the feature vectors of sensor data, the distances between normal pattern feature vectors and damage pattern 6 feature vectors are calculated. The similarity measure used in the calculation is Mahalanobis distance as
+<disp-formula id="EEq15"><label>(15)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="M20" overflow="scroll"><mml:mtable><mml:mtr><mml:mtd><mml:malignmark/><mml:mtext>Feature</mml:mtext><mml:mi>  </mml:mi><mml:mtext>shift</mml:mtext><mml:mi>  </mml:mi><mml:mtext>distance</mml:mtext></mml:mtd></mml:mtr><mml:mtr><mml:mtd><mml:maligngroup/><mml:malignmark/><mml:mo> </mml:mo><mml:mo> </mml:mo><mml:mo>=</mml:mo><mml:mtext>Mahalanobis</mml:mtext><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:mtext>damage</mml:mtext><mml:mi>  </mml:mi><mml:mtext>feature</mml:mtext><mml:mi>  </mml:mi><mml:mtext>vectors</mml:mtext><mml:mo>,</mml:mo></mml:mrow></mml:mrow></mml:mtd></mml:mtr><mml:mtr><mml:mtd><mml:maligngroup/><mml:malignmark/><mml:mo> </mml:mo><mml:mo> </mml:mo><mml:mo> </mml:mo><mml:mo> </mml:mo><mml:mo> </mml:mo><mml:mo> </mml:mo><mml:mo> </mml:mo><mml:mo> </mml:mo><mml:mo> </mml:mo><mml:mo> </mml:mo><mml:mo> </mml:mo><mml:mo> </mml:mo><mml:mrow><mml:mrow><mml:mtext>normal</mml:mtext><mml:mi>  </mml:mi><mml:mtext>feature</mml:mtext><mml:mi>  </mml:mi><mml:mtext>vectors</mml:mtext></mml:mrow><mml:mo>)</mml:mo></mml:mrow><mml:mo>.</mml:mo></mml:mtd></mml:mtr></mml:mtable></mml:math></disp-formula>
+</p>
+        <p><xref ref-type="fig" rid="fig22">Figure 22</xref> shows the feature vector shift of damage pattern 6 from the normal pattern on the sensor nodes 120–320. The distribution of these sensor nodes on the bridge is indicated by numbers corresponding to their IDs as shown in <xref ref-type="fig" rid="fig22">Figure 22</xref>. There are three rows of sensor nodes. The sensor nodes 120–135 form the first row and are located in the front edge of the bridge; the sensor nodes 220–235 form the second row and are located in the middle of the bridge; the sensor nodes 320–335 form the third row of sensor arrays. The sensor data used for the numerical analysis are chosen from the forced vibration tests with vertical directionality. The length of the sensor data time series is 5000. The shifted distances are measured by the centroids of the normal feature vectors and the damage pattern 6 feature vectors. From <xref ref-type="fig" rid="fig22">Figure 22</xref>, we can see that the closer the sensor nodes to the damage location (pier 3), the larger the shifted distance from pattern 6 feature vectors to the normal feature vectors. This result shows the potential of using pattern recognition approach for damage localization analysis. </p>
+      </sec>
+      <sec id="sec4.7">
+        <title>4.7. The Effects of Time Series Length on Computing Time</title>
+        <p>To investigate the impact of the time series length on computing time, simulation tests were performed using different feature extraction methods and with various time series lengths. The evaluation tests were conducted using a Dell computer with Intel Core2 Quad 2.4 GHz CPU and 4 GB of RAM. <xref ref-type="fig" rid="fig23"> Figure 23</xref> shows the computing time for three feature extraction methods when the length of the time series changes. For the DFT- and DWT-based feature extraction methods, the length of the time series does not have significant impact on the computing time. For the AR-based feature extraction method, the computing time increases when the length of the time series increases.</p>
+      </sec>
+    </sec>
+    <sec id="sec5">
+      <title>5. Conclusions</title>
+      <p>This paper presents the research results of three feature extraction methods: autoregressive model, discrete Fourier transform, and discrete wavelet transform, for structural damage pattern recognition. The performance of a number of dissimilarity measures for feature extraction and pattern recognition is also investigated. The test data for evaluating the performance of feature extraction methods and dissimilarity measures are chosen from the Z24 bridge test. The Z24 bridge test data include the progressive damage data of the same type but varying levels as well as radically distinct damage modalities. These features of the damage data allow us to evaluate the performance of feature extraction methods and dissimilarity measures for different damage modalities and different levels of damage severity. The comparison results show that the combination of AR-based feature extraction and the Mahalanobis distance presents better performance compared with other feature extraction methods and dissimilarity measures. Although the computing time of AR-based feature extraction will increase when the length of a time series is longer than 1,000 data points, this will not impede the application of AR method. The reason is that the success rate of AR-based pattern recognition is already high when the length of a time series is 700 data points for both scenarios 1 and 2. The success rate does not improve too much when the length is further increased. In addition to feature extraction and pattern recognition, the feasibility of using pattern recognition approach for damage localization analysis is also studied in this paper. The simulation result shows that the closer the sensor nodes to the damage location, the larger the distances of damage feature vectors shift from the normal pattern feature vectors. </p>
+    </sec>
+  </body>
+  <back>
+    <ack>
+      <title>Acknowledgments </title>
+      <p>This material is based upon work supported by the National Science Foundation under Grant no. CMMI-1049294. Any opinions, findings, and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the National Science Foundation.</p>
+    </ack>
+    <ref-list>
+      <ref id="B1">
+        <label>1</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Ding</surname>
+              <given-names>H</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Trajcevski</surname>
+              <given-names>G</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Scheuermann</surname>
+              <given-names>P</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Wang</surname>
+              <given-names>X</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Keogh</surname>
+              <given-names>E</given-names>
+            </name>
+          </person-group>
+          <article-title>Querying and mining of time series data: experimental comparison of representations and distance measures</article-title>
+          <source>
+            <italic toggle="yes">Proceedings of the VLDB Endowment</italic>
+          </source>
+          <year>2008</year>
+          <volume>1</volume>
+          <issue>2</issue>
+          <fpage>1542</fpage>
+          <lpage>1552</lpage>
+        </element-citation>
+      </ref>
+      <ref id="B2">
+        <label>2</label>
+        <element-citation publication-type="book">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Lin</surname>
+              <given-names>J</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Vlachos</surname>
+              <given-names>M</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Keogh</surname>
+              <given-names>E</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Gunopulos</surname>
+              <given-names>D</given-names>
+            </name>
+          </person-group>
+          <article-title>Iterative incremental clustering of time series</article-title>
+          <source>
+            <italic toggle="yes">Advances in Database Technology—EDBT 2004</italic>
+          </source>
+          <year>2004</year>
+          <publisher-loc>Berlin, Germany</publisher-loc>
+          <publisher-name>Springer</publisher-name>
+          <fpage>106</fpage>
+          <lpage>122</lpage>
+        </element-citation>
+      </ref>
+      <ref id="B3">
+        <label>3</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Agrawal</surname>
+              <given-names>R</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Faloutsos</surname>
+              <given-names>C</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Swami</surname>
+              <given-names>A</given-names>
+            </name>
+          </person-group>
+          <article-title>Efficient similarity search in sequence databases</article-title>
+          <conf-name>Proceedings of the 4th Conference on Foundations of Data Organization and Algorithms</conf-name>
+          <conf-date>1993</conf-date>
+        </element-citation>
+      </ref>
+      <ref id="B4">
+        <label>4</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Faloutsos</surname>
+              <given-names>C</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Ranganathan</surname>
+              <given-names>M</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Manolopoulos</surname>
+              <given-names>Y</given-names>
+            </name>
+          </person-group>
+          <article-title>Fast subsequence matching in time-series databases</article-title>
+          <volume>23</volume>
+          <conf-name>Proceedings of the ACM SIGMOD International Conference on Management of Data</conf-name>
+          <conf-date>May 1994</conf-date>
+          <fpage>419</fpage>
+          <lpage>429</lpage>
+          <pub-id pub-id-type="other">2-s2.0-0028447023</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B5">
+        <label>5</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Korn</surname>
+              <given-names>F</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Jagadish</surname>
+              <given-names>HV</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Faloutsos</surname>
+              <given-names>C</given-names>
+            </name>
+          </person-group>
+          <article-title>Efficiently supporting ad hoc queries in large datasets of time sequences</article-title>
+          <volume>26</volume>
+          <conf-name>Proceedings of the ACM SIGMOD International Conference on Management of Data</conf-name>
+          <conf-date>June 1997</conf-date>
+          <fpage>289</fpage>
+          <lpage>300</lpage>
+        </element-citation>
+      </ref>
+      <ref id="B6">
+        <label>6</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Kin-Pong</surname>
+              <given-names>C</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Ada Wai-Chee</surname>
+              <given-names>F</given-names>
+            </name>
+          </person-group>
+          <article-title>Efficient time series matching by wavelets</article-title>
+          <conf-name>Proceedings of the 15th IEEE International Conference on Data Engineering</conf-name>
+          <conf-date>1999</conf-date>
+          <conf-loc>Sydney, Australia</conf-loc>
+          <fpage>126</fpage>
+          <lpage>133</lpage>
+        </element-citation>
+      </ref>
+      <ref id="B7">
+        <label>7</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Keogh</surname>
+              <given-names>E</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Chakrabarti</surname>
+              <given-names>K</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Mehrotra</surname>
+              <given-names>S</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Pazzani</surname>
+              <given-names>M</given-names>
+            </name>
+          </person-group>
+          <article-title>Locally adaptive dimensionality reduction for indexing large time series databases</article-title>
+          <volume>30</volume>
+          <conf-name>Proceedings of the ACM SIGMOD International Conference on Management of Data</conf-name>
+          <conf-date>May 2001</conf-date>
+          <fpage>151</fpage>
+          <lpage>162</lpage>
+          <pub-id pub-id-type="other">2-s2.0-0034832364</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B8">
+        <label>8</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Cai</surname>
+              <given-names>Y</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Ng</surname>
+              <given-names>R</given-names>
+            </name>
+          </person-group>
+          <article-title>Indexing spatio-temporal trajectories with Chebyshev polynomials</article-title>
+          <conf-name>Proceedings of the ACM SIGMOD International Conference on Management of Data (SIGMOD '04)</conf-name>
+          <conf-date>June 2004</conf-date>
+          <conf-loc>Paris, France</conf-loc>
+          <fpage>599</fpage>
+          <lpage>610</lpage>
+          <pub-id pub-id-type="other">2-s2.0-3142777878</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B9">
+        <label>9</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Berndt</surname>
+              <given-names>DJ</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Clifford</surname>
+              <given-names>J</given-names>
+            </name>
+          </person-group>
+          <article-title>Using dynamic time warping to find patterns in time series</article-title>
+          <conf-name>Proceedings of the AAAI Workshop on Knowledge Discovery in Databases</conf-name>
+          <conf-date>1994</conf-date>
+          <conf-loc>Seattle, Wash, USA</conf-loc>
+          <fpage>359</fpage>
+          <lpage>370</lpage>
+        </element-citation>
+      </ref>
+      <ref id="B10">
+        <label>10</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Keogh</surname>
+              <given-names>E</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Ratanamahatana</surname>
+              <given-names>CA</given-names>
+            </name>
+          </person-group>
+          <article-title>Exact indexing of dynamic time warping</article-title>
+          <source>
+            <italic toggle="yes">Knowledge and Information Systems</italic>
+          </source>
+          <year>2005</year>
+          <volume>7</volume>
+          <issue>3</issue>
+          <fpage>358</fpage>
+          <lpage>386</lpage>
+          <pub-id pub-id-type="other">2-s2.0-14844285758</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B11">
+        <label>11</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Bernal</surname>
+              <given-names>D</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Zonta</surname>
+              <given-names>D</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Pozzi</surname>
+              <given-names>M</given-names>
+            </name>
+          </person-group>
+          <article-title>ARX residuals in damage detection</article-title>
+          <source>
+            <italic toggle="yes">Structural Control &amp; Health Monitoring</italic>
+          </source>
+          <year>2012</year>
+          <volume>19</volume>
+          <issue>4</issue>
+          <fpage>535</fpage>
+          <lpage>547</lpage>
+          <pub-id pub-id-type="other">2-s2.0-79953261814</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B12">
+        <label>12</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Rice</surname>
+              <given-names>JA</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Mechitov</surname>
+              <given-names>KA</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Sim</surname>
+              <given-names>SH</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Spencer</surname>
+              <given-names>BF</given-names>
+              <suffix>Jr.</suffix>
+            </name>
+            <name name-style="western">
+              <surname>Agha</surname>
+              <given-names>GA</given-names>
+            </name>
+          </person-group>
+          <article-title>Enabling framework for structural health monitoring using smart sensors</article-title>
+          <source>
+            <italic toggle="yes">Structural Control &amp; Health Monitoring</italic>
+          </source>
+          <year>2011</year>
+          <volume>18</volume>
+          <issue>5</issue>
+          <fpage>574</fpage>
+          <lpage>587</lpage>
+          <pub-id pub-id-type="other">2-s2.0-80051503986</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B13">
+        <label>13</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Mita</surname>
+              <given-names>A</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Sato</surname>
+              <given-names>H</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Kameda</surname>
+              <given-names>H</given-names>
+            </name>
+          </person-group>
+          <article-title>Platform for structural health monitoring of buildings utilizing smart sensors and advanced diagnosis tools</article-title>
+          <source>
+            <italic toggle="yes">Structural Control &amp; Health Monitoring</italic>
+          </source>
+          <year>2010</year>
+          <volume>17</volume>
+          <issue>7</issue>
+          <fpage>795</fpage>
+          <lpage>807</lpage>
+          <pub-id pub-id-type="other">2-s2.0-78349232443</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B14">
+        <label>14</label>
+        <element-citation publication-type="other">
+          <collab>Institute for Research in Computer Science and Random Systems</collab>
+          <article-title>Health monitoring of a concrete three-span bridge</article-title>
+          <comment>2013, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://www.irisa.fr/prive/lmevel/bridge/test.html">http://www.irisa.fr/prive/lmevel/bridge/test.html</ext-link></comment>
+        </element-citation>
+      </ref>
+      <ref id="B15">
+        <label>15</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Garibaldi</surname>
+              <given-names>L</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Marchesiello</surname>
+              <given-names>S</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Bonisoli</surname>
+              <given-names>E</given-names>
+            </name>
+          </person-group>
+          <article-title>Identification and up-dating over the Z24 benchmark</article-title>
+          <source>
+            <italic toggle="yes">Mechanical Systems and Signal Processing</italic>
+          </source>
+          <year>2003</year>
+          <volume>17</volume>
+          <issue>1</issue>
+          <fpage>153</fpage>
+          <lpage>161</lpage>
+          <pub-id pub-id-type="other">2-s2.0-0037262637</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B16">
+        <label>16</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Fasana</surname>
+              <given-names>A</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Garibaldi</surname>
+              <given-names>L</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Giorcelli</surname>
+              <given-names>E</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Sabia</surname>
+              <given-names>D</given-names>
+            </name>
+          </person-group>
+          <article-title>Z24 bridge dynamic data analysis by time domain methods</article-title>
+          <conf-name>Proceedings of the 19th International Modal Analysis Conference (IMAC '01)</conf-name>
+          <conf-date>2001</conf-date>
+          <conf-loc>Kissimmee, Fla, USA</conf-loc>
+          <fpage>852</fpage>
+          <lpage>856</lpage>
+          <pub-id pub-id-type="other">2-s2.0-0035049979</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B17">
+        <label>17</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Luscher</surname>
+              <given-names>DJ</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Brownjohn</surname>
+              <given-names>JMW</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Sohn</surname>
+              <given-names>H</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Farrar</surname>
+              <given-names>CR</given-names>
+            </name>
+          </person-group>
+          <article-title>Modal parameter extraction of Z24 bridge data</article-title>
+          <conf-name>Proceedings of the 19th International Modal Analysis Conference (IMAC '01)</conf-name>
+          <conf-date>2001</conf-date>
+          <conf-loc>Kissimmee, Fla, USA</conf-loc>
+          <fpage>836</fpage>
+          <lpage>841</lpage>
+        </element-citation>
+      </ref>
+      <ref id="B18">
+        <label>18</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Marchesiello</surname>
+              <given-names>S</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Piombo</surname>
+              <given-names>BAD</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Sorrentino</surname>
+              <given-names>S</given-names>
+            </name>
+          </person-group>
+          <article-title>Application of the CVA-BR method to the Z24 bridge vibration data</article-title>
+          <conf-name>Proceedings of the 19th International Modal Analysis Conference (IMAC '01)</conf-name>
+          <conf-date>2001</conf-date>
+          <conf-loc>Kissimmee, Fla, USA</conf-loc>
+          <fpage>864</fpage>
+          <lpage>869</lpage>
+        </element-citation>
+      </ref>
+      <ref id="B19">
+        <label>19</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Womack</surname>
+              <given-names>K</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Hodson</surname>
+              <given-names>J</given-names>
+            </name>
+          </person-group>
+          <article-title>System identification of the Z24 Swiss bridge</article-title>
+          <conf-name>Proceedings of the 19th International Modal Analysis Conference (IMAC '01)</conf-name>
+          <conf-date>2001</conf-date>
+          <conf-loc>Kissimmee, Fla, USA</conf-loc>
+          <fpage>842</fpage>
+          <lpage>845</lpage>
+        </element-citation>
+      </ref>
+      <ref id="B20">
+        <label>20</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Mevel</surname>
+              <given-names>L</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Goursat</surname>
+              <given-names>M</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Basseville</surname>
+              <given-names>M</given-names>
+            </name>
+          </person-group>
+          <article-title>Stochastic subspace-based structural identification and damage detection and localisation—application to the Z24 bridge benchmark</article-title>
+          <source>
+            <italic toggle="yes">Mechanical Systems and Signal Processing</italic>
+          </source>
+          <year>2003</year>
+          <volume>17</volume>
+          <issue>1</issue>
+          <fpage>143</fpage>
+          <lpage>151</lpage>
+          <pub-id pub-id-type="other">2-s2.0-0037269605</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B21">
+        <label>21</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Swartz</surname>
+              <given-names>RA</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Lynch</surname>
+              <given-names>JP</given-names>
+            </name>
+          </person-group>
+          <article-title>Damage characterization of the Z24 bridge by transfer function pole migration</article-title>
+          <conf-name>Proceedings of the 26th International Modal Analysis Conference (IMAC '08)</conf-name>
+          <conf-date>2008</conf-date>
+          <conf-loc>Orlando, Fla, USA</conf-loc>
+        </element-citation>
+      </ref>
+      <ref id="B22">
+        <label>22</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Krämer</surname>
+              <given-names>C</given-names>
+            </name>
+            <name name-style="western">
+              <surname>de Smet</surname>
+              <given-names>CAM</given-names>
+            </name>
+            <name name-style="western">
+              <surname>de Roeck</surname>
+              <given-names>G</given-names>
+            </name>
+          </person-group>
+          <article-title>Z24 bridge damage detection tests</article-title>
+          <conf-name>Proceedings of the 17th International Modal Analysis Conference (IMAC '99)</conf-name>
+          <conf-date>February 1999</conf-date>
+          <conf-loc>Kissimmee, Fla, USA</conf-loc>
+          <fpage>1023</fpage>
+          <lpage>1029</lpage>
+          <pub-id pub-id-type="other">2-s2.0-0032654734</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B23">
+        <label>23</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Kullaa</surname>
+              <given-names>J</given-names>
+            </name>
+          </person-group>
+          <article-title>Damage detection of the Z24 bridge using control charts</article-title>
+          <source>
+            <italic toggle="yes">Mechanical Systems and Signal Processing</italic>
+          </source>
+          <year>2003</year>
+          <volume>17</volume>
+          <issue>1</issue>
+          <fpage>163</fpage>
+          <lpage>170</lpage>
+          <pub-id pub-id-type="other">2-s2.0-0037266430</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B24">
+        <label>24</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Maeck</surname>
+              <given-names>J</given-names>
+            </name>
+            <name name-style="western">
+              <surname>de Roeck</surname>
+              <given-names>G</given-names>
+            </name>
+          </person-group>
+          <article-title>Damage assessment using vibration analysis on the Z24-bridge</article-title>
+          <source>
+            <italic toggle="yes">Mechanical Systems and Signal Processing</italic>
+          </source>
+          <year>2003</year>
+          <volume>17</volume>
+          <issue>1</issue>
+          <fpage>133</fpage>
+          <lpage>142</lpage>
+          <pub-id pub-id-type="other">2-s2.0-0037269096</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B25">
+        <label>25</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Teughels</surname>
+              <given-names>A</given-names>
+            </name>
+            <name name-style="western">
+              <surname>de Roeck</surname>
+              <given-names>G</given-names>
+            </name>
+          </person-group>
+          <article-title>Structural damage identification of the highway bridge Z24 by FE model updating</article-title>
+          <source>
+            <italic toggle="yes">Journal of Sound and Vibration</italic>
+          </source>
+          <year>2004</year>
+          <volume>278</volume>
+          <issue>3</issue>
+          <fpage>589</fpage>
+          <lpage>610</lpage>
+          <pub-id pub-id-type="other">2-s2.0-4644271329</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B26">
+        <label>26</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>de Roeck</surname>
+              <given-names>G</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Peeters</surname>
+              <given-names>B</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Maeck</surname>
+              <given-names>J</given-names>
+            </name>
+          </person-group>
+          <article-title>Dynamic monitoring of civil engineering structures</article-title>
+          <conf-name>Proceedings of the 4th International Colloquium on Computation of Shell &amp; Spatial Structures</conf-name>
+          <conf-date>2000</conf-date>
+          <conf-loc>Chania, Greece</conf-loc>
+        </element-citation>
+      </ref>
+      <ref id="B29">
+        <label>27</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Bagnall</surname>
+              <given-names>A</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Ratanamahatana</surname>
+              <given-names>C</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Keogh</surname>
+              <given-names>E</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Lonardi</surname>
+              <given-names>S</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Janacek</surname>
+              <given-names>G</given-names>
+            </name>
+          </person-group>
+          <article-title>A bit level representation for time series data mining with shape based similarity</article-title>
+          <source>
+            <italic toggle="yes">Data Mining and Knowledge Discovery</italic>
+          </source>
+          <year>2006</year>
+          <volume>13</volume>
+          <issue>1</issue>
+          <fpage>11</fpage>
+          <lpage>40</lpage>
+          <pub-id pub-id-type="other">2-s2.0-33745108812</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B34">
+        <label>28</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Pittner</surname>
+              <given-names>S</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Kamarthi</surname>
+              <given-names>SV</given-names>
+            </name>
+          </person-group>
+          <article-title>Feature extraction from wavelet coefficients for pattern recognition tasks</article-title>
+          <source>
+            <italic toggle="yes">IEEE Transactions on Pattern Analysis and Machine Intelligence</italic>
+          </source>
+          <year>1999</year>
+          <volume>21</volume>
+          <issue>1</issue>
+          <fpage>83</fpage>
+          <lpage>88</lpage>
+          <pub-id pub-id-type="other">2-s2.0-0032761018</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B27">
+        <label>29</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Keogh</surname>
+              <given-names>E</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Chakrabarti</surname>
+              <given-names>K</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Pazzani</surname>
+              <given-names>M</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Mehrotra</surname>
+              <given-names>S</given-names>
+            </name>
+          </person-group>
+          <article-title>Dimensionality reduction for fast similarity search in large time series databases</article-title>
+          <source>
+            <italic toggle="yes">Knowledge and Information Systems</italic>
+          </source>
+          <year>2001</year>
+          <volume>3</volume>
+          <issue>3</issue>
+          <fpage>263</fpage>
+          <lpage>286</lpage>
+        </element-citation>
+      </ref>
+      <ref id="B28">
+        <label>30</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Lin</surname>
+              <given-names>J</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Keogh</surname>
+              <given-names>E</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Wei</surname>
+              <given-names>L</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Lonardi</surname>
+              <given-names>S</given-names>
+            </name>
+          </person-group>
+          <article-title>Experiencing SAX: a novel symbolic representation of time series</article-title>
+          <source>
+            <italic toggle="yes">Data Mining and Knowledge Discovery</italic>
+          </source>
+          <year>2007</year>
+          <volume>15</volume>
+          <issue>2</issue>
+          <fpage>107</fpage>
+          <lpage>144</lpage>
+          <pub-id pub-id-type="other">2-s2.0-34548093287</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B30">
+        <label>31</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Peeters</surname>
+              <given-names>B</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Ventura</surname>
+              <given-names>CE</given-names>
+            </name>
+          </person-group>
+          <article-title>Comparative study of modal analysis techniques for bridge dynamic characteristics</article-title>
+          <source>
+            <italic toggle="yes">Mechanical Systems and Signal Processing</italic>
+          </source>
+          <year>2003</year>
+          <volume>17</volume>
+          <issue>5</issue>
+          <fpage>965</fpage>
+          <lpage>988</lpage>
+          <pub-id pub-id-type="other">2-s2.0-0038817849</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B31">
+        <label>32</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Subasi</surname>
+              <given-names>A</given-names>
+            </name>
+          </person-group>
+          <article-title>EEG signal classification using wavelet feature extraction and a mixture of expert model</article-title>
+          <source>
+            <italic toggle="yes">Expert Systems with Applications</italic>
+          </source>
+          <year>2007</year>
+          <volume>32</volume>
+          <issue>4</issue>
+          <fpage>1084</fpage>
+          <lpage>1093</lpage>
+          <pub-id pub-id-type="other">2-s2.0-33751396389</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B32">
+        <label>33</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Saravanan</surname>
+              <given-names>N</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Ramachandran</surname>
+              <given-names>KI</given-names>
+            </name>
+          </person-group>
+          <article-title>Fault diagnosis of spur bevel gear box using discrete wavelet features and Decision Tree classification</article-title>
+          <source>
+            <italic toggle="yes">Expert Systems with Applications</italic>
+          </source>
+          <year>2009</year>
+          <volume>36</volume>
+          <issue>5</issue>
+          <fpage>9564</fpage>
+          <lpage>9573</lpage>
+          <pub-id pub-id-type="other">2-s2.0-60849111090</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B33">
+        <label>34</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Huang</surname>
+              <given-names>S-C</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Wu</surname>
+              <given-names>T-K</given-names>
+            </name>
+          </person-group>
+          <article-title>Integrating GA-based time-scale feature extractions with SVMs for stock index forecasting</article-title>
+          <source>
+            <italic toggle="yes">Expert Systems with Applications</italic>
+          </source>
+          <year>2008</year>
+          <volume>35</volume>
+          <issue>4</issue>
+          <fpage>2080</fpage>
+          <lpage>2088</lpage>
+          <pub-id pub-id-type="other">2-s2.0-48749133695</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B35">
+        <label>35</label>
+        <element-citation publication-type="book">
+          <person-group person-group-type="author">
+            <name name-style="western">
+              <surname>Sen</surname>
+              <given-names>PK</given-names>
+            </name>
+            <name name-style="western">
+              <surname>Singer</surname>
+              <given-names>JM</given-names>
+            </name>
+          </person-group>
+          <source>
+            <italic toggle="yes">Large Sample Methods in Statistics: An Introduction with Applications</italic>
+          </source>
+          <year>1994</year>
+          <publisher-loc>New York, NY, USA</publisher-loc>
+          <publisher-name>Chapman and Hall</publisher-name>
+        </element-citation>
+      </ref>
+    </ref-list>
+  </back>
+  <floats-group>
+    <fig id="fig1" orientation="portrait" position="float">
+      <label>Figure 1</label>
+      <caption>
+        <p>Measurement setup for vibration test on Z24 bridge [<xref rid="B26" ref-type="bibr">26</xref>].</p>
+      </caption>
+      <graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="TSWJ2013-248349.001.jpg"/>
+    </fig>
+    <fig id="fig2" orientation="portrait" position="float">
+      <label>Figure 2</label>
+      <caption>
+        <p> Time series representations [<xref rid="B29" ref-type="bibr">27</xref>].</p>
+      </caption>
+      <graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="TSWJ2013-248349.002.jpg"/>
+    </fig>
+    <fig id="fig3" orientation="portrait" position="float">
+      <label>Figure 3</label>
+      <caption>
+        <p>Feature extraction from DWT coefficients [<xref rid="B34" ref-type="bibr">28</xref>].</p>
+      </caption>
+      <graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="TSWJ2013-248349.003.jpg"/>
+    </fig>
+    <fig id="fig4" orientation="portrait" position="float">
+      <label>Figure 4</label>
+      <caption>
+        <p>Average success rate of pattern recognition with different similarity measures and the length of time series in first scenario.</p>
+      </caption>
+      <graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="TSWJ2013-248349.004.jpg"/>
+    </fig>
+    <fig id="fig5" orientation="portrait" position="float">
+      <label>Figure 5</label>
+      <caption>
+        <p>Average success rate of pattern recognition with different similarity measures and the length of time series in second scenario.</p>
+      </caption>
+      <graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="TSWJ2013-248349.005.jpg"/>
+    </fig>
+    <fig id="fig6" orientation="portrait" position="float">
+      <label>Figure 6</label>
+      <caption>
+        <p>The AR feature vectors of data patterns in first scenario from sensor node 232 using Mahalanobis distance.</p>
+      </caption>
+      <graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="TSWJ2013-248349.006.jpg"/>
+    </fig>
+    <fig id="fig7" orientation="portrait" position="float">
+      <label>Figure 7</label>
+      <caption>
+        <p>The AR feature vectors of data patterns in second scenario from sensor node 232 using Mahalanobis distance.</p>
+      </caption>
+      <graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="TSWJ2013-248349.007.jpg"/>
+    </fig>
+    <fig id="fig8" orientation="portrait" position="float">
+      <label>Figure 8</label>
+      <caption>
+        <p>Success rate of pattern recognition for first scenario (pattern 2–6) using Mahalanobis distance.</p>
+      </caption>
+      <graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="TSWJ2013-248349.008.jpg"/>
+    </fig>
+    <fig id="fig9" orientation="portrait" position="float">
+      <label>Figure 9</label>
+      <caption>
+        <p>Success rate of pattern recognition for second scenario (patterns 6, 10, 11, 12, 14, and 16) using Mahalanobis distance.</p>
+      </caption>
+      <graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="TSWJ2013-248349.009.jpg"/>
+    </fig>
+    <fig id="fig10" orientation="portrait" position="float">
+      <label>Figure 10</label>
+      <caption>
+        <p>Average success rate of pattern recognition using DFT-based feature extraction in first scenario.</p>
+      </caption>
+      <graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="TSWJ2013-248349.010.jpg"/>
+    </fig>
+    <fig id="fig11" orientation="portrait" position="float">
+      <label>Figure 11</label>
+      <caption>
+        <p>Average success rate of pattern recognition using DFT-based feature extraction in second scenario.</p>
+      </caption>
+      <graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="TSWJ2013-248349.011.jpg"/>
+    </fig>
+    <fig id="fig12" orientation="portrait" position="float">
+      <label>Figure 12</label>
+      <caption>
+        <p>Success rate of pattern recognition using DFT-based feature extraction in first scenario.</p>
+      </caption>
+      <graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="TSWJ2013-248349.012.jpg"/>
+    </fig>
+    <fig id="fig13" orientation="portrait" position="float">
+      <label>Figure 13</label>
+      <caption>
+        <p>Success rate of pattern recognition using DFT-based feature extraction in second scenario.</p>
+      </caption>
+      <graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="TSWJ2013-248349.013.jpg"/>
+    </fig>
+    <fig id="fig14" orientation="portrait" position="float">
+      <label>Figure 14</label>
+      <caption>
+        <p>The DFT feature vectors of data patterns in first scenario from sensor node 232.</p>
+      </caption>
+      <graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="TSWJ2013-248349.014.jpg"/>
+    </fig>
+    <fig id="fig15" orientation="portrait" position="float">
+      <label>Figure 15</label>
+      <caption>
+        <p>The DFT feature vectors of data patterns in second scenario from sensor node 232.</p>
+      </caption>
+      <graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="TSWJ2013-248349.015.jpg"/>
+    </fig>
+    <fig id="fig16" orientation="portrait" position="float">
+      <label>Figure 16</label>
+      <caption>
+        <p>Average success rate of pattern recognition using DWT-based feature extraction in first scenario.</p>
+      </caption>
+      <graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="TSWJ2013-248349.016.jpg"/>
+    </fig>
+    <fig id="fig17" orientation="portrait" position="float">
+      <label>Figure 17</label>
+      <caption>
+        <p>Average success rate of pattern recognition using DWT-based feature extraction in second scenario.</p>
+      </caption>
+      <graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="TSWJ2013-248349.017.jpg"/>
+    </fig>
+    <fig id="fig18" orientation="portrait" position="float">
+      <label>Figure 18</label>
+      <caption>
+        <p>Success rate of pattern recognition using DWT-based feature extraction in first scenario (sensor 232).</p>
+      </caption>
+      <graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="TSWJ2013-248349.018.jpg"/>
+    </fig>
+    <fig id="fig19" orientation="portrait" position="float">
+      <label>Figure 19</label>
+      <caption>
+        <p>Success rate of pattern recognition using DWT-based feature extraction in second scenario (sensor 232).</p>
+      </caption>
+      <graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="TSWJ2013-248349.019.jpg"/>
+    </fig>
+    <fig id="fig20" orientation="portrait" position="float">
+      <label>Figure 20</label>
+      <caption>
+        <p>The DWT feature vectors of data patterns in first scenario from sensor node 232.</p>
+      </caption>
+      <graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="TSWJ2013-248349.020.jpg"/>
+    </fig>
+    <fig id="fig21" orientation="portrait" position="float">
+      <label>Figure 21</label>
+      <caption>
+        <p>The DWT feature vectors of data patterns in second scenario from sensor node 232.</p>
+      </caption>
+      <graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="TSWJ2013-248349.021.jpg"/>
+    </fig>
+    <fig id="fig22" orientation="portrait" position="float">
+      <label>Figure 22</label>
+      <caption>
+        <p>The shifted distances of damage pattern 6 feature vectors from normal pattern feature vectors.</p>
+      </caption>
+      <graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="TSWJ2013-248349.022.jpg"/>
+    </fig>
+    <fig id="fig23" orientation="portrait" position="float">
+      <label>Figure 23</label>
+      <caption>
+        <p>The impact of the time series length on the computing time for different feature extraction methods.</p>
+      </caption>
+      <graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="TSWJ2013-248349.023.jpg"/>
+    </fig>
+    <table-wrap id="tab1" orientation="portrait" position="float">
+      <label>Table 1</label>
+      <caption>
+        <p>Description of progressive damage tests.</p>
+      </caption>
+      <table frame="hsides" rules="groups">
+        <thead>
+          <tr>
+            <th align="left" rowspan="1" colspan="1">Test</th>
+            <th align="left" rowspan="1" colspan="1">Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td align="left" rowspan="1" colspan="1">Pattern 1</td>
+            <td align="left" rowspan="1" colspan="1">No damage (missing/corrupted data)</td>
+          </tr>
+          <tr>
+            <td align="left" rowspan="1" colspan="1">Pattern 2</td>
+            <td align="left" rowspan="1" colspan="1">No damage, pier hinge added (baseline)</td>
+          </tr>
+          <tr>
+            <td align="left" rowspan="1" colspan="1">Pattern 3</td>
+            <td align="left" rowspan="1" colspan="1">Pier 3 settlement: 20 mm</td>
+          </tr>
+          <tr>
+            <td align="left" rowspan="1" colspan="1">Pattern 4</td>
+            <td align="left" rowspan="1" colspan="1">Pier 3 settlement: 40 mm</td>
+          </tr>
+          <tr>
+            <td align="left" rowspan="1" colspan="1">Pattern 5</td>
+            <td align="left" rowspan="1" colspan="1">Pier 3 settlement: 80 mm</td>
+          </tr>
+          <tr>
+            <td align="left" rowspan="1" colspan="1">Pattern 6</td>
+            <td align="left" rowspan="1" colspan="1">Pier 3 settlement: 95 mm</td>
+          </tr>
+          <tr>
+            <td align="left" rowspan="1" colspan="1">Pattern 7</td>
+            <td align="left" rowspan="1" colspan="1">Pier 3 foundation tilt</td>
+          </tr>
+          <tr>
+            <td align="left" rowspan="1" colspan="1">Pattern 8</td>
+            <td align="left" rowspan="1" colspan="1">No damage, pier 3 restored</td>
+          </tr>
+          <tr>
+            <td align="left" rowspan="1" colspan="1">Pattern 9</td>
+            <td align="left" rowspan="1" colspan="1">Concrete spalling: 12 m<sup>2</sup>
+</td>
+          </tr>
+          <tr>
+            <td align="left" rowspan="1" colspan="1">Pattern 10</td>
+            <td align="left" rowspan="1" colspan="1">Concrete spalling: 24 m<sup>2</sup>
+</td>
+          </tr>
+          <tr>
+            <td align="left" rowspan="1" colspan="1">Pattern 11</td>
+            <td align="left" rowspan="1" colspan="1">Landslide at abutment</td>
+          </tr>
+          <tr>
+            <td align="left" rowspan="1" colspan="1">Pattern 12</td>
+            <td align="left" rowspan="1" colspan="1">Concrete hinge failure</td>
+          </tr>
+          <tr>
+            <td align="left" rowspan="1" colspan="1">Pattern 13</td>
+            <td align="left" rowspan="1" colspan="1">Anchor head failure (2)</td>
+          </tr>
+          <tr>
+            <td align="left" rowspan="1" colspan="1">Pattern 14</td>
+            <td align="left" rowspan="1" colspan="1">Anchor head failure (4)</td>
+          </tr>
+          <tr>
+            <td align="left" rowspan="1" colspan="1">Pattern 15</td>
+            <td align="left" rowspan="1" colspan="1">Tendon wire failure (54/2)</td>
+          </tr>
+          <tr>
+            <td align="left" rowspan="1" colspan="1">Pattern 16</td>
+            <td align="left" rowspan="1" colspan="1">Tendon wire failure (100/4)</td>
+          </tr>
+        </tbody>
+      </table>
+    </table-wrap>
+  </floats-group>
+</article>
